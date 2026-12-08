@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "catalogue_manifest.v1",
+  "auditReferenceDate": "2026-12-07",
+  "inputChecksums": [
+    {
+      "fileName": "Courses.js",
+      "relativePath": "data-audit/input/Courses.js",
+      "sizeBytes": 345071,
+      "sha256": "ed93ac4d6e3316aa525113ca6d3b2e19791ce658134d1f9e70e4274a3779b18f"
+    },
+    {
+      "fileName": "Qualifications 07-12-2026 08_50_50.xlsx",
+      "relativePath": "data-audit/input/Qualifications 07-12-2026 08_50_50.xlsx",
+      "sizeBytes": 670682,
+      "sha256": "790c6035210d3b4f5e116aaeb06e149aa525585445bceef685ee8020d8b3ab62"
+    },
+    {
+      "fileName": "pmkvy_4029_training_centers.csv",
+      "relativePath": "data-audit/input/pmkvy_4029_training_centers.csv",
+      "sizeBytes": 397443,
+      "sha256": "5dce5cec791a64a4d064ca6dfe285d9eea3b8f50a22475cd530bdafda1a17b19"
+    }
+  ],
+  "datasets": {
+    "qp": {
+      "file": "src/data/catalogues/foundation/qp-catalogue.v1.json",
+      "totalRecords": 1598,
+      "uniquePrimaryIds": 1587,
+      "usableUnverified": 1575,
+      "needsReview": 17,
+      "excludedConflict": 6,
+      "verified": 0,
+      "quarantinedIdentifiers": [
+        "HSS/Q5501",
+        "MEP/Q0201",
+        "MEP/Q0202"
+      ],
+      "contentSha256": "256ba8ba97d245d2773ca69202eff5b99645bfe792062fc467fb3dc0e6c27829"
+    },
+    "nqr": {
+      "file": "src/data/catalogues/foundation/nqr-qualifications.v1.json",
+      "totalRecords": 2814,
+      "uniquePrimaryIds": 2813,
+      "usableUnverified": 2738,
+      "needsReview": 74,
+      "excludedConflict": 2,
+      "verified": 0,
+      "quarantinedIdentifiers": [
+        "QG-04-ES-00913-2023-V1-SCGJ"
+      ],
+      "contentSha256": "37364a08a2e6eaa1eb789ecac1c85775c3060558a81b8b729b9c7e2d4c920f7f"
+    },
+    "centres": {
+      "file": "src/data/catalogues/foundation/pmkvy-training-centres.v1.json",
+      "totalRecords": 4029,
+      "uniquePrimaryIds": 4027,
+      "usableUnverified": 3926,
+      "needsReview": 99,
+      "excludedConflict": 4,
+      "verified": 0,
+      "quarantinedIdentifiers": [
+        "TC109584",
+        "TC159275"
+      ],
+      "contentSha256": "176268eadec9e2010cc350e50138545dd1b12e831c8814ed1be95b02094c32be"
+    }
+  },
+  "mappings": {
+    "file": "src/data/catalogues/foundation/qualification-mappings.v1.json",
+    "confirmedCount": 0,
+    "uniqueQpCodesEvaluated": 1587,
+    "totalMappingRows": 1625,
+    "pmkvyConfirmedNqrCount": 10,
+    "contentSha256": "eb317bb364b5ea04ea3c1e70ec339b2c65e189d1031746590f20258cf9a5a37c"
+  }
+}

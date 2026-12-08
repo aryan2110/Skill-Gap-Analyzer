@@ -1,0 +1,3509 @@
+{
+  "schemaVersion": "curated_verified_courses.v1",
+  "generatedAt": "2026-12-06T17:03:31.167Z",
+  "sourceNotes": [
+    "All curated pilot records are verified against official National Qualifications Register (nqr.gov.in) qualification pages with exact NOS modules and notional hours.",
+    "PMKVY 4.0 scheme association is marked 'verified' ONLY when explicitly confirmed in official Government of India MSDE parliamentary annexures (RS UQ 4266 answered 2026-04-01 or LS UQ 183 answered 2026-07-20).",
+    "NQR-verified qualifications without independent PMKVY confirmation remain 'unverified' for pmkvyAssociationStatus and are shown separately under 'Other Official Qualifications'.",
+    "Current batch and centre availability is marked 'unavailable' for all records until confirmed on Skill India Digital Hub."
+  ],
+  "totalCuratedCount": 29,
+  "pmkvyVerifiedCount": 10,
+  "nqrOnlyUnconfirmedPmkvyCount": 19,
+  "courses": [
+    {
+      "courseId": "pmkvy_row_0078",
+      "sourceRowIndex": 78,
+      "sourceLineNumber": 112,
+      "courseTitle": "AI - Database Administrator",
+      "normalizedTitle": "ai database administrator",
+      "sectorId": "it-ites",
+      "sector": "IT-ITeS",
+      "durationRaw": "1.00",
+      "durationUnitAsProvided": "hours",
+      "officialNotionalHours": 480,
+      "durationVerificationStatus": "needs_review",
+      "eligibilityRaw": "Graduate",
+      "normalizedEligibility": {
+        "summary": "Graduate",
+        "acceptedEducationTiers": [
+          "graduate"
+        ]
+      },
+      "officialEligibilityText": "UG 4th year · Completed · No Experience · None · UG 3rd year · Completed · 1.5 Years · None",
+      "schemeComponent": "STT",
+      "pmkvyAssociationStatus": "verified",
+      "relatedOccupationIds": [
+        "nqr-4239",
+        "nqr-11641",
+        "nqr-13568",
+        "nqr-14558"
+      ],
+      "qualificationId": "QG-06-IT-045862025-V2-NASSCOM",
+      "nsqfLevel": "Level 6",
+      "curriculum": [
+        {
+          "moduleCode": "SSC/N8115",
+          "title": "Create new databases",
+          "estimatedHours": 120
+        },
+        {
+          "moduleCode": "SSC/N8116",
+          "title": "Maintain existing databases",
+          "estimatedHours": 90
+        },
+        {
+          "moduleCode": "SSC/N8117",
+          "title": "Manage database access and configuration",
+          "estimatedHours": 90
+        },
+        {
+          "moduleCode": "SSC/N8118",
+          "title": "Manage computer cluster administration",
+          "estimatedHours": 120
+        },
+        {
+          "moduleCode": "DGT/VSQ/N0102",
+          "title": "Employability Skill (60 Hours)",
+          "estimatedHours": 60
+        }
+      ],
+      "learningOutcomes": [
+        "This Qualification is designed to equip participants with essential knowledge and skills for effectively managing databases and computing clusters within various professional environments. Spanning multiple modules, this qualification covers foundational concepts in database management, including the installation and configuration of popular open-source database management systems such as MySQL and PostgreSQL, as well as hands-on experience with SQL commands for data manipulation. Participants will learn advanced topics including data validation, compliance frameworks, automated maintenance, and monitoring techniques to ensure optimal database performance. Furthermore, the qualification emphasizes user access management, security configurations, and the importance of documentation in operational continuity. Beyond technical competencies, the program incorporates employability skills, communication training, and entrepreneurship concepts, preparing participants for real-world responsibilities and career advancement opportunities in database management, IT infrastructure, and related fields.",
+        "Create new databases (SSC/N8115)",
+        "Maintain existing databases (SSC/N8116)",
+        "Manage database access and configuration (SSC/N8117)",
+        "Manage computer cluster administration (SSC/N8118)",
+        "Employability Skill (60 Hours) (DGT/VSQ/N0102)"
+      ],
+      "skillsCovered": [
+        "Create new databases",
+        "Maintain existing databases",
+        "Manage database access and configuration",
+        "Manage computer cluster administration",
+        "Employability Skill (60 Hours)"
+      ],
+      "awardingBody": "IT-ITeS Sector Skills Council NASSCOM (SSC NASSCOM)",
+      "officialCourseUrl": "https://www.nqr.gov.in/qualifications/14616",
+      "sourceUrl": "data/source/raw/pmkvy-course-list.md",
+      "sourceAuthority": "National Qualifications Register (nqr.gov.in) + Supplied SIDH/PMKVY Course List",
+      "sourceLastUpdated": "2025-01-23",
+      "officialValidTill": "2028-10-07",
+      "nearDuplicateFlag": false,
+      "verificationStatus": "officially_verified",
+      "importedAt": "2026-12-05T21:35:53.521Z",
+      "caveats": [
+        "Imported from supplied PMKVY course list (footer: List Last Updated on 23 January 2025).",
+        "Secondary table lists durationRaw=1.00, whereas official NQR record (QG-06-IT-045862025-V2-NASSCOM) specifies 480 notional hours.",
+        "Matched against official NQR qualification record QG-06-IT-045862025-V2-NASSCOM (https://www.nqr.gov.in/qualifications/14616). NQR confirms official NSQF qualification status; current PMKVY 4.0 batch/scheme enrolment on Skill India Digital Hub is not independently confirmed by NQR alone."
+      ],
+      "qpNosReferences": [
+        "SSC/N8115",
+        "SSC/N8116",
+        "SSC/N8117",
+        "SSC/N8118",
+        "DGT/VSQ/N0102"
+      ],
+      "eligibilityAlternatives": [
+        "UG 4th year (Completed) (no prior experience required)",
+        "UG 3rd year (Completed) with 1.5 Years relevant experience"
+      ],
+      "durationConflictFlag": true,
+      "durationSuspiciousFlag": false,
+      "durationDiscrepancyNote": "Official NQR notional duration is 480 hours, whereas the secondary course list (2025-01-23) states \"1.00 hours\". Authoritative NQR hours are used.",
+      "supportingSourceUrls": [
+        {
+          "title": "Official NQR Qualification Record (QG-06-IT-045862025-V2-NASSCOM)",
+          "url": "https://www.nqr.gov.in/qualifications/14616",
+          "authority": "National Qualifications Register (NCVET / MSDE)",
+          "sourceDate": "2028-10-07"
+        },
+        {
+          "title": "Rajya Sabha Unstarred Question No. 4266 (Annexure II — PMKVY 4.0 Job Roles)",
+          "url": "https://sansad.in/getFile/annex/270/AU4266_6T9t7F.pdf?source=pqars",
+          "authority": "Ministry of Skill Development and Entrepreneurship (MSDE) / Parliament of India",
+          "sourceDate": "2026-04-01"
+        }
+      ],
+      "qualificationVerificationStatus": "verified",
+      "curriculumVerificationStatus": "verified",
+      "eligibilityVerificationStatus": "verified",
+      "availabilityVerificationStatus": "unavailable",
+      "inCuratedPilot": true
+    },
+    {
+      "courseId": "pilot_nqr-13272",
+      "sourceRowIndex": 2004,
+      "sourceLineNumber": 1,
+      "courseTitle": "Analyst Application Security",
+      "normalizedTitle": "analyst application security",
+      "sectorId": "it-ites",
+      "sector": "IT-ITeS",
+      "durationRaw": "510",
+      "durationUnitAsProvided": "hours",
+      "officialNotionalHours": 510,
+      "durationConflictFlag": false,
+      "durationSuspiciousFlag": false,
+      "durationDiscrepancyNote": null,
+      "eligibilityRaw": "Previous NSQF qualification · of Level 4 · 3 years · None · 3 year Diploma after 10th · Completed · 1.5 Years · None",
+      "normalizedEligibility": {
+        "summary": "Previous NSQF qualification · of Level 4 · 3 years · None · 3 year Diploma after 10th · Completed · 1.5 Years · None",
+        "acceptedEducationTiers": [
+          "10th_pass",
+          "12th_or_diploma_or_iti"
+        ]
+      },
+      "officialEligibilityText": "Previous NSQF qualification · of Level 4 · 3 years · None · 3 year Diploma after 10th · Completed · 1.5 Years · None",
+      "eligibilityAlternatives": [
+        "Previous NSQF qualification of Level 4 with 3 years relevant experience",
+        "3 year Diploma after 10th (Completed) with 1.5 Years relevant experience"
+      ],
+      "schemeComponent": null,
+      "qualificationVerificationStatus": "verified",
+      "pmkvyAssociationStatus": "verified",
+      "curriculumVerificationStatus": "verified",
+      "eligibilityVerificationStatus": "verified",
+      "durationVerificationStatus": "verified",
+      "availabilityVerificationStatus": "unavailable",
+      "relatedOccupationIds": [
+        "nqr-13272",
+        "nqr-4140",
+        "nqr-13568",
+        "nqr-13488",
+        "nqr-14734"
+      ],
+      "qualificationId": "QG-05-IT-03637-2025-V2-NASSCOM",
+      "qpNosReferences": [
+        "SSC/N0958",
+        "SSC/N0959",
+        "SSC/N0960",
+        "DGT/VSQ/N0102"
+      ],
+      "nsqfLevel": "Level 5",
+      "curriculum": [
+        {
+          "moduleCode": "SSC/N0958",
+          "title": "Access API and application for security",
+          "estimatedHours": 150
+        },
+        {
+          "moduleCode": "SSC/N0959",
+          "title": "Manage application security, hardening and vulnerability",
+          "estimatedHours": 150
+        },
+        {
+          "moduleCode": "SSC/N0960",
+          "title": "Oversee the Cloud security of deployed applications and solutions to detect potential breaches and compromises",
+          "estimatedHours": 150
+        },
+        {
+          "moduleCode": "DGT/VSQ/N0102",
+          "title": "Employability Skills (60 Hours)",
+          "estimatedHours": 60
+        }
+      ],
+      "learningOutcomes": [
+        "The job involves managing application security hardening and vulnerability assessments, accessing APIs to ensure secure integration, and overseeing the security of deployed applications and solutions. The role focuses on monitoring for potential breaches and compromises, implementing security measures, and maintaining robust defenses against evolving cybersecurity threats.",
+        "Access API and application for security (SSC/N0958)",
+        "Manage application security, hardening and vulnerability (SSC/N0959)",
+        "Oversee the Cloud security of deployed applications and solutions to detect potential breaches and compromises (SSC/N0960)",
+        "Employability Skills (60 Hours) (DGT/VSQ/N0102)"
+      ],
+      "skillsCovered": [
+        "Access API and application for security",
+        "Manage application security, hardening and vulnerability",
+        "Oversee the Cloud security of deployed applications and solutions to detect potential breaches and compromises",
+        "Employability Skills (60 Hours)"
+      ],
+      "awardingBody": "IT-ITeS Sector Skills Council NASSCOM (SSC NASSCOM)",
+      "officialCourseUrl": "https://www.nqr.gov.in/qualifications/13272",
+      "supportingSourceUrls": [
+        {
+          "title": "Official NQR Qualification Record (QG-05-IT-03637-2025-V2-NASSCOM)",
+          "url": "https://www.nqr.gov.in/qualifications/13272",
+          "authority": "National Qualifications Register (NCVET / MSDE, Government of India)",
+          "sourceDate": "2015-07-20"
+        },
+        {
+          "title": "Rajya Sabha Unstarred Question No. 4266 (Annexure II — PMKVY 4.0 Job Roles)",
+          "url": "https://sansad.in/getFile/annex/270/AU4266_6T9t7F.pdf?source=pqars",
+          "authority": "Ministry of Skill Development and Entrepreneurship (MSDE) / Parliament of India",
+          "sourceDate": "2026-04-01"
+        }
+      ],
+      "sourceUrl": "https://www.nqr.gov.in/qualifications/13272",
+      "sourceAuthority": "National Qualifications Register (nqr.gov.in) + MSDE Parliamentary Record (PMKVY 4.0)",
+      "sourceLastUpdated": "2025-01-23",
+      "officialValidTill": "2028-02-18",
+      "nearDuplicateFlag": false,
+      "verificationStatus": "officially_verified",
+      "inCuratedPilot": true,
+      "importedAt": "2026-12-06T17:03:31.167Z",
+      "caveats": [
+        "Official qualification metadata and NOS curriculum verified on NQR (https://www.nqr.gov.in/qualifications/13272).",
+        "PMKVY 4.0 scheme association confirmed via Rajya Sabha Unstarred Question No. 4266 (Annexure II — PMKVY 4.0 Job Roles) (2026-04-01).",
+        "Live training centre and open batch availability must be confirmed on Skill India Digital Hub."
+      ]
+    },
+    {
+      "courseId": "pmkvy_row_0083",
+      "sourceRowIndex": 83,
+      "sourceLineNumber": 117,
+      "courseTitle": "Application Developer- Web & Mobile",
+      "normalizedTitle": "application developer web and mobile",
+      "sectorId": "it-ites",
+      "sector": "IT-ITeS",
+      "durationRaw": "1.00",
+      "durationUnitAsProvided": "hours",
+      "officialNotionalHours": 540,
+      "durationVerificationStatus": "needs_review",
+      "eligibilityRaw": "12th Pass, ITI, Diploma",
+      "normalizedEligibility": {
+        "summary": "12th Pass, ITI, Diploma",
+        "acceptedEducationTiers": [
+          "12th_or_diploma_or_iti"
+        ]
+      },
+      "officialEligibilityText": "Completed 2nd year of 3-year/ 4-years UG · Completed · No Experience · None · 3rd Year of 3 Year Diploma after 10th · Completed · 1.5 Years · None",
+      "schemeComponent": null,
+      "pmkvyAssociationStatus": "verified",
+      "relatedOccupationIds": [
+        "nqr-13488",
+        "nqr-13568",
+        "nqr-13434",
+        "nqr-13531",
+        "nqr-14250",
+        "nqr-13255",
+        "nqr-10922",
+        "nqr-11391"
+      ],
+      "qualificationId": "QG-05-IT-03642-2025-V2-NASSCOM",
+      "nsqfLevel": "Level 5",
+      "curriculum": [
+        {
+          "moduleCode": "SSC/N8417",
+          "title": "Implement DevSecOps practices for secure application development",
+          "estimatedHours": 90
+        },
+        {
+          "moduleCode": "SSC/N8451",
+          "title": "Implement Continuous Integration and Continuous Deployment (CI/CD) practices",
+          "estimatedHours": 60
+        },
+        {
+          "moduleCode": "SSC/N8125",
+          "title": "Develop tests or simulations for end-to-end QA of systems",
+          "estimatedHours": 60
+        },
+        {
+          "moduleCode": "SSC/N8418",
+          "title": "Fix application bugs and improve application performance",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "SSC/N8323",
+          "title": "Monitor and manage cloud applications and the deployed systems",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "SSC/N8452",
+          "title": "Optimize Revenue, Security, and Accessibility in Web and Mobile Products",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": null,
+          "title": "Employability Skills (60 Hours)",
+          "estimatedHours": 60
+        },
+        {
+          "moduleCode": "SSC/N8414",
+          "title": "Develop a user-friendly web app aligned with functional, non-functional, and UX requirements",
+          "estimatedHours": 60
+        },
+        {
+          "moduleCode": "SSC/N8415",
+          "title": "Develop native/cross-platform/hybrid mobile application for the target platforms",
+          "estimatedHours": 60
+        },
+        {
+          "moduleCode": "SSC/N8416",
+          "title": "Develop reliable, scalable and secure back-end aligned to the application architecture",
+          "estimatedHours": 60
+        }
+      ],
+      "learningOutcomes": [
+        "An Application Developer - Web and Mobile designs, develops, and maintains innovative applications that fulfill user needs and business objectives. The role involves managing the entire application lifecycle, ensuring efficient workflows for continuous integration and delivery. The individual collaborates with cross-functional teams to gather requirements, conducts testing, and implements enhancements to optimize performance and user experience. The person also provides ongoing support for existing applications.",
+        "Implement DevSecOps practices for secure application development (SSC/N8417)",
+        "Implement Continuous Integration and Continuous Deployment (CI/CD) practices (SSC/N8451)",
+        "Develop tests or simulations for end-to-end QA of systems (SSC/N8125)",
+        "Fix application bugs and improve application performance (SSC/N8418)",
+        "Monitor and manage cloud applications and the deployed systems (SSC/N8323)",
+        "Optimize Revenue, Security, and Accessibility in Web and Mobile Products (SSC/N8452)",
+        "Employability Skills (60 Hours)",
+        "Develop a user-friendly web app aligned with functional, non-functional, and UX requirements (SSC/N8414)",
+        "Develop native/cross-platform/hybrid mobile application for the target platforms (SSC/N8415)",
+        "Develop reliable, scalable and secure back-end aligned to the application architecture (SSC/N8416)"
+      ],
+      "skillsCovered": [
+        "Implement DevSecOps practices for secure application development",
+        "Implement Continuous Integration and Continuous Deployment (CI/CD) practices",
+        "Develop tests or simulations for end-to-end QA of systems",
+        "Fix application bugs and improve application performance",
+        "Monitor and manage cloud applications and the deployed systems",
+        "Optimize Revenue, Security, and Accessibility in Web and Mobile Products",
+        "Employability Skills (60 Hours)",
+        "Develop a user-friendly web app aligned with functional, non-functional, and UX requirements",
+        "Develop native/cross-platform/hybrid mobile application for the target platforms",
+        "Develop reliable, scalable and secure back-end aligned to the application architecture"
+      ],
+      "awardingBody": "IT-ITeS Sector Skills Council NASSCOM (SSC NASSCOM)",
+      "officialCourseUrl": "https://www.nqr.gov.in/qualifications/13488",
+      "sourceUrl": "data/source/raw/pmkvy-course-list.md",
+      "sourceAuthority": "National Qualifications Register (nqr.gov.in) + Supplied SIDH/PMKVY Course List",
+      "sourceLastUpdated": "2025-01-23",
+      "officialValidTill": "2028-05-18",
+      "nearDuplicateFlag": false,
+      "verificationStatus": "officially_verified",
+      "importedAt": "2026-12-05T21:35:53.521Z",
+      "caveats": [
+        "Imported from supplied PMKVY course list (footer: List Last Updated on 23 January 2025).",
+        "Secondary table lists durationRaw=1.00, whereas official NQR record (QG-05-IT-03642-2025-V2-NASSCOM) specifies 540 notional hours.",
+        "Matched against official NQR qualification record QG-05-IT-03642-2025-V2-NASSCOM (https://www.nqr.gov.in/qualifications/13488). NQR confirms official NSQF qualification status; current PMKVY 4.0 batch/scheme enrolment on Skill India Digital Hub is not independently confirmed by NQR alone."
+      ],
+      "qpNosReferences": [
+        "SSC/N8417",
+        "SSC/N8451",
+        "SSC/N8125",
+        "SSC/N8418",
+        "SSC/N8323",
+        "SSC/N8452",
+        "SSC/N8414",
+        "SSC/N8415",
+        "SSC/N8416"
+      ],
+      "eligibilityAlternatives": [
+        "Completed 2nd year of 3-year/ 4-years UG (no prior experience required)",
+        "3rd Year of 3 Year Diploma after 10th (Completed) with 1.5 Years relevant experience"
+      ],
+      "durationConflictFlag": true,
+      "durationSuspiciousFlag": false,
+      "durationDiscrepancyNote": "Official NQR notional duration is 540 hours, whereas the secondary course list (2025-01-23) states \"1.00 hours\". Authoritative NQR hours are used.",
+      "supportingSourceUrls": [
+        {
+          "title": "Official NQR Qualification Record (QG-05-IT-03642-2025-V2-NASSCOM)",
+          "url": "https://www.nqr.gov.in/qualifications/13488",
+          "authority": "National Qualifications Register (NCVET / MSDE)",
+          "sourceDate": "2028-05-18"
+        },
+        {
+          "title": "Rajya Sabha Unstarred Question No. 4266 (Annexure II — PMKVY 4.0 Job Roles)",
+          "url": "https://sansad.in/getFile/annex/270/AU4266_6T9t7F.pdf?source=pqars",
+          "authority": "Ministry of Skill Development and Entrepreneurship (MSDE) / Parliament of India",
+          "sourceDate": "2026-04-01"
+        }
+      ],
+      "qualificationVerificationStatus": "verified",
+      "curriculumVerificationStatus": "verified",
+      "eligibilityVerificationStatus": "verified",
+      "availabilityVerificationStatus": "unavailable",
+      "inCuratedPilot": true
+    },
+    {
+      "courseId": "pilot_nqr-14734",
+      "sourceRowIndex": 2003,
+      "sourceLineNumber": 1,
+      "courseTitle": "Cloud Application Developer",
+      "normalizedTitle": "cloud application developer",
+      "sectorId": "it-ites",
+      "sector": "IT-ITeS",
+      "durationRaw": "510",
+      "durationUnitAsProvided": "hours",
+      "officialNotionalHours": 510,
+      "durationConflictFlag": false,
+      "durationSuspiciousFlag": false,
+      "durationDiscrepancyNote": null,
+      "eligibilityRaw": "UG Diploma · Completed · No Experience · None · 3 year Diploma after 10th · Completed · 1.5 Years · None",
+      "normalizedEligibility": {
+        "summary": "UG Diploma · Completed · No Experience · None · 3 year Diploma after 10th · Completed · 1.5 Years · None",
+        "acceptedEducationTiers": [
+          "10th_pass",
+          "12th_or_diploma_or_iti"
+        ]
+      },
+      "officialEligibilityText": "UG Diploma · Completed · No Experience · None · 3 year Diploma after 10th · Completed · 1.5 Years · None",
+      "eligibilityAlternatives": [
+        "UG Diploma (Completed) (no prior experience required)",
+        "3 year Diploma after 10th (Completed) with 1.5 Years relevant experience"
+      ],
+      "schemeComponent": "STT",
+      "qualificationVerificationStatus": "verified",
+      "pmkvyAssociationStatus": "verified",
+      "curriculumVerificationStatus": "verified",
+      "eligibilityVerificationStatus": "verified",
+      "durationVerificationStatus": "verified",
+      "availabilityVerificationStatus": "unavailable",
+      "relatedOccupationIds": [
+        "nqr-14734",
+        "nqr-13568",
+        "nqr-13488",
+        "nqr-13434",
+        "nqr-13531",
+        "nqr-14250",
+        "nqr-13255",
+        "nqr-10922",
+        "nqr-11391",
+        "nqr-4131",
+        "nqr-14617"
+      ],
+      "qualificationId": "QG-05-IT-045902025-V2-NASSCOM",
+      "qpNosReferences": [
+        "SSC/N8323",
+        "SSC/N8322",
+        "SSC/N8321",
+        "SSC/N8320",
+        "SSC/N8319",
+        "SSC/N8318",
+        "DGT/VSQ/N0102"
+      ],
+      "nsqfLevel": "Level 5",
+      "curriculum": [
+        {
+          "moduleCode": "SSC/N8323",
+          "title": "Monitor and manage cloud applications and the deployed systems",
+          "estimatedHours": 60
+        },
+        {
+          "moduleCode": "SSC/N8322",
+          "title": "Package software for secure and successful deployment on the cloud",
+          "estimatedHours": 90
+        },
+        {
+          "moduleCode": "SSC/N8321",
+          "title": "Migrate applications to utilize the full potential of the cloud platform",
+          "estimatedHours": 60
+        },
+        {
+          "moduleCode": "SSC/N8320",
+          "title": "Develop and maintain secure, resilient and highly available cloud applications",
+          "estimatedHours": 90
+        },
+        {
+          "moduleCode": "SSC/N8319",
+          "title": "Design the application architecture to ensure scalable, resilient, and fault-tolerant cloud applications",
+          "estimatedHours": 90
+        },
+        {
+          "moduleCode": "SSC/N8318",
+          "title": "Develop functional and non-functional requirements for the defined scope of the application",
+          "estimatedHours": 60
+        },
+        {
+          "moduleCode": "DGT/VSQ/N0102",
+          "title": "Employability Skills (60 Hours)",
+          "estimatedHours": 60
+        }
+      ],
+      "learningOutcomes": [
+        "A Cloud Application Developer is responsible for designing, developing, and maintaining secure, resilient, and scalable cloud-native applications. The person gathers and validates functional and non-functional requirements, implements modern architectures and DevSecOps practices, and manages the full application lifecycle using continuous integration and delivery (CI/CD) pipelines. The individual also ensures regulatory compliance, application performance, and efficient use of cloud infrastructure and services.",
+        "Monitor and manage cloud applications and the deployed systems (SSC/N8323)",
+        "Package software for secure and successful deployment on the cloud (SSC/N8322)",
+        "Migrate applications to utilize the full potential of the cloud platform (SSC/N8321)",
+        "Develop and maintain secure, resilient and highly available cloud applications (SSC/N8320)",
+        "Design the application architecture to ensure scalable, resilient, and fault-tolerant cloud applications (SSC/N8319)",
+        "Develop functional and non-functional requirements for the defined scope of the application (SSC/N8318)",
+        "Employability Skills (60 Hours) (DGT/VSQ/N0102)"
+      ],
+      "skillsCovered": [
+        "Monitor and manage cloud applications and the deployed systems",
+        "Package software for secure and successful deployment on the cloud",
+        "Migrate applications to utilize the full potential of the cloud platform",
+        "Develop and maintain secure, resilient and highly available cloud applications",
+        "Design the application architecture to ensure scalable, resilient, and fault-tolerant cloud applications",
+        "Develop functional and non-functional requirements for the defined scope of the application",
+        "Employability Skills (60 Hours)"
+      ],
+      "awardingBody": "IT-ITeS Sector Skills Council NASSCOM (SSC NASSCOM)",
+      "officialCourseUrl": "https://www.nqr.gov.in/qualifications/14734",
+      "supportingSourceUrls": [
+        {
+          "title": "Official NQR Qualification Record (QG-05-IT-045902025-V2-NASSCOM)",
+          "url": "https://www.nqr.gov.in/qualifications/14734",
+          "authority": "National Qualifications Register (NCVET / MSDE, Government of India)",
+          "sourceDate": "2022-07-28"
+        },
+        {
+          "title": "Rajya Sabha Unstarred Question No. 4266 (Annexure II — PMKVY 4.0 Job Roles)",
+          "url": "https://sansad.in/getFile/annex/270/AU4266_6T9t7F.pdf?source=pqars",
+          "authority": "Ministry of Skill Development and Entrepreneurship (MSDE) / Parliament of India",
+          "sourceDate": "2026-04-01"
+        }
+      ],
+      "sourceUrl": "https://www.nqr.gov.in/qualifications/14734",
+      "sourceAuthority": "National Qualifications Register (nqr.gov.in) + MSDE Parliamentary Record (PMKVY 4.0)",
+      "sourceLastUpdated": "2025-01-23",
+      "officialValidTill": "2028-10-07",
+      "nearDuplicateFlag": false,
+      "verificationStatus": "officially_verified",
+      "inCuratedPilot": true,
+      "importedAt": "2026-12-06T17:03:31.167Z",
+      "caveats": [
+        "Official qualification metadata and NOS curriculum verified on NQR (https://www.nqr.gov.in/qualifications/14734).",
+        "PMKVY 4.0 scheme association confirmed via Rajya Sabha Unstarred Question No. 4266 (Annexure II — PMKVY 4.0 Job Roles) (2026-04-01).",
+        "Live training centre and open batch availability must be confirmed on Skill India Digital Hub."
+      ]
+    },
+    {
+      "courseId": "pilot_nqr-4140",
+      "sourceRowIndex": 2005,
+      "sourceLineNumber": 1,
+      "courseTitle": "Cyber Security Associate",
+      "normalizedTitle": "cyber security associate",
+      "sectorId": "it-ites",
+      "sector": "IT-ITeS",
+      "durationRaw": "540",
+      "durationUnitAsProvided": "hours",
+      "officialNotionalHours": 540,
+      "durationConflictFlag": false,
+      "durationSuspiciousFlag": false,
+      "durationDiscrepancyNote": null,
+      "eligibilityRaw": "Completed 1st year of 3-year/ 4-years UG · None · No Experience · Equivalent · Pursuing 1st year of 3-year/ 4-years UG · Pursuing · No Experience · Equivalent",
+      "normalizedEligibility": {
+        "summary": "Completed 1st year of 3-year/ 4-years UG · None · No Experience · Equivalent · Pursuing 1st year of 3-year/ 4-years UG · Pursuing · No Experience · Equivalent",
+        "acceptedEducationTiers": [
+          "12th_or_diploma_or_iti",
+          "graduate"
+        ]
+      },
+      "officialEligibilityText": "Completed 1st year of 3-year/ 4-years UG · None · No Experience · Equivalent · Pursuing 1st year of 3-year/ 4-years UG · Pursuing · No Experience · Equivalent",
+      "eligibilityAlternatives": [
+        "Completed 1st year of 3-year/ 4-years UG (no prior experience required)",
+        "Pursuing 1st year of 3-year/ 4-years UG (no prior experience required)"
+      ],
+      "schemeComponent": "STT",
+      "qualificationVerificationStatus": "verified",
+      "pmkvyAssociationStatus": "verified",
+      "curriculumVerificationStatus": "verified",
+      "eligibilityVerificationStatus": "verified",
+      "durationVerificationStatus": "verified",
+      "availabilityVerificationStatus": "unavailable",
+      "relatedOccupationIds": [
+        "nqr-4140",
+        "nqr-13272",
+        "nqr-13568",
+        "nqr-13488",
+        "nqr-14734"
+      ],
+      "qualificationId": "QG-4.5-IT-00352-2023-V1-NIELIT",
+      "qpNosReferences": [
+        "NIE/ITS/N0907",
+        "NIE/ITS/N0908",
+        "NIE/ITS/N0906",
+        "NIE/ITS/N0905",
+        "NIE/ITS/N0913",
+        "NIE/ITS/N0914",
+        "DGT/VSQ/N0102",
+        "NA"
+      ],
+      "nsqfLevel": "Level 4.5",
+      "curriculum": [
+        {
+          "moduleCode": "NIE/ITS/N0907",
+          "title": "Fundamentals of Network and Operating System",
+          "estimatedHours": 90
+        },
+        {
+          "moduleCode": "NIE/ITS/N0908",
+          "title": "Fundamentals of Cyber Security.",
+          "estimatedHours": 150
+        },
+        {
+          "moduleCode": "NIE/ITS/N0906",
+          "title": "Cryptography and Ethical Hacking",
+          "estimatedHours": 60
+        },
+        {
+          "moduleCode": "NIE/ITS/N0905",
+          "title": "Network and Infrastructure Security",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "NIE/ITS/N0913",
+          "title": "Vulnerability Assessment and Penetration Testing",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "NIE/ITS/N0914",
+          "title": "Cyber Forensics",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "DGT/VSQ/N0102",
+          "title": "Employability Skills (B)",
+          "estimatedHours": 60
+        },
+        {
+          "moduleCode": "NA",
+          "title": "Project/OJT (C)",
+          "estimatedHours": 90
+        }
+      ],
+      "learningOutcomes": [
+        "The “Cyber Security Associate”, course intends to build a sound Cyber Security professional for the industry. Carrying this belief forward the concepts of vulnerability and penetration testing and cyber forensics have been introduced so as to give a perspective to the enrolled learner about the two fields. On completing the course the enrolled candidate will possess knowledge about both fields and this will lay a solid foundation for the candidate’s career progression.",
+        "Fundamentals of Network and Operating System (NIE/ITS/N0907)",
+        "Fundamentals of Cyber Security. (NIE/ITS/N0908)",
+        "Cryptography and Ethical Hacking (NIE/ITS/N0906)",
+        "Network and Infrastructure Security (NIE/ITS/N0905)",
+        "Vulnerability Assessment and Penetration Testing (NIE/ITS/N0913)",
+        "Cyber Forensics (NIE/ITS/N0914)",
+        "Employability Skills (B) (DGT/VSQ/N0102)",
+        "Project/OJT (C) (NA)"
+      ],
+      "skillsCovered": [
+        "Fundamentals of Network and Operating System",
+        "Fundamentals of Cyber Security.",
+        "Cryptography and Ethical Hacking",
+        "Network and Infrastructure Security",
+        "Vulnerability Assessment and Penetration Testing",
+        "Cyber Forensics",
+        "Employability Skills (B)",
+        "Project/OJT (C)"
+      ],
+      "awardingBody": "National Institute of Electronics and Information Technology (NIELIT)",
+      "officialCourseUrl": "https://www.nqr.gov.in/qualifications/4140",
+      "supportingSourceUrls": [
+        {
+          "title": "Official NQR Qualification Record (QG-4.5-IT-00352-2023-V1-NIELIT)",
+          "url": "https://www.nqr.gov.in/qualifications/4140",
+          "authority": "National Qualifications Register (NCVET / MSDE, Government of India)",
+          "sourceDate": "2023-03-29"
+        },
+        {
+          "title": "Rajya Sabha Unstarred Question No. 4266 (Annexure II — PMKVY 4.0 Job Roles)",
+          "url": "https://sansad.in/getFile/annex/270/AU4266_6T9t7F.pdf?source=pqars",
+          "authority": "Ministry of Skill Development and Entrepreneurship (MSDE) / Parliament of India",
+          "sourceDate": "2026-04-01"
+        }
+      ],
+      "sourceUrl": "https://www.nqr.gov.in/qualifications/4140",
+      "sourceAuthority": "National Qualifications Register (nqr.gov.in) + MSDE Parliamentary Record (PMKVY 4.0)",
+      "sourceLastUpdated": "2025-01-23",
+      "officialValidTill": "2026-03-29",
+      "nearDuplicateFlag": false,
+      "verificationStatus": "officially_verified",
+      "inCuratedPilot": true,
+      "importedAt": "2026-12-06T17:03:31.167Z",
+      "caveats": [
+        "Official qualification metadata and NOS curriculum verified on NQR (https://www.nqr.gov.in/qualifications/4140).",
+        "PMKVY 4.0 scheme association confirmed via Rajya Sabha Unstarred Question No. 4266 (Annexure II — PMKVY 4.0 Job Roles) (2026-04-01).",
+        "Live training centre and open batch availability must be confirmed on Skill India Digital Hub."
+      ]
+    },
+    {
+      "courseId": "pilot_nqr-13434",
+      "sourceRowIndex": 2001,
+      "sourceLineNumber": 1,
+      "courseTitle": "Junior Software Developer",
+      "normalizedTitle": "junior software developer",
+      "sectorId": "it-ites",
+      "sector": "IT-ITeS",
+      "durationRaw": "420",
+      "durationUnitAsProvided": "hours",
+      "officialNotionalHours": 420,
+      "durationConflictFlag": false,
+      "durationSuspiciousFlag": false,
+      "durationDiscrepancyNote": null,
+      "eligibilityRaw": "12th · Completed · No Experience · None · 10th · Completed · 3 years · None",
+      "normalizedEligibility": {
+        "summary": "12th · Completed · No Experience · None · 10th · Completed · 3 years · None",
+        "acceptedEducationTiers": [
+          "10th_pass",
+          "12th_or_diploma_or_iti"
+        ]
+      },
+      "officialEligibilityText": "12th · Completed · No Experience · None · 10th · Completed · 3 years · None",
+      "eligibilityAlternatives": [
+        "12th (Completed) (no prior experience required)",
+        "10th (Completed) with 3 years relevant experience"
+      ],
+      "schemeComponent": null,
+      "qualificationVerificationStatus": "verified",
+      "pmkvyAssociationStatus": "verified",
+      "curriculumVerificationStatus": "verified",
+      "eligibilityVerificationStatus": "verified",
+      "durationVerificationStatus": "verified",
+      "availabilityVerificationStatus": "unavailable",
+      "relatedOccupationIds": [
+        "nqr-13434",
+        "nqr-13568",
+        "nqr-13488",
+        "nqr-13531",
+        "nqr-14250",
+        "nqr-13255",
+        "nqr-10922",
+        "nqr-11391"
+      ],
+      "qualificationId": "QG-04-IT-03649-2025-V2-NASSCOM",
+      "qpNosReferences": [
+        "SSC/N0506",
+        "DGT/VSQ/N0101"
+      ],
+      "nsqfLevel": "Level 4",
+      "curriculum": [
+        {
+          "moduleCode": "SSC/N0506",
+          "title": "Assist with basic software development and testing tasks in the IT services industry",
+          "estimatedHours": 390
+        },
+        {
+          "moduleCode": "DGT/VSQ/N0101",
+          "title": "Employability Skills (30 Hours)",
+          "estimatedHours": 30
+        }
+      ],
+      "learningOutcomes": [
+        "A Junior Software Developer supports software development activities by writing, testing, and debugging code using basic programming languages such as Python, Java, or JavaScript. They assist in Agile development processes, participate in code reviews, and manage tasks using version control systems like Git. Familiarity with Gen AI-based tools and a focus on learning industry best practices are integral to their role.",
+        "Assist with basic software development and testing tasks in the IT services industry (SSC/N0506)",
+        "Employability Skills (30 Hours) (DGT/VSQ/N0101)"
+      ],
+      "skillsCovered": [
+        "Assist with basic software development and testing tasks in the IT services industry",
+        "Employability Skills (30 Hours)"
+      ],
+      "awardingBody": "IT-ITeS Sector Skills Council NASSCOM (SSC NASSCOM)",
+      "officialCourseUrl": "https://www.nqr.gov.in/qualifications/13434",
+      "supportingSourceUrls": [
+        {
+          "title": "Official NQR Qualification Record (QG-04-IT-03649-2025-V2-NASSCOM)",
+          "url": "https://www.nqr.gov.in/qualifications/13434",
+          "authority": "National Qualifications Register (NCVET / MSDE, Government of India)",
+          "sourceDate": "2015-05-19"
+        },
+        {
+          "title": "Lok Sabha Unstarred Question No. 183 (Annexure I — Sector-wise PMKVY 4.0 Job Roles)",
+          "url": "https://www.msde.gov.in/static/uploads/2026/07/21ca1daabafa03418d852ce3205aedd2.pdf",
+          "authority": "Ministry of Skill Development and Entrepreneurship (MSDE) / Parliament of India",
+          "sourceDate": "2026-07-20"
+        }
+      ],
+      "sourceUrl": "https://www.nqr.gov.in/qualifications/13434",
+      "sourceAuthority": "National Qualifications Register (nqr.gov.in) + MSDE Parliamentary Record (PMKVY 4.0)",
+      "sourceLastUpdated": "2025-01-23",
+      "officialValidTill": "2028-02-18",
+      "nearDuplicateFlag": false,
+      "verificationStatus": "officially_verified",
+      "inCuratedPilot": true,
+      "importedAt": "2026-12-06T17:03:31.167Z",
+      "caveats": [
+        "Official qualification metadata and NOS curriculum verified on NQR (https://www.nqr.gov.in/qualifications/13434).",
+        "PMKVY 4.0 scheme association confirmed via Lok Sabha Unstarred Question No. 183 (Annexure I — Sector-wise PMKVY 4.0 Job Roles) (2026-07-20).",
+        "Live training centre and open batch availability must be confirmed on Skill India Digital Hub."
+      ]
+    },
+    {
+      "courseId": "pilot_nqr-13531",
+      "sourceRowIndex": 2002,
+      "sourceLineNumber": 1,
+      "courseTitle": "Web Developer",
+      "normalizedTitle": "web developer",
+      "sectorId": "it-ites",
+      "sector": "IT-ITeS",
+      "durationRaw": "360",
+      "durationUnitAsProvided": "hours",
+      "officialNotionalHours": 360,
+      "durationConflictFlag": false,
+      "durationSuspiciousFlag": false,
+      "durationDiscrepancyNote": null,
+      "eligibilityRaw": "12th · Passed · No Experience · None · 10th · Passed · 3 years · None",
+      "normalizedEligibility": {
+        "summary": "12th · Passed · No Experience · None · 10th · Passed · 3 years · None",
+        "acceptedEducationTiers": [
+          "10th_pass",
+          "12th_or_diploma_or_iti"
+        ]
+      },
+      "officialEligibilityText": "12th · Passed · No Experience · None · 10th · Passed · 3 years · None",
+      "eligibilityAlternatives": [
+        "12th (Passed) (no prior experience required)",
+        "10th (Passed) with 3 years relevant experience"
+      ],
+      "schemeComponent": null,
+      "qualificationVerificationStatus": "verified",
+      "pmkvyAssociationStatus": "verified",
+      "curriculumVerificationStatus": "verified",
+      "eligibilityVerificationStatus": "verified",
+      "durationVerificationStatus": "verified",
+      "availabilityVerificationStatus": "unavailable",
+      "relatedOccupationIds": [
+        "nqr-13531",
+        "nqr-13568",
+        "nqr-13488",
+        "nqr-13434",
+        "nqr-14250",
+        "nqr-13255",
+        "nqr-10922",
+        "nqr-11391"
+      ],
+      "qualificationId": "QG-04-IT-03650-2025-V2-NASSCOM",
+      "qpNosReferences": [
+        "SSC/N0501",
+        "SSC/N0503",
+        "DGT/VSQ/N0101"
+      ],
+      "nsqfLevel": "Level 4",
+      "curriculum": [
+        {
+          "moduleCode": "SSC/N0501",
+          "title": "Contribute to the design of software products and applications",
+          "estimatedHours": 120
+        },
+        {
+          "moduleCode": "SSC/N0503",
+          "title": "Develop Media Content and Graphics for Software Products and Applications",
+          "estimatedHours": 210
+        },
+        {
+          "moduleCode": "DGT/VSQ/N0101",
+          "title": "Employability Skills (30 Hours)",
+          "estimatedHours": 30
+        }
+      ],
+      "learningOutcomes": [
+        "A Web Developer is responsible for designing, developing, and maintaining web-based applications that incorporate both static and dynamic content. This involves creating user-friendly layouts, coding functional interfaces, and ensuring seamless website performance. They collaborate with application or functional developers to integrate web components into larger solutions or work independently on standalone projects. Their role ensures that websites meet technical requirements and provide superior user experience",
+        "Contribute to the design of software products and applications (SSC/N0501)",
+        "Develop Media Content and Graphics for Software Products and Applications (SSC/N0503)",
+        "Employability Skills (30 Hours) (DGT/VSQ/N0101)"
+      ],
+      "skillsCovered": [
+        "Contribute to the design of software products and applications",
+        "Develop Media Content and Graphics for Software Products and Applications",
+        "Employability Skills (30 Hours)"
+      ],
+      "awardingBody": "IT-ITeS Sector Skills Council NASSCOM (SSC NASSCOM)",
+      "officialCourseUrl": "https://www.nqr.gov.in/qualifications/13531",
+      "supportingSourceUrls": [
+        {
+          "title": "Official NQR Qualification Record (QG-04-IT-03650-2025-V2-NASSCOM)",
+          "url": "https://www.nqr.gov.in/qualifications/13531",
+          "authority": "National Qualifications Register (NCVET / MSDE, Government of India)",
+          "sourceDate": "2025-02-18"
+        },
+        {
+          "title": "Lok Sabha Unstarred Question No. 183 (Annexure I — Sector-wise PMKVY 4.0 Job Roles)",
+          "url": "https://www.msde.gov.in/static/uploads/2026/07/21ca1daabafa03418d852ce3205aedd2.pdf",
+          "authority": "Ministry of Skill Development and Entrepreneurship (MSDE) / Parliament of India",
+          "sourceDate": "2026-07-20"
+        }
+      ],
+      "sourceUrl": "https://www.nqr.gov.in/qualifications/13531",
+      "sourceAuthority": "National Qualifications Register (nqr.gov.in) + MSDE Parliamentary Record (PMKVY 4.0)",
+      "sourceLastUpdated": "2025-01-23",
+      "officialValidTill": "2028-02-18",
+      "nearDuplicateFlag": false,
+      "verificationStatus": "officially_verified",
+      "inCuratedPilot": true,
+      "importedAt": "2026-12-06T17:03:31.167Z",
+      "caveats": [
+        "Official qualification metadata and NOS curriculum verified on NQR (https://www.nqr.gov.in/qualifications/13531).",
+        "PMKVY 4.0 scheme association confirmed via Lok Sabha Unstarred Question No. 183 (Annexure I — Sector-wise PMKVY 4.0 Job Roles) (2026-07-20).",
+        "Live training centre and open batch availability must be confirmed on Skill India Digital Hub."
+      ]
+    },
+    {
+      "courseId": "pmkvy_row_1217",
+      "sourceRowIndex": 1217,
+      "sourceLineNumber": 1251,
+      "courseTitle": "Assistant Electrician",
+      "normalizedTitle": "assistant electrician",
+      "sectorId": "construction",
+      "sector": "Construction",
+      "durationRaw": "5.02",
+      "durationUnitAsProvided": "hours",
+      "officialNotionalHours": 390,
+      "durationVerificationStatus": "needs_review",
+      "eligibilityRaw": "N/A",
+      "normalizedEligibility": {
+        "summary": "9th · Passed · 1 year · None · 10th · Passed · No Experience · None",
+        "acceptedEducationTiers": [
+          "school_below_10th",
+          "10th_pass"
+        ]
+      },
+      "officialEligibilityText": "9th · Passed · 1 year · None · 10th · Passed · No Experience · None",
+      "schemeComponent": "STT",
+      "pmkvyAssociationStatus": "verified",
+      "relatedOccupationIds": [],
+      "qualificationId": "QG-03-CO-03951-2025-V2-CSDCI",
+      "nsqfLevel": "Level 3",
+      "curriculum": [
+        {
+          "moduleCode": "CON/N0602",
+          "title": "Handle hand and power tools relevant to construction electrical works",
+          "estimatedHours": 60
+        },
+        {
+          "moduleCode": "CON/N0603",
+          "title": "Install temporary lighting arrangement at construction sites",
+          "estimatedHours": 60
+        },
+        {
+          "moduleCode": "CON/N0604",
+          "title": "Assist in LV (low voltage) electrical wiring at permanent structures",
+          "estimatedHours": 60
+        },
+        {
+          "moduleCode": "CON/N0605",
+          "title": "Assemble, install and maintain temporary LV electrical panels (distribution boards) at construction site",
+          "estimatedHours": 90
+        },
+        {
+          "moduleCode": "CON/N9001",
+          "title": "Work according to personal health, safety and environment protocols at construction site",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "CON/N8001",
+          "title": "Work effectively in a team to deliver desired results at the workplace",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "CON/N8002",
+          "title": "Plan and organize work to meet expected outcomes",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "DGT/VSQ/N0101",
+          "title": "Employability Skills (30 Hours)",
+          "estimatedHours": 30
+        }
+      ],
+      "learningOutcomes": [
+        "An Assistant Electrician assists the electrician in electrical work for the installation, repair maintenance of temporary Low Voltage (LV) electrical connections in the construction sites and permanent connections at residential and commercial buildings. The individual is engaged in laying conduits for LV single-phase wiring.",
+        "Handle hand and power tools relevant to construction electrical works (CON/N0602)",
+        "Install temporary lighting arrangement at construction sites (CON/N0603)",
+        "Assist in LV (low voltage) electrical wiring at permanent structures (CON/N0604)",
+        "Assemble, install and maintain temporary LV electrical panels (distribution boards) at construction site (CON/N0605)",
+        "Work according to personal health, safety and environment protocols at construction site (CON/N9001)",
+        "Work effectively in a team to deliver desired results at the workplace (CON/N8001)",
+        "Plan and organize work to meet expected outcomes (CON/N8002)",
+        "Employability Skills (30 Hours) (DGT/VSQ/N0101)"
+      ],
+      "skillsCovered": [
+        "Handle hand and power tools relevant to construction electrical works",
+        "Install temporary lighting arrangement at construction sites",
+        "Assist in LV (low voltage) electrical wiring at permanent structures",
+        "Assemble, install and maintain temporary LV electrical panels (distribution boards) at construction site",
+        "Work according to personal health, safety and environment protocols at construction site",
+        "Work effectively in a team to deliver desired results at the workplace",
+        "Plan and organize work to meet expected outcomes",
+        "Employability Skills (30 Hours)"
+      ],
+      "awardingBody": "Construction Skill Development Council of India (CSDCI)",
+      "officialCourseUrl": "https://www.nqr.gov.in/qualifications/13772",
+      "sourceUrl": "data/source/raw/pmkvy-course-list.md",
+      "sourceAuthority": "National Qualifications Register (nqr.gov.in) + Supplied SIDH/PMKVY Course List",
+      "sourceLastUpdated": "2025-01-23",
+      "officialValidTill": "2028-04-30",
+      "nearDuplicateFlag": true,
+      "verificationStatus": "officially_verified",
+      "importedAt": "2026-12-05T21:35:53.521Z",
+      "caveats": [
+        "Imported from supplied PMKVY course list (footer: List Last Updated on 23 January 2025).",
+        "Flagged as near-duplicate/variant title; preserved without automatic merging.",
+        "Eligibility is N/A or missing in the supplied course table.",
+        "Secondary table lists durationRaw=5.02, whereas official NQR record (QG-03-CO-03951-2025-V2-CSDCI) specifies 390 notional hours.",
+        "Matched against official NQR qualification record QG-03-CO-03951-2025-V2-CSDCI (https://www.nqr.gov.in/qualifications/13772). NQR confirms official NSQF qualification status; current PMKVY 4.0 batch/scheme enrolment on Skill India Digital Hub is not independently confirmed by NQR alone."
+      ],
+      "qpNosReferences": [
+        "CON/N0602",
+        "CON/N0603",
+        "CON/N0604",
+        "CON/N0605",
+        "CON/N9001",
+        "CON/N8001",
+        "CON/N8002",
+        "DGT/VSQ/N0101"
+      ],
+      "eligibilityAlternatives": [
+        "9th (Passed) with 1 year relevant experience",
+        "10th (Passed) (no prior experience required)"
+      ],
+      "durationConflictFlag": true,
+      "durationSuspiciousFlag": false,
+      "durationDiscrepancyNote": "Official NQR notional duration is 390 hours, whereas the secondary course list (2025-01-23) states \"5.02 hours\". Authoritative NQR hours are used.",
+      "supportingSourceUrls": [
+        {
+          "title": "Official NQR Qualification Record (QG-03-CO-03951-2025-V2-CSDCI)",
+          "url": "https://www.nqr.gov.in/qualifications/13772",
+          "authority": "National Qualifications Register (NCVET / MSDE)",
+          "sourceDate": "2028-04-30"
+        },
+        {
+          "title": "Lok Sabha Unstarred Question No. 183 (Annexure I — Sector-wise PMKVY 4.0 Job Roles)",
+          "url": "https://www.msde.gov.in/static/uploads/2026/07/21ca1daabafa03418d852ce3205aedd2.pdf",
+          "authority": "Ministry of Skill Development and Entrepreneurship (MSDE) / Parliament of India",
+          "sourceDate": "2026-07-20"
+        }
+      ],
+      "qualificationVerificationStatus": "verified",
+      "curriculumVerificationStatus": "verified",
+      "eligibilityVerificationStatus": "verified",
+      "availabilityVerificationStatus": "unavailable",
+      "inCuratedPilot": true
+    },
+    {
+      "courseId": "pmkvy_row_0678",
+      "sourceRowIndex": 678,
+      "sourceLineNumber": 712,
+      "courseTitle": "Broadband Technician",
+      "normalizedTitle": "broadband technician",
+      "sectorId": "telecom",
+      "sector": "Telecom",
+      "durationRaw": "3.00",
+      "durationUnitAsProvided": "hours",
+      "officialNotionalHours": 450,
+      "durationVerificationStatus": "needs_review",
+      "eligibilityRaw": "11th grade pass",
+      "normalizedEligibility": {
+        "summary": "11th grade pass",
+        "acceptedEducationTiers": [
+          "12th_or_diploma_or_iti"
+        ]
+      },
+      "officialEligibilityText": "12th · Passed · No Experience · None · Diploma · Completed · No Experience · None",
+      "schemeComponent": "STT",
+      "pmkvyAssociationStatus": "verified",
+      "relatedOccupationIds": [],
+      "qualificationId": "QG-04-TL-04068-2025-V2-TSSC",
+      "nsqfLevel": "Level 4",
+      "curriculum": [
+        {
+          "moduleCode": "TEL/N0111, v6.0",
+          "title": "Lay cable/system wiring and install equipment at customer premises",
+          "estimatedHours": 150
+        },
+        {
+          "moduleCode": "TEL/N0112, v6.0",
+          "title": "Configure customer premises equipment and establish broadband connectivity",
+          "estimatedHours": 120
+        },
+        {
+          "moduleCode": "TEL/N0113, v5.0",
+          "title": "Troubleshoot and rectify faults",
+          "estimatedHours": 120
+        },
+        {
+          "moduleCode": "TEL/N9105, v1.0",
+          "title": "Follow sustainable practices in telecom infrastructure installation",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "DGT/VSQ/N0101, v1.0",
+          "title": "Employability Skills (30 Hours)",
+          "estimatedHours": 30
+        }
+      ],
+      "learningOutcomes": [
+        "A Broadband Technician installs, configures, and tests CPE (modems, routers, switches) for broadband access. The individual ensures seamless connectivity between CPE and end-user devices (CPU, laptop, tablets, Smart/IP TV) at customer premises and troubleshoot connectivity, cable, and equipment issues in coordination with the NOC.",
+        "Lay cable/system wiring and install equipment at customer premises (TEL/N0111, v6.0)",
+        "Configure customer premises equipment and establish broadband connectivity (TEL/N0112, v6.0)",
+        "Troubleshoot and rectify faults (TEL/N0113, v5.0)",
+        "Follow sustainable practices in telecom infrastructure installation (TEL/N9105, v1.0)",
+        "Employability Skills (30 Hours) (DGT/VSQ/N0101, v1.0)"
+      ],
+      "skillsCovered": [
+        "Lay cable/system wiring and install equipment at customer premises",
+        "Configure customer premises equipment and establish broadband connectivity",
+        "Troubleshoot and rectify faults",
+        "Follow sustainable practices in telecom infrastructure installation",
+        "Employability Skills (30 Hours)"
+      ],
+      "awardingBody": "Telecom Sector Skill Council (TSSC)",
+      "officialCourseUrl": "https://www.nqr.gov.in/qualifications/13618",
+      "sourceUrl": "data/source/raw/pmkvy-course-list.md",
+      "sourceAuthority": "National Qualifications Register (nqr.gov.in) + Supplied SIDH/PMKVY Course List",
+      "sourceLastUpdated": "2025-01-23",
+      "officialValidTill": "2028-04-30",
+      "nearDuplicateFlag": false,
+      "verificationStatus": "officially_verified",
+      "importedAt": "2026-12-05T21:35:53.521Z",
+      "caveats": [
+        "Imported from supplied PMKVY course list (footer: List Last Updated on 23 January 2025).",
+        "Secondary table lists durationRaw=3.00, whereas official NQR record (QG-04-TL-04068-2025-V2-TSSC) specifies 450 notional hours.",
+        "Matched against official NQR qualification record QG-04-TL-04068-2025-V2-TSSC (https://www.nqr.gov.in/qualifications/13618). NQR confirms official NSQF qualification status; current PMKVY 4.0 batch/scheme enrolment on Skill India Digital Hub is not independently confirmed by NQR alone."
+      ],
+      "qpNosReferences": [
+        "TEL/N0111, v6.0",
+        "TEL/N0112, v6.0",
+        "TEL/N0113, v5.0",
+        "TEL/N9105, v1.0",
+        "DGT/VSQ/N0101, v1.0"
+      ],
+      "eligibilityAlternatives": [
+        "12th (Passed) (no prior experience required)",
+        "Diploma (Completed) (no prior experience required)"
+      ],
+      "durationConflictFlag": true,
+      "durationSuspiciousFlag": false,
+      "durationDiscrepancyNote": "Official NQR notional duration is 450 hours, whereas the secondary course list (2025-01-23) states \"3.00 hours\". Authoritative NQR hours are used.",
+      "supportingSourceUrls": [
+        {
+          "title": "Official NQR Qualification Record (QG-04-TL-04068-2025-V2-TSSC)",
+          "url": "https://www.nqr.gov.in/qualifications/13618",
+          "authority": "National Qualifications Register (NCVET / MSDE)",
+          "sourceDate": "2028-04-30"
+        },
+        {
+          "title": "Lok Sabha Unstarred Question No. 183 (Annexure I — Sector-wise PMKVY 4.0 Job Roles)",
+          "url": "https://www.msde.gov.in/static/uploads/2026/07/21ca1daabafa03418d852ce3205aedd2.pdf",
+          "authority": "Ministry of Skill Development and Entrepreneurship (MSDE) / Parliament of India",
+          "sourceDate": "2026-07-20"
+        }
+      ],
+      "qualificationVerificationStatus": "verified",
+      "curriculumVerificationStatus": "verified",
+      "eligibilityVerificationStatus": "verified",
+      "availabilityVerificationStatus": "unavailable",
+      "inCuratedPilot": true
+    },
+    {
+      "courseId": "pmkvy_row_0839",
+      "sourceRowIndex": 839,
+      "sourceLineNumber": 873,
+      "courseTitle": "Electric Vehicle Service Lead Technician",
+      "normalizedTitle": "electric vehicle service lead technician",
+      "sectorId": "automotive",
+      "sector": "Automotive",
+      "durationRaw": "8.65",
+      "durationUnitAsProvided": "hours",
+      "officialNotionalHours": 510,
+      "durationVerificationStatus": "needs_review",
+      "eligibilityRaw": "I.T.I (Mechanic Motor Vehicle) OR I.T.I (Mechanic Auto Electrical and Electronics) OR Certificate-NSQF (Four Wheeler Service Technician/Automotive Electrician Level 4)",
+      "normalizedEligibility": null,
+      "officialEligibilityText": "10th · Pursuing Continuous Schooling · No Experience · None · 11th · N.A. · No Experience · None",
+      "schemeComponent": "STT",
+      "pmkvyAssociationStatus": "verified",
+      "relatedOccupationIds": [],
+      "qualificationId": "QG-4.5-AU-00545-2023-V1.1-ASDC",
+      "nsqfLevel": "Level 4.5",
+      "curriculum": [
+        {
+          "moduleCode": "ASC/N9813",
+          "title": "Manage work and resources (Service)",
+          "estimatedHours": 60
+        },
+        {
+          "moduleCode": "DGT/VSQ/N0102",
+          "title": "Employability Skills (60 hours)",
+          "estimatedHours": 60
+        },
+        {
+          "moduleCode": "ASC/N1435",
+          "title": "Carry out diagnosis of electric vehicle for repair requirements",
+          "estimatedHours": 150
+        },
+        {
+          "moduleCode": "ASC/N1436",
+          "title": "Carry out service, repair and overhauling of mechanical aggregates in vehicle",
+          "estimatedHours": 120
+        },
+        {
+          "moduleCode": "ASC/N1437",
+          "title": "Carry out service, repair and overhauling of electrical and electronic systems within an aggregate in the vehicle",
+          "estimatedHours": 120
+        }
+      ],
+      "learningOutcomes": [
+        "The individual in this job is responsible for diagnosis and specialized repairs of mechanical, electrical and electronic faults in electric vehicles.",
+        "Manage work and resources (Service) (ASC/N9813)",
+        "Employability Skills (60 hours) (DGT/VSQ/N0102)",
+        "Carry out diagnosis of electric vehicle for repair requirements (ASC/N1435)",
+        "Carry out service, repair and overhauling of mechanical aggregates in vehicle (ASC/N1436)",
+        "Carry out service, repair and overhauling of electrical and electronic systems within an aggregate in the vehicle (ASC/N1437)"
+      ],
+      "skillsCovered": [
+        "Manage work and resources (Service)",
+        "Employability Skills (60 hours)",
+        "Carry out diagnosis of electric vehicle for repair requirements",
+        "Carry out service, repair and overhauling of mechanical aggregates in vehicle",
+        "Carry out service, repair and overhauling of electrical and electronic systems within an aggregate in the vehicle"
+      ],
+      "awardingBody": "Automotive Skills Development Council (ASDC)",
+      "officialCourseUrl": "https://www.nqr.gov.in/qualifications/9579",
+      "sourceUrl": "data/source/raw/pmkvy-course-list.md",
+      "sourceAuthority": "National Qualifications Register (nqr.gov.in) + Supplied SIDH/PMKVY Course List",
+      "sourceLastUpdated": "2025-01-23",
+      "officialValidTill": "2026-05-03",
+      "nearDuplicateFlag": false,
+      "verificationStatus": "officially_verified",
+      "importedAt": "2026-12-05T21:35:53.521Z",
+      "caveats": [
+        "Imported from supplied PMKVY course list (footer: List Last Updated on 23 January 2025).",
+        "Secondary table lists durationRaw=8.65, whereas official NQR record (QG-4.5-AU-00545-2023-V1.1-ASDC) specifies 510 notional hours.",
+        "Matched against official NQR qualification record QG-4.5-AU-00545-2023-V1.1-ASDC (https://www.nqr.gov.in/qualifications/9579). NQR confirms official NSQF qualification status; current PMKVY 4.0 batch/scheme enrolment on Skill India Digital Hub is not independently confirmed by NQR alone."
+      ],
+      "qpNosReferences": [
+        "ASC/N9813",
+        "DGT/VSQ/N0102",
+        "ASC/N1435",
+        "ASC/N1436",
+        "ASC/N1437"
+      ],
+      "eligibilityAlternatives": [
+        "10th Pursuing Continuous Schooling (no prior experience required)",
+        "11th (no prior experience required)"
+      ],
+      "durationConflictFlag": true,
+      "durationSuspiciousFlag": false,
+      "durationDiscrepancyNote": "Official NQR notional duration is 510 hours, whereas the secondary course list (2025-01-23) states \"8.65 hours\". Authoritative NQR hours are used.",
+      "supportingSourceUrls": [
+        {
+          "title": "Official NQR Qualification Record (QG-4.5-AU-00545-2023-V1.1-ASDC)",
+          "url": "https://www.nqr.gov.in/qualifications/9579",
+          "authority": "National Qualifications Register (NCVET / MSDE)",
+          "sourceDate": "2026-05-03"
+        },
+        {
+          "title": "Rajya Sabha Unstarred Question No. 4266 (Annexure II — PMKVY 4.0 Job Roles)",
+          "url": "https://sansad.in/getFile/annex/270/AU4266_6T9t7F.pdf?source=pqars",
+          "authority": "Ministry of Skill Development and Entrepreneurship (MSDE) / Parliament of India",
+          "sourceDate": "2026-04-01"
+        }
+      ],
+      "qualificationVerificationStatus": "verified",
+      "curriculumVerificationStatus": "verified",
+      "eligibilityVerificationStatus": "verified",
+      "availabilityVerificationStatus": "unavailable",
+      "inCuratedPilot": true
+    },
+    {
+      "courseId": "pilot_nqr-14617",
+      "sourceRowIndex": 2009,
+      "sourceLineNumber": 1,
+      "courseTitle": "AI DevOps Analyst",
+      "normalizedTitle": "ai devops analyst",
+      "sectorId": "it-ites",
+      "sector": "IT-ITeS",
+      "durationRaw": "480",
+      "durationUnitAsProvided": "hours",
+      "officialNotionalHours": 480,
+      "durationConflictFlag": false,
+      "durationSuspiciousFlag": false,
+      "durationDiscrepancyNote": null,
+      "eligibilityRaw": "UG Diploma · Completed · No Experience · None · 3 year Diploma after 10th · Completed · 1.5 Years · None",
+      "normalizedEligibility": {
+        "summary": "UG Diploma · Completed · No Experience · None · 3 year Diploma after 10th · Completed · 1.5 Years · None",
+        "acceptedEducationTiers": [
+          "10th_pass",
+          "12th_or_diploma_or_iti"
+        ]
+      },
+      "officialEligibilityText": "UG Diploma · Completed · No Experience · None · 3 year Diploma after 10th · Completed · 1.5 Years · None",
+      "eligibilityAlternatives": [
+        "UG Diploma (Completed) (no prior experience required)",
+        "3 year Diploma after 10th (Completed) with 1.5 Years relevant experience"
+      ],
+      "schemeComponent": "STT",
+      "qualificationVerificationStatus": "verified",
+      "pmkvyAssociationStatus": "unverified",
+      "curriculumVerificationStatus": "verified",
+      "eligibilityVerificationStatus": "verified",
+      "durationVerificationStatus": "verified",
+      "availabilityVerificationStatus": "unavailable",
+      "relatedOccupationIds": [
+        "nqr-14617",
+        "nqr-14734",
+        "nqr-4131",
+        "nqr-13568",
+        "nqr-13488"
+      ],
+      "qualificationId": "QG-05-IT-045822025-V2-NASSCOM",
+      "qpNosReferences": [
+        "SSC/N8120",
+        "SSC/N8155",
+        "SSC/N8156",
+        "DGT/VSQ/N0102"
+      ],
+      "nsqfLevel": "Level 5",
+      "curriculum": [
+        {
+          "moduleCode": "SSC/N8120",
+          "title": "Develop tools, processes and mechanisms for continuous integration and delivery",
+          "estimatedHours": 120
+        },
+        {
+          "moduleCode": "SSC/N8155",
+          "title": "Develop and maintain CI/CD Pipelines",
+          "estimatedHours": 150
+        },
+        {
+          "moduleCode": "SSC/N8156",
+          "title": "Infrastructure management for training & deploying AI models",
+          "estimatedHours": 150
+        },
+        {
+          "moduleCode": "DGT/VSQ/N0102",
+          "title": "Employability NOS (60 Hrs)",
+          "estimatedHours": 60
+        }
+      ],
+      "learningOutcomes": [
+        "A DevOps Engineer is a key player in the software development lifecycle, responsible for bridging the gap between development, operations, and quality assurance teams. They design and maintain Continuous Integration and Continuous Delivery (CI/CD) pipelines to automate testing, building, and deployment processes, ensuring high-quality software delivery at speed. Utilizing tools like Terraform and Ansible, they automate the provisioning and configuration of infrastructure across various environments, while also implementing monitoring and logging solutions to optimize application performance. DevOps Engineers incorporate security practices (DevSecOps) into the development lifecycle, manage incident response strategies, and emphasize collaboration and documentation to foster continuous improvement within the organization. Through these efforts, they ensure that applications are robust, scalable, and aligned with business objectives..",
+        "Develop tools, processes and mechanisms for continuous integration and delivery (SSC/N8120)",
+        "Develop and maintain CI/CD Pipelines (SSC/N8155)",
+        "Infrastructure management for training & deploying AI models (SSC/N8156)",
+        "Employability NOS (60 Hrs) (DGT/VSQ/N0102)"
+      ],
+      "skillsCovered": [
+        "Develop tools, processes and mechanisms for continuous integration and delivery",
+        "Develop and maintain CI/CD Pipelines",
+        "Infrastructure management for training & deploying AI models",
+        "Employability NOS (60 Hrs)"
+      ],
+      "awardingBody": "IT-ITeS Sector Skills Council NASSCOM (SSC NASSCOM)",
+      "officialCourseUrl": "https://www.nqr.gov.in/qualifications/14617",
+      "supportingSourceUrls": [
+        {
+          "title": "Official NQR Qualification Record (QG-05-IT-045822025-V2-NASSCOM)",
+          "url": "https://www.nqr.gov.in/qualifications/14617",
+          "authority": "National Qualifications Register (NCVET / MSDE, Government of India)",
+          "sourceDate": "2020-09-22"
+        }
+      ],
+      "sourceUrl": "https://www.nqr.gov.in/qualifications/14617",
+      "sourceAuthority": "National Qualifications Register (nqr.gov.in)",
+      "sourceLastUpdated": "2025-01-23",
+      "officialValidTill": "2028-10-07",
+      "nearDuplicateFlag": false,
+      "verificationStatus": "officially_verified",
+      "inCuratedPilot": true,
+      "importedAt": "2026-12-06T17:03:31.167Z",
+      "caveats": [
+        "Official qualification metadata and NOS curriculum verified on NQR (https://www.nqr.gov.in/qualifications/14617).",
+        "PMKVY 4.0 scheme association is unconfirmed; listed as an official NSQF/NQR qualification only.",
+        "Live batch availability must be checked on Skill India Digital Hub."
+      ]
+    },
+    {
+      "courseId": "pilot_nqr-4131",
+      "sourceRowIndex": 2011,
+      "sourceLineNumber": 1,
+      "courseTitle": "Cloud Computing Associate",
+      "normalizedTitle": "cloud computing associate",
+      "sectorId": "it-ites",
+      "sector": "IT-ITeS",
+      "durationRaw": "540",
+      "durationUnitAsProvided": "hours",
+      "officialNotionalHours": 540,
+      "durationConflictFlag": false,
+      "durationSuspiciousFlag": false,
+      "durationDiscrepancyNote": null,
+      "eligibilityRaw": "UG 1st year · Completed · No Experience · None · UG 1st year · Pursuing · No Experience · None",
+      "normalizedEligibility": {
+        "summary": "UG 1st year · Completed · No Experience · None · UG 1st year · Pursuing · No Experience · None",
+        "acceptedEducationTiers": [
+          "12th_or_diploma_or_iti"
+        ]
+      },
+      "officialEligibilityText": "UG 1st year · Completed · No Experience · None · UG 1st year · Pursuing · No Experience · None",
+      "eligibilityAlternatives": [
+        "UG 1st year (Completed) (no prior experience required)",
+        "UG 1st year (Pursuing) (no prior experience required)"
+      ],
+      "schemeComponent": "STT",
+      "qualificationVerificationStatus": "verified",
+      "pmkvyAssociationStatus": "unverified",
+      "curriculumVerificationStatus": "verified",
+      "eligibilityVerificationStatus": "verified",
+      "durationVerificationStatus": "verified",
+      "availabilityVerificationStatus": "unavailable",
+      "relatedOccupationIds": [
+        "nqr-4131",
+        "nqr-14734",
+        "nqr-14617",
+        "nqr-13568",
+        "nqr-13488"
+      ],
+      "qualificationId": "QG-4.5-IT-00355-2023-V1-NIELIT",
+      "qpNosReferences": [
+        "NIE/ITS/N1210",
+        "NIE/ITS/N1211",
+        "NIE/ITS/N1212",
+        "NIE/ITS/N1213",
+        "NIE/ITS/N1214",
+        "NIE/ITS/N1215",
+        "NIE/ITS/N1216",
+        "NIE/ITS/N1217",
+        "DGT/VSQ/N0102",
+        "N/A"
+      ],
+      "nsqfLevel": "Level 4.5",
+      "curriculum": [
+        {
+          "moduleCode": "NIE/ITS/N1210",
+          "title": "NOS 1: Conceptualise Operating Systems (Windows and Linux)",
+          "estimatedHours": 60
+        },
+        {
+          "moduleCode": "NIE/ITS/N1211",
+          "title": "NOS 2: Introduction to Network Management",
+          "estimatedHours": 60
+        },
+        {
+          "moduleCode": "NIE/ITS/N1212",
+          "title": "NOS 3: Implementing Virtualization and Basics of Cloud Computing",
+          "estimatedHours": 120
+        },
+        {
+          "moduleCode": "NIE/ITS/N1213",
+          "title": "NOS 4: Conceptualise Advance Linux",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "NIE/ITS/N1214",
+          "title": "NOS 5: Managing Cloud Architecture with Open Stack",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "NIE/ITS/N1215",
+          "title": "NOS6: Emphasising Cloud Computing Services",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "NIE/ITS/N1216",
+          "title": "NOS 7: Conceptualise Docker and Containers",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "NIE/ITS/N1217",
+          "title": "NOS 8: Conceptualise Cloud Security",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "DGT/VSQ/N0102",
+          "title": "Employability Skills",
+          "estimatedHours": 60
+        },
+        {
+          "moduleCode": "N/A",
+          "title": "OJT / Project",
+          "estimatedHours": 90
+        }
+      ],
+      "learningOutcomes": [
+        "This course intends to build a sound Cloud Computing professional for the industry. Based on this belief the concepts of Docker and Cloud Security have been added into this module in order to enable the enrolled probationer to get abreast with the concept of containerization in which the writing of code and its deployment into production environment has been fine-tuned. Cyber security is the need of the hour and plays all the more a critical role in cloud computing environment.",
+        "NOS 1: Conceptualise Operating Systems (Windows and Linux) (NIE/ITS/N1210)",
+        "NOS 2: Introduction to Network Management (NIE/ITS/N1211)",
+        "NOS 3: Implementing Virtualization and Basics of Cloud Computing (NIE/ITS/N1212)",
+        "NOS 4: Conceptualise Advance Linux (NIE/ITS/N1213)",
+        "NOS 5: Managing Cloud Architecture with Open Stack (NIE/ITS/N1214)",
+        "NOS6: Emphasising Cloud Computing Services (NIE/ITS/N1215)",
+        "NOS 7: Conceptualise Docker and Containers (NIE/ITS/N1216)",
+        "NOS 8: Conceptualise Cloud Security (NIE/ITS/N1217)",
+        "Employability Skills (DGT/VSQ/N0102)",
+        "OJT / Project (N/A)"
+      ],
+      "skillsCovered": [
+        "NOS 1: Conceptualise Operating Systems (Windows and Linux)",
+        "NOS 2: Introduction to Network Management",
+        "NOS 3: Implementing Virtualization and Basics of Cloud Computing",
+        "NOS 4: Conceptualise Advance Linux",
+        "NOS 5: Managing Cloud Architecture with Open Stack",
+        "NOS6: Emphasising Cloud Computing Services",
+        "NOS 7: Conceptualise Docker and Containers",
+        "NOS 8: Conceptualise Cloud Security",
+        "Employability Skills",
+        "OJT / Project"
+      ],
+      "awardingBody": "National Institute of Electronics and Information Technology (NIELIT)",
+      "officialCourseUrl": "https://www.nqr.gov.in/qualifications/4131",
+      "supportingSourceUrls": [
+        {
+          "title": "Official NQR Qualification Record (QG-4.5-IT-00355-2023-V1-NIELIT)",
+          "url": "https://www.nqr.gov.in/qualifications/4131",
+          "authority": "National Qualifications Register (NCVET / MSDE, Government of India)",
+          "sourceDate": "2023-03-29"
+        }
+      ],
+      "sourceUrl": "https://www.nqr.gov.in/qualifications/4131",
+      "sourceAuthority": "National Qualifications Register (nqr.gov.in)",
+      "sourceLastUpdated": "2025-01-23",
+      "officialValidTill": "2026-03-29",
+      "nearDuplicateFlag": false,
+      "verificationStatus": "officially_verified",
+      "inCuratedPilot": true,
+      "importedAt": "2026-12-06T17:03:31.167Z",
+      "caveats": [
+        "Official qualification metadata and NOS curriculum verified on NQR (https://www.nqr.gov.in/qualifications/4131).",
+        "PMKVY 4.0 scheme association is unconfirmed; listed as an official NSQF/NQR qualification only.",
+        "Live batch availability must be checked on Skill India Digital Hub."
+      ]
+    },
+    {
+      "courseId": "pmkvy_row_0774",
+      "sourceRowIndex": 774,
+      "sourceLineNumber": 808,
+      "courseTitle": "Cybersecurity",
+      "normalizedTitle": "cybersecurity",
+      "sectorId": "it-ites",
+      "sector": "IT-ITeS",
+      "durationRaw": "10.00",
+      "durationUnitAsProvided": "hours",
+      "officialNotionalHours": 510,
+      "durationVerificationStatus": "needs_review",
+      "eligibilityRaw": "No Formal Education required",
+      "normalizedEligibility": {
+        "summary": "No Formal Education required",
+        "acceptedEducationTiers": [
+          "no_formal_education"
+        ]
+      },
+      "officialEligibilityText": "Completed 1st year of 3-year/ 4-years UG · None · No Experience · None · Pursuing 1st year of 3-year/ 4-years UG · Pursuing · No Experience · None",
+      "schemeComponent": "STT",
+      "pmkvyAssociationStatus": "unverified",
+      "relatedOccupationIds": [
+        "nqr-13272",
+        "nqr-4140",
+        "nqr-13568",
+        "nqr-13488",
+        "nqr-14734"
+      ],
+      "qualificationId": "QG-4.5-IT-01805-2024-V1-NASSCOM",
+      "nsqfLevel": "Level 4.5",
+      "curriculum": [
+        {
+          "moduleCode": "SSC/N0943 NOS Version 1",
+          "title": "Work organization and management for cybersecurity",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "SSC/N0944 NOS Version 1",
+          "title": "Communication and interpersonal skills for cybersecurity",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "SSC/N0945 NOS Version 1",
+          "title": "Secure systems design and creation",
+          "estimatedHours": 60
+        },
+        {
+          "moduleCode": "SSC/N0946 NOS Version 1",
+          "title": "SSC/N0946: Secure systems operation and maintenance",
+          "estimatedHours": 90
+        },
+        {
+          "moduleCode": "SSC/N0947 NOS Version 1",
+          "title": "Secure Systems Protection and defense",
+          "estimatedHours": 180
+        },
+        {
+          "moduleCode": "SSC/N0948 NOS Version 1",
+          "title": "Operations and Management",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "SSC/N0948 NOS Version 1",
+          "title": "Intelligence collection and analysis",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "SSC/N0950 NOS Version 1",
+          "title": "Investigation and Digital Forensics",
+          "estimatedHours": 60
+        }
+      ],
+      "learningOutcomes": [
+        "Individuals at this job are responsible for protecting an organization’s networks, systems, and data assets. They monitor security posture through vulnerability assessment/ penetration testing and implement suitable mitigation measures and disaster recovery plans. They also possess the necessary skills to perform forensic tasks.",
+        "Work organization and management for cybersecurity (SSC/N0943 NOS Version 1)",
+        "Communication and interpersonal skills for cybersecurity (SSC/N0944 NOS Version 1)",
+        "Secure systems design and creation (SSC/N0945 NOS Version 1)",
+        "SSC/N0946: Secure systems operation and maintenance (SSC/N0946 NOS Version 1)",
+        "Secure Systems Protection and defense (SSC/N0947 NOS Version 1)",
+        "Operations and Management (SSC/N0948 NOS Version 1)",
+        "Intelligence collection and analysis (SSC/N0948 NOS Version 1)",
+        "Investigation and Digital Forensics (SSC/N0950 NOS Version 1)"
+      ],
+      "skillsCovered": [
+        "Work organization and management for cybersecurity",
+        "Communication and interpersonal skills for cybersecurity",
+        "Secure systems design and creation",
+        "SSC/N0946: Secure systems operation and maintenance",
+        "Secure Systems Protection and defense",
+        "Operations and Management",
+        "Intelligence collection and analysis",
+        "Investigation and Digital Forensics"
+      ],
+      "awardingBody": "IT-ITeS Sector Skills Council NASSCOM (SSC NASSCOM)",
+      "officialCourseUrl": "https://www.nqr.gov.in/qualifications/10723",
+      "sourceUrl": "data/source/raw/pmkvy-course-list.md",
+      "sourceAuthority": "National Qualifications Register (nqr.gov.in) + Supplied SIDH/PMKVY Course List",
+      "sourceLastUpdated": "2025-01-23",
+      "officialValidTill": "2026-02-06",
+      "nearDuplicateFlag": false,
+      "verificationStatus": "officially_verified",
+      "importedAt": "2026-12-05T21:35:53.521Z",
+      "caveats": [
+        "Imported from supplied PMKVY course list (footer: List Last Updated on 23 January 2025).",
+        "Secondary table lists durationRaw=10.00, whereas official NQR record (QG-4.5-IT-01805-2024-V1-NASSCOM) specifies 510 notional hours.",
+        "Matched against official NQR qualification record QG-4.5-IT-01805-2024-V1-NASSCOM (https://www.nqr.gov.in/qualifications/10723). NQR confirms official NSQF qualification status; current PMKVY 4.0 batch/scheme enrolment on Skill India Digital Hub is not independently confirmed by NQR alone."
+      ],
+      "qpNosReferences": [
+        "SSC/N0943 NOS Version 1",
+        "SSC/N0944 NOS Version 1",
+        "SSC/N0945 NOS Version 1",
+        "SSC/N0946 NOS Version 1",
+        "SSC/N0947 NOS Version 1",
+        "SSC/N0948 NOS Version 1",
+        "SSC/N0950 NOS Version 1"
+      ],
+      "eligibilityAlternatives": [
+        "Completed 1st year of 3-year/ 4-years UG (no prior experience required)",
+        "Pursuing 1st year of 3-year/ 4-years UG (no prior experience required)"
+      ],
+      "durationConflictFlag": true,
+      "durationSuspiciousFlag": false,
+      "durationDiscrepancyNote": "Official NQR notional duration is 510 hours, whereas the secondary course list (2025-01-23) states \"10.00 hours\". Authoritative NQR hours are used.",
+      "supportingSourceUrls": [
+        {
+          "title": "Official NQR Qualification Record (QG-4.5-IT-01805-2024-V1-NASSCOM)",
+          "url": "https://www.nqr.gov.in/qualifications/10723",
+          "authority": "National Qualifications Register (NCVET / MSDE)",
+          "sourceDate": "2026-02-06"
+        }
+      ],
+      "qualificationVerificationStatus": "verified",
+      "curriculumVerificationStatus": "verified",
+      "eligibilityVerificationStatus": "verified",
+      "availabilityVerificationStatus": "unavailable",
+      "inCuratedPilot": true
+    },
+    {
+      "courseId": "pmkvy_row_0290",
+      "sourceRowIndex": 290,
+      "sourceLineNumber": 324,
+      "courseTitle": "Essentials of Defect life Cycle Management",
+      "normalizedTitle": "essentials of defect life cycle management",
+      "sectorId": "it-ites",
+      "sector": "IT-ITeS",
+      "durationRaw": "8.00",
+      "durationUnitAsProvided": "hours",
+      "officialNotionalHours": 7,
+      "durationVerificationStatus": "verified",
+      "eligibilityRaw": "Graduate",
+      "normalizedEligibility": {
+        "summary": "Graduate",
+        "acceptedEducationTiers": [
+          "graduate"
+        ]
+      },
+      "officialEligibilityText": "UG 1st year · Pursuing · No Experience · None",
+      "schemeComponent": null,
+      "pmkvyAssociationStatus": "unverified",
+      "relatedOccupationIds": [
+        "nqr-13568",
+        "nqr-13499",
+        "nqr-13434",
+        "nqr-13488",
+        "nqr-11391"
+      ],
+      "qualificationId": "NM-4.5-IT-02686-2024-V1-HCL",
+      "nsqfLevel": "Level 4.5",
+      "curriculum": [
+        {
+          "moduleCode": "HCLT/N0022/IT/2024",
+          "title": "Essentials of Defect Life Cycle Management",
+          "estimatedHours": 7.5
+        }
+      ],
+      "learningOutcomes": [
+        "Responsible for overseeing the entire defect lifecycle and ensuring effective tracking and resolution of defects identified during the software development process. You will work closely with cross-functional teams to identify, prioritize, and resolve defects to ensure the delivery of high-quality software products.",
+        "Essentials of Defect Life Cycle Management (HCLT/N0022/IT/2024)"
+      ],
+      "skillsCovered": [
+        "Essentials of Defect Life Cycle Management"
+      ],
+      "awardingBody": "HCL Technologies",
+      "officialCourseUrl": "https://www.nqr.gov.in/qualifications/12107",
+      "sourceUrl": "data/source/raw/pmkvy-course-list.md",
+      "sourceAuthority": "National Qualifications Register (nqr.gov.in) + Supplied SIDH/PMKVY Course List",
+      "sourceLastUpdated": "2025-01-23",
+      "officialValidTill": "2027-05-30",
+      "nearDuplicateFlag": false,
+      "verificationStatus": "officially_verified",
+      "importedAt": "2026-12-05T21:35:53.521Z",
+      "caveats": [
+        "Imported from supplied PMKVY course list (footer: List Last Updated on 23 January 2025).",
+        "Matched against official NQR qualification record NM-4.5-IT-02686-2024-V1-HCL (https://www.nqr.gov.in/qualifications/12107). NQR confirms official NSQF qualification status; current PMKVY 4.0 batch/scheme enrolment on Skill India Digital Hub is not independently confirmed by NQR alone."
+      ],
+      "qpNosReferences": [
+        "HCLT/N0022/IT/2024"
+      ],
+      "eligibilityAlternatives": [
+        "UG 1st year (Pursuing) (no prior experience required)"
+      ],
+      "durationConflictFlag": false,
+      "durationSuspiciousFlag": false,
+      "durationDiscrepancyNote": null,
+      "supportingSourceUrls": [
+        {
+          "title": "Official NQR Qualification Record (NM-4.5-IT-02686-2024-V1-HCL)",
+          "url": "https://www.nqr.gov.in/qualifications/12107",
+          "authority": "National Qualifications Register (NCVET / MSDE)",
+          "sourceDate": "2027-05-30"
+        }
+      ],
+      "qualificationVerificationStatus": "verified",
+      "curriculumVerificationStatus": "verified",
+      "eligibilityVerificationStatus": "verified",
+      "availabilityVerificationStatus": "unavailable",
+      "inCuratedPilot": true
+    },
+    {
+      "courseId": "pmkvy_row_0289",
+      "sourceRowIndex": 289,
+      "sourceLineNumber": 323,
+      "courseTitle": "Essentials of Test Planning and Progress Monitoring",
+      "normalizedTitle": "essentials of test planning and progress monitoring",
+      "sectorId": "it-ites",
+      "sector": "IT-ITeS",
+      "durationRaw": "8.00",
+      "durationUnitAsProvided": "hours",
+      "officialNotionalHours": 7,
+      "durationVerificationStatus": "verified",
+      "eligibilityRaw": "Graduate",
+      "normalizedEligibility": {
+        "summary": "Graduate",
+        "acceptedEducationTiers": [
+          "graduate"
+        ]
+      },
+      "officialEligibilityText": "UG 1st year · Pursuing · No Experience · None",
+      "schemeComponent": null,
+      "pmkvyAssociationStatus": "unverified",
+      "relatedOccupationIds": [
+        "nqr-13568",
+        "nqr-13499",
+        "nqr-13434",
+        "nqr-13488",
+        "nqr-11391"
+      ],
+      "qualificationId": "NM-4.5-IT-02683-2024-V1-HCL",
+      "nsqfLevel": "Level 4.5",
+      "curriculum": [
+        {
+          "moduleCode": "HCLT/N0019/IT/2024",
+          "title": "Essentials of Test Planning and Progress Monitoring",
+          "estimatedHours": 7.5
+        }
+      ],
+      "learningOutcomes": [
+        "Automation tester develops test plan document that provides the software lifecycle, schedule roles and responsibilities, and the progress of the project based on the requirements.",
+        "Essentials of Test Planning and Progress Monitoring (HCLT/N0019/IT/2024)"
+      ],
+      "skillsCovered": [
+        "Essentials of Test Planning and Progress Monitoring"
+      ],
+      "awardingBody": "HCL Technologies",
+      "officialCourseUrl": "https://www.nqr.gov.in/qualifications/12103",
+      "sourceUrl": "data/source/raw/pmkvy-course-list.md",
+      "sourceAuthority": "National Qualifications Register (nqr.gov.in) + Supplied SIDH/PMKVY Course List",
+      "sourceLastUpdated": "2025-01-23",
+      "officialValidTill": "2027-05-30",
+      "nearDuplicateFlag": false,
+      "verificationStatus": "officially_verified",
+      "importedAt": "2026-12-05T21:35:53.521Z",
+      "caveats": [
+        "Imported from supplied PMKVY course list (footer: List Last Updated on 23 January 2025).",
+        "Matched against official NQR qualification record NM-4.5-IT-02683-2024-V1-HCL (https://www.nqr.gov.in/qualifications/12103). NQR confirms official NSQF qualification status; current PMKVY 4.0 batch/scheme enrolment on Skill India Digital Hub is not independently confirmed by NQR alone."
+      ],
+      "qpNosReferences": [
+        "HCLT/N0019/IT/2024"
+      ],
+      "eligibilityAlternatives": [
+        "UG 1st year (Pursuing) (no prior experience required)"
+      ],
+      "durationConflictFlag": false,
+      "durationSuspiciousFlag": false,
+      "durationDiscrepancyNote": null,
+      "supportingSourceUrls": [
+        {
+          "title": "Official NQR Qualification Record (NM-4.5-IT-02683-2024-V1-HCL)",
+          "url": "https://www.nqr.gov.in/qualifications/12103",
+          "authority": "National Qualifications Register (NCVET / MSDE)",
+          "sourceDate": "2027-05-30"
+        }
+      ],
+      "qualificationVerificationStatus": "verified",
+      "curriculumVerificationStatus": "verified",
+      "eligibilityVerificationStatus": "verified",
+      "availabilityVerificationStatus": "unavailable",
+      "inCuratedPilot": true
+    },
+    {
+      "courseId": "pmkvy_row_0868",
+      "sourceRowIndex": 868,
+      "sourceLineNumber": 902,
+      "courseTitle": "Exploratory Data Analysis",
+      "normalizedTitle": "exploratory data analysis",
+      "sectorId": "it-ites",
+      "sector": "IT-ITeS",
+      "durationRaw": "5.00",
+      "durationUnitAsProvided": "hours",
+      "officialNotionalHours": 45,
+      "durationVerificationStatus": "needs_review",
+      "eligibilityRaw": "12th Pass, ITI, Diploma",
+      "normalizedEligibility": {
+        "summary": "12th Pass, ITI, Diploma",
+        "acceptedEducationTiers": [
+          "12th_or_diploma_or_iti"
+        ]
+      },
+      "officialEligibilityText": "Pursuing 2nd year of 3-year/ 4-years UG · with courses related to Engg./Science · No Experience · None · Completed 2nd year of 3-year/ 4-years UG · with courses related to Engg./Science · 1.5 Years · None",
+      "schemeComponent": null,
+      "pmkvyAssociationStatus": "unverified",
+      "relatedOccupationIds": [
+        "nqr-4239",
+        "nqr-11641",
+        "nqr-13568",
+        "nqr-14558"
+      ],
+      "qualificationId": "NG-05-IT-02727-2024-V1-NASSCOM",
+      "nsqfLevel": "Level 5",
+      "curriculum": [
+        {
+          "moduleCode": "SSC/N8142",
+          "title": "Exploratory Data Analysis",
+          "estimatedHours": 45
+        }
+      ],
+      "learningOutcomes": [
+        "This NOS is about using a variety of techniques to perform exploratory analysis to describe and summarize data for internal and external clients.",
+        "Exploratory Data Analysis (SSC/N8142)"
+      ],
+      "skillsCovered": [
+        "Exploratory Data Analysis"
+      ],
+      "awardingBody": "IT-ITeS Sector Skills Council NASSCOM (SSC NASSCOM)",
+      "officialCourseUrl": "https://www.nqr.gov.in/qualifications/11916",
+      "sourceUrl": "data/source/raw/pmkvy-course-list.md",
+      "sourceAuthority": "National Qualifications Register (nqr.gov.in) + Supplied SIDH/PMKVY Course List",
+      "sourceLastUpdated": "2025-01-23",
+      "officialValidTill": "2027-05-30",
+      "nearDuplicateFlag": false,
+      "verificationStatus": "officially_verified",
+      "importedAt": "2026-12-05T21:35:53.521Z",
+      "caveats": [
+        "Imported from supplied PMKVY course list (footer: List Last Updated on 23 January 2025).",
+        "Secondary table lists durationRaw=5.00, whereas official NQR record (NG-05-IT-02727-2024-V1-NASSCOM) specifies 45 notional hours.",
+        "Matched against official NQR qualification record NG-05-IT-02727-2024-V1-NASSCOM (https://www.nqr.gov.in/qualifications/11916). NQR confirms official NSQF qualification status; current PMKVY 4.0 batch/scheme enrolment on Skill India Digital Hub is not independently confirmed by NQR alone."
+      ],
+      "qpNosReferences": [
+        "SSC/N8142"
+      ],
+      "eligibilityAlternatives": [
+        "Pursuing 2nd year of 3-year/ 4-years UG with courses related to Engg./Science (no prior experience required)",
+        "Completed 2nd year of 3-year/ 4-years UG with courses related to Engg./Science with 1.5 Years relevant experience"
+      ],
+      "durationConflictFlag": true,
+      "durationSuspiciousFlag": false,
+      "durationDiscrepancyNote": "Official NQR notional duration is 45 hours, whereas the secondary course list (2025-01-23) states \"5.00 hours\". Authoritative NQR hours are used.",
+      "supportingSourceUrls": [
+        {
+          "title": "Official NQR Qualification Record (NG-05-IT-02727-2024-V1-NASSCOM)",
+          "url": "https://www.nqr.gov.in/qualifications/11916",
+          "authority": "National Qualifications Register (NCVET / MSDE)",
+          "sourceDate": "2027-05-30"
+        }
+      ],
+      "qualificationVerificationStatus": "verified",
+      "curriculumVerificationStatus": "verified",
+      "eligibilityVerificationStatus": "verified",
+      "availabilityVerificationStatus": "unavailable",
+      "inCuratedPilot": true
+    },
+    {
+      "courseId": "pilot_nqr-14250",
+      "sourceRowIndex": 2006,
+      "sourceLineNumber": 1,
+      "courseTitle": "Full Stack Development Associate",
+      "normalizedTitle": "full stack development associate",
+      "sectorId": "it-ites",
+      "sector": "IT-ITeS",
+      "durationRaw": "390",
+      "durationUnitAsProvided": "hours",
+      "officialNotionalHours": 390,
+      "durationConflictFlag": false,
+      "durationSuspiciousFlag": false,
+      "durationDiscrepancyNote": null,
+      "eligibilityRaw": "12th · Passed · No Experience · None · 10th · Passed · 3 years · None",
+      "normalizedEligibility": {
+        "summary": "12th · Passed · No Experience · None · 10th · Passed · 3 years · None",
+        "acceptedEducationTiers": [
+          "10th_pass",
+          "12th_or_diploma_or_iti"
+        ]
+      },
+      "officialEligibilityText": "12th · Passed · No Experience · None · 10th · Passed · 3 years · None",
+      "eligibilityAlternatives": [
+        "12th (Passed) (no prior experience required)",
+        "10th (Passed) with 3 years relevant experience"
+      ],
+      "schemeComponent": "STT",
+      "qualificationVerificationStatus": "verified",
+      "pmkvyAssociationStatus": "unverified",
+      "curriculumVerificationStatus": "verified",
+      "eligibilityVerificationStatus": "verified",
+      "durationVerificationStatus": "verified",
+      "availabilityVerificationStatus": "unavailable",
+      "relatedOccupationIds": [
+        "nqr-14250",
+        "nqr-13568",
+        "nqr-13488",
+        "nqr-13434",
+        "nqr-13531",
+        "nqr-13255",
+        "nqr-10922",
+        "nqr-11391"
+      ],
+      "qualificationId": "QG-04-IT-04172-2025-V2-NIELIT",
+      "qpNosReferences": [
+        "NIE/ITS/N0705",
+        "NIE/ITS/N0702",
+        "NIE/ITS/N0703",
+        "DGT/VSQ/N0101",
+        "NIE/SSC/N0705"
+      ],
+      "nsqfLevel": "Level 4",
+      "curriculum": [
+        {
+          "moduleCode": "NIE/ITS/N0705",
+          "title": "Design and Development of Front-End Application and managing and maintaining web source code",
+          "estimatedHours": 120
+        },
+        {
+          "moduleCode": "NIE/ITS/N0702",
+          "title": "Implementation of Backend Python programming (functional and OOPs)",
+          "estimatedHours": 90
+        },
+        {
+          "moduleCode": "NIE/ITS/N0703",
+          "title": "Database connectivity with MySQL and Dynamic Web Application Development using Django and Front-end Technologies(HTML/CSS/ JavaScripts/Bootstrap)",
+          "estimatedHours": 90
+        },
+        {
+          "moduleCode": "DGT/VSQ/N0101",
+          "title": "Employability Skills",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "NIE/SSC/N0705",
+          "title": "OJT/Project",
+          "estimatedHours": 60
+        }
+      ],
+      "learningOutcomes": [
+        "Nature: The programme encompasses people’s skills, trust, and ability to use technologies responsibly and effectively for broader socio-economic benefits. After completion of this course, students are able to practices as a full stack developer. Purpose: ● Able to understand the flow of website creation and its implementation. ● The candidate will be able to do Client-side programming and scripting such as Web Site maintenance, Front end, Backend and database Developer. Further getting exposure he/she may be able to do Server-Side Programming also Web Developer is responsible for the coding, design and layout of a website according to a company's specifications. As the role takes into consideration user experience and function, a certain level of both graphic design and computer programming is necessary.",
+        "Design and Development of Front-End Application and managing and maintaining web source code (NIE/ITS/N0705)",
+        "Implementation of Backend Python programming (functional and OOPs) (NIE/ITS/N0702)",
+        "Database connectivity with MySQL and Dynamic Web Application Development using Django and Front-end Technologies(HTML/CSS/ JavaScripts/Bootstrap) (NIE/ITS/N0703)",
+        "Employability Skills (DGT/VSQ/N0101)",
+        "OJT/Project (NIE/SSC/N0705)"
+      ],
+      "skillsCovered": [
+        "Design and Development of Front-End Application and managing and maintaining web source code",
+        "Implementation of Backend Python programming (functional and OOPs)",
+        "Database connectivity with MySQL and Dynamic Web Application Development using Django and Front-end Technologies(HTML/CSS/ JavaScripts/Bootstrap)",
+        "Employability Skills",
+        "OJT/Project"
+      ],
+      "awardingBody": "National Institute of Electronics and Information Technology (NIELIT)",
+      "officialCourseUrl": "https://www.nqr.gov.in/qualifications/14250",
+      "supportingSourceUrls": [
+        {
+          "title": "Official NQR Qualification Record (QG-04-IT-04172-2025-V2-NIELIT)",
+          "url": "https://www.nqr.gov.in/qualifications/14250",
+          "authority": "National Qualifications Register (NCVET / MSDE, Government of India)",
+          "sourceDate": "2025-05-08"
+        }
+      ],
+      "sourceUrl": "https://www.nqr.gov.in/qualifications/14250",
+      "sourceAuthority": "National Qualifications Register (nqr.gov.in)",
+      "sourceLastUpdated": "2025-01-23",
+      "officialValidTill": "2028-05-08",
+      "nearDuplicateFlag": false,
+      "verificationStatus": "officially_verified",
+      "inCuratedPilot": true,
+      "importedAt": "2026-12-06T17:03:31.167Z",
+      "caveats": [
+        "Official qualification metadata and NOS curriculum verified on NQR (https://www.nqr.gov.in/qualifications/14250).",
+        "PMKVY 4.0 scheme association is unconfirmed; listed as an official NSQF/NQR qualification only.",
+        "Live batch availability must be checked on Skill India Digital Hub."
+      ]
+    },
+    {
+      "courseId": "pmkvy_row_0278",
+      "sourceRowIndex": 278,
+      "sourceLineNumber": 312,
+      "courseTitle": "Introduction to Integration, System and Acceptance Testing",
+      "normalizedTitle": "introduction to integration system and acceptance testing",
+      "sectorId": "it-ites",
+      "sector": "IT-ITeS",
+      "durationRaw": "8.00",
+      "durationUnitAsProvided": "hours",
+      "officialNotionalHours": 7,
+      "durationVerificationStatus": "verified",
+      "eligibilityRaw": "Graduate",
+      "normalizedEligibility": {
+        "summary": "Graduate",
+        "acceptedEducationTiers": [
+          "graduate"
+        ]
+      },
+      "officialEligibilityText": "UG 1st year · Pursuing · No Experience · None",
+      "schemeComponent": null,
+      "pmkvyAssociationStatus": "unverified",
+      "relatedOccupationIds": [
+        "nqr-13568",
+        "nqr-13499",
+        "nqr-13434",
+        "nqr-13488",
+        "nqr-11391"
+      ],
+      "qualificationId": "NM-4.5-IT-02685-2024-V1-HCL",
+      "nsqfLevel": "Level 4.5",
+      "curriculum": [
+        {
+          "moduleCode": "HCLT/N0021/IT/2024",
+          "title": "Introduction to Integration, System and Acceptance Testing",
+          "estimatedHours": 7.5
+        }
+      ],
+      "learningOutcomes": [
+        "As an Integration, System, and Acceptance Testing Engineer, they will be responsible for planning, designing, executing, and documenting integration, system, and acceptance tests for software products. They will work closely with cross-functional teams to ensure that software solutions meet quality standards and functional requirements.",
+        "Introduction to Integration, System and Acceptance Testing (HCLT/N0021/IT/2024)"
+      ],
+      "skillsCovered": [
+        "Introduction to Integration, System and Acceptance Testing"
+      ],
+      "awardingBody": "HCL Technologies",
+      "officialCourseUrl": "https://www.nqr.gov.in/qualifications/12106",
+      "sourceUrl": "data/source/raw/pmkvy-course-list.md",
+      "sourceAuthority": "National Qualifications Register (nqr.gov.in) + Supplied SIDH/PMKVY Course List",
+      "sourceLastUpdated": "2025-01-23",
+      "officialValidTill": "2027-05-30",
+      "nearDuplicateFlag": false,
+      "verificationStatus": "officially_verified",
+      "importedAt": "2026-12-05T21:35:53.521Z",
+      "caveats": [
+        "Imported from supplied PMKVY course list (footer: List Last Updated on 23 January 2025).",
+        "Matched against official NQR qualification record NM-4.5-IT-02685-2024-V1-HCL (https://www.nqr.gov.in/qualifications/12106). NQR confirms official NSQF qualification status; current PMKVY 4.0 batch/scheme enrolment on Skill India Digital Hub is not independently confirmed by NQR alone."
+      ],
+      "qpNosReferences": [
+        "HCLT/N0021/IT/2024"
+      ],
+      "eligibilityAlternatives": [
+        "UG 1st year (Pursuing) (no prior experience required)"
+      ],
+      "durationConflictFlag": false,
+      "durationSuspiciousFlag": false,
+      "durationDiscrepancyNote": null,
+      "supportingSourceUrls": [
+        {
+          "title": "Official NQR Qualification Record (NM-4.5-IT-02685-2024-V1-HCL)",
+          "url": "https://www.nqr.gov.in/qualifications/12106",
+          "authority": "National Qualifications Register (NCVET / MSDE)",
+          "sourceDate": "2027-05-30"
+        }
+      ],
+      "qualificationVerificationStatus": "verified",
+      "curriculumVerificationStatus": "verified",
+      "eligibilityVerificationStatus": "verified",
+      "availabilityVerificationStatus": "unavailable",
+      "inCuratedPilot": true
+    },
+    {
+      "courseId": "pilot_nqr-4239",
+      "sourceRowIndex": 2010,
+      "sourceLineNumber": 1,
+      "courseTitle": "Junior Data Analyst",
+      "normalizedTitle": "junior data analyst",
+      "sectorId": "it-ites",
+      "sector": "IT-ITeS",
+      "durationRaw": "540",
+      "durationUnitAsProvided": "hours",
+      "officialNotionalHours": 540,
+      "durationConflictFlag": false,
+      "durationSuspiciousFlag": false,
+      "durationDiscrepancyNote": null,
+      "eligibilityRaw": "UG 1st year · Completed · No Experience · None · UG 1st year · Pursuing · No Experience · None",
+      "normalizedEligibility": {
+        "summary": "UG 1st year · Completed · No Experience · None · UG 1st year · Pursuing · No Experience · None",
+        "acceptedEducationTiers": [
+          "12th_or_diploma_or_iti"
+        ]
+      },
+      "officialEligibilityText": "UG 1st year · Completed · No Experience · None · UG 1st year · Pursuing · No Experience · None",
+      "eligibilityAlternatives": [
+        "UG 1st year (Completed) (no prior experience required)",
+        "UG 1st year (Pursuing) (no prior experience required)"
+      ],
+      "schemeComponent": "STT",
+      "qualificationVerificationStatus": "verified",
+      "pmkvyAssociationStatus": "unverified",
+      "curriculumVerificationStatus": "verified",
+      "eligibilityVerificationStatus": "verified",
+      "durationVerificationStatus": "verified",
+      "availabilityVerificationStatus": "unavailable",
+      "relatedOccupationIds": [
+        "nqr-4239",
+        "nqr-11641",
+        "nqr-13568",
+        "nqr-14558"
+      ],
+      "qualificationId": "QG-4.5-IT-00349-2023-V1-NIELIT",
+      "qpNosReferences": [
+        "NIE/ITS/N14054",
+        "NIE/ITS/N14055",
+        "NIE/ITS/N14056",
+        "NIE/ITS/N14057",
+        "NIE/ITS/N14058",
+        "NIE/ITS/N14059",
+        "NIE/ITS/N14060",
+        "NIE/ITS/N14061",
+        "NIE/ITS/N14062",
+        "DGT/VSQ/N0102",
+        "N/A"
+      ],
+      "nsqfLevel": "Level 4.5",
+      "curriculum": [
+        {
+          "moduleCode": "NIE/ITS/N14054",
+          "title": "Perform basic calculation using spreadsheet",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "NIE/ITS/N14055",
+          "title": "Manage structured data",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "NIE/ITS/N14056",
+          "title": "Analyse data using spreadsheet tool",
+          "estimatedHours": 90
+        },
+        {
+          "moduleCode": "NIE/ITS/N14057",
+          "title": "Manage data in Open source tool",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "NIE/ITS/N14058",
+          "title": "Visualize data graphically",
+          "estimatedHours": 60
+        },
+        {
+          "moduleCode": "NIE/ITS/N14059",
+          "title": "Installation of Hadoop Framework and Java Programming",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "NIE/ITS/N14060",
+          "title": "Manage big data using hadoop",
+          "estimatedHours": 60
+        },
+        {
+          "moduleCode": "NIE/ITS/N14061",
+          "title": "Front end application development Front end application development",
+          "estimatedHours": 60
+        },
+        {
+          "moduleCode": "NIE/ITS/N14062",
+          "title": "Implementation of use cases of Data Analytics",
+          "estimatedHours": 60
+        },
+        {
+          "moduleCode": "DGT/VSQ/N0102",
+          "title": "Employability skill (B)",
+          "estimatedHours": 60
+        },
+        {
+          "moduleCode": "N/A",
+          "title": "OJT/Project (C)",
+          "estimatedHours": 30
+        }
+      ],
+      "learningOutcomes": [
+        "The Junior Data Analyst Qualification is meant to develop the front end and Implementation of use cases of Data Analytics. The Data Analyst Associate Qualification is meant to inculcate the basic skills of data handling, processing and visualization. The trained learner will be able to view data in summary and aggregated form, he/she would able to formulate equation for prediction. Inculcate the basic skills of Hadoop Framework and programming experience of core Java. Training in different tools of Hadoop like Map Reduce, Hive will increase the exposure to the analytics field.",
+        "Perform basic calculation using spreadsheet (NIE/ITS/N14054)",
+        "Manage structured data (NIE/ITS/N14055)",
+        "Analyse data using spreadsheet tool (NIE/ITS/N14056)",
+        "Manage data in Open source tool (NIE/ITS/N14057)",
+        "Visualize data graphically (NIE/ITS/N14058)",
+        "Installation of Hadoop Framework and Java Programming (NIE/ITS/N14059)",
+        "Manage big data using hadoop (NIE/ITS/N14060)",
+        "Front end application development Front end application development (NIE/ITS/N14061)",
+        "Implementation of use cases of Data Analytics (NIE/ITS/N14062)",
+        "Employability skill (B) (DGT/VSQ/N0102)",
+        "OJT/Project (C) (N/A)"
+      ],
+      "skillsCovered": [
+        "Perform basic calculation using spreadsheet",
+        "Manage structured data",
+        "Analyse data using spreadsheet tool",
+        "Manage data in Open source tool",
+        "Visualize data graphically",
+        "Installation of Hadoop Framework and Java Programming",
+        "Manage big data using hadoop",
+        "Front end application development Front end application development",
+        "Implementation of use cases of Data Analytics",
+        "Employability skill (B)",
+        "OJT/Project (C)"
+      ],
+      "awardingBody": "National Institute of Electronics and Information Technology (NIELIT)",
+      "officialCourseUrl": "https://www.nqr.gov.in/qualifications/4239",
+      "supportingSourceUrls": [
+        {
+          "title": "Official NQR Qualification Record (QG-4.5-IT-00349-2023-V1-NIELIT)",
+          "url": "https://www.nqr.gov.in/qualifications/4239",
+          "authority": "National Qualifications Register (NCVET / MSDE, Government of India)",
+          "sourceDate": "2023-03-29"
+        }
+      ],
+      "sourceUrl": "https://www.nqr.gov.in/qualifications/4239",
+      "sourceAuthority": "National Qualifications Register (nqr.gov.in)",
+      "sourceLastUpdated": "2025-01-23",
+      "officialValidTill": "2026-03-29",
+      "nearDuplicateFlag": false,
+      "verificationStatus": "officially_verified",
+      "inCuratedPilot": true,
+      "importedAt": "2026-12-06T17:03:31.167Z",
+      "caveats": [
+        "Official qualification metadata and NOS curriculum verified on NQR (https://www.nqr.gov.in/qualifications/4239).",
+        "PMKVY 4.0 scheme association is unconfirmed; listed as an official NSQF/NQR qualification only.",
+        "Live batch availability must be checked on Skill India Digital Hub."
+      ]
+    },
+    {
+      "courseId": "pilot_nqr-13255",
+      "sourceRowIndex": 2008,
+      "sourceLineNumber": 1,
+      "courseTitle": "MERN Stack Developer",
+      "normalizedTitle": "mern stack developer",
+      "sectorId": "it-ites",
+      "sector": "IT-ITeS",
+      "durationRaw": "540",
+      "durationUnitAsProvided": "hours",
+      "officialNotionalHours": 540,
+      "durationConflictFlag": false,
+      "durationSuspiciousFlag": false,
+      "durationDiscrepancyNote": null,
+      "eligibilityRaw": "Completed 2nd year of 3-year/ 4-years UG · None · No Experience · None · 2 year Diploma after 12th · Completed · No Experience · None",
+      "normalizedEligibility": {
+        "summary": "Completed 2nd year of 3-year/ 4-years UG · None · No Experience · None · 2 year Diploma after 12th · Completed · No Experience · None",
+        "acceptedEducationTiers": [
+          "12th_or_diploma_or_iti"
+        ]
+      },
+      "officialEligibilityText": "Completed 2nd year of 3-year/ 4-years UG · None · No Experience · None · 2 year Diploma after 12th · Completed · No Experience · None",
+      "eligibilityAlternatives": [
+        "Completed 2nd year of 3-year/ 4-years UG (no prior experience required)",
+        "2 year Diploma after 12th (Completed) (no prior experience required)"
+      ],
+      "schemeComponent": "STT",
+      "qualificationVerificationStatus": "verified",
+      "pmkvyAssociationStatus": "unverified",
+      "curriculumVerificationStatus": "verified",
+      "eligibilityVerificationStatus": "verified",
+      "durationVerificationStatus": "verified",
+      "availabilityVerificationStatus": "unavailable",
+      "relatedOccupationIds": [
+        "nqr-13255",
+        "nqr-13568",
+        "nqr-13488",
+        "nqr-13434",
+        "nqr-13531",
+        "nqr-14250",
+        "nqr-10922",
+        "nqr-11391"
+      ],
+      "qualificationId": "QG-05-IT-03518-2025-V1-ASAP",
+      "qpNosReferences": [
+        "ASP/ITS/N0501",
+        "ASP/ITS/N0502",
+        "ASP/ITS/N0503",
+        "ASP/ITS/N0504",
+        "ASP/ITS/N0505",
+        "ASP/ITS/N0506",
+        "ASP/ITS/N0507",
+        "DGT/VSQ/N0102"
+      ],
+      "nsqfLevel": "Level 5",
+      "curriculum": [
+        {
+          "moduleCode": "ASP/ITS/N0501",
+          "title": "Introduction to MERN",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "ASP/ITS/N0502",
+          "title": "Javascript and Typescript Fundamentals",
+          "estimatedHours": 90
+        },
+        {
+          "moduleCode": "ASP/ITS/N0503",
+          "title": "Building Web applications with React and Next.js",
+          "estimatedHours": 90
+        },
+        {
+          "moduleCode": "ASP/ITS/N0504",
+          "title": "Building with Database: MongoDB for developers",
+          "estimatedHours": 60
+        },
+        {
+          "moduleCode": "ASP/ITS/N0505",
+          "title": "NodeJS for Backend development",
+          "estimatedHours": 60
+        },
+        {
+          "moduleCode": "ASP/ITS/N0506",
+          "title": "On-the-job training",
+          "estimatedHours": 90
+        },
+        {
+          "moduleCode": "ASP/ITS/N0507",
+          "title": "PROJECT",
+          "estimatedHours": 60
+        },
+        {
+          "moduleCode": "DGT/VSQ/N0102",
+          "title": "EMPLOYABILITY",
+          "estimatedHours": 60
+        }
+      ],
+      "learningOutcomes": [
+        "This comprehensive certificate program equips the students to build modern, interactive web applications with frameworks like ReactJS and Next.js, while mastering data management with databases like MySQL and MongoDB, all powered by server-side development with Node.js and modern development practices.",
+        "Introduction to MERN (ASP/ITS/N0501)",
+        "Javascript and Typescript Fundamentals (ASP/ITS/N0502)",
+        "Building Web applications with React and Next.js (ASP/ITS/N0503)",
+        "Building with Database: MongoDB for developers (ASP/ITS/N0504)",
+        "NodeJS for Backend development (ASP/ITS/N0505)",
+        "On-the-job training (ASP/ITS/N0506)",
+        "PROJECT (ASP/ITS/N0507)",
+        "EMPLOYABILITY (DGT/VSQ/N0102)"
+      ],
+      "skillsCovered": [
+        "Introduction to MERN",
+        "Javascript and Typescript Fundamentals",
+        "Building Web applications with React and Next.js",
+        "Building with Database: MongoDB for developers",
+        "NodeJS for Backend development",
+        "On-the-job training",
+        "PROJECT",
+        "EMPLOYABILITY"
+      ],
+      "awardingBody": "Additional Skill Acquisition Programme, Government of Kerala",
+      "officialCourseUrl": "https://www.nqr.gov.in/qualifications/13255",
+      "supportingSourceUrls": [
+        {
+          "title": "Official NQR Qualification Record (QG-05-IT-03518-2025-V1-ASAP)",
+          "url": "https://www.nqr.gov.in/qualifications/13255",
+          "authority": "National Qualifications Register (NCVET / MSDE, Government of India)",
+          "sourceDate": "2025-02-18"
+        }
+      ],
+      "sourceUrl": "https://www.nqr.gov.in/qualifications/13255",
+      "sourceAuthority": "National Qualifications Register (nqr.gov.in)",
+      "sourceLastUpdated": "2025-01-23",
+      "officialValidTill": "2028-02-18",
+      "nearDuplicateFlag": false,
+      "verificationStatus": "officially_verified",
+      "inCuratedPilot": true,
+      "importedAt": "2026-12-06T17:03:31.167Z",
+      "caveats": [
+        "Official qualification metadata and NOS curriculum verified on NQR (https://www.nqr.gov.in/qualifications/13255).",
+        "PMKVY 4.0 scheme association is unconfirmed; listed as an official NSQF/NQR qualification only.",
+        "Live batch availability must be checked on Skill India Digital Hub."
+      ]
+    },
+    {
+      "courseId": "pilot_nqr-13499",
+      "sourceRowIndex": 2007,
+      "sourceLineNumber": 1,
+      "courseTitle": "Software Test Engineer",
+      "normalizedTitle": "software test engineer",
+      "sectorId": "it-ites",
+      "sector": "IT-ITeS",
+      "durationRaw": "450",
+      "durationUnitAsProvided": "hours",
+      "officialNotionalHours": 450,
+      "durationConflictFlag": false,
+      "durationSuspiciousFlag": false,
+      "durationDiscrepancyNote": null,
+      "eligibilityRaw": "12th · Passed · No Experience · None · 10th · Passed · 1.5 Years · None",
+      "normalizedEligibility": {
+        "summary": "12th · Passed · No Experience · None · 10th · Passed · 1.5 Years · None",
+        "acceptedEducationTiers": [
+          "10th_pass",
+          "12th_or_diploma_or_iti"
+        ]
+      },
+      "officialEligibilityText": "12th · Passed · No Experience · None · 10th · Passed · 1.5 Years · None",
+      "eligibilityAlternatives": [
+        "12th (Passed) (no prior experience required)",
+        "10th (Passed) with 1.5 Years relevant experience"
+      ],
+      "schemeComponent": null,
+      "qualificationVerificationStatus": "verified",
+      "pmkvyAssociationStatus": "unverified",
+      "curriculumVerificationStatus": "verified",
+      "eligibilityVerificationStatus": "verified",
+      "durationVerificationStatus": "verified",
+      "availabilityVerificationStatus": "unavailable",
+      "relatedOccupationIds": [
+        "nqr-13499",
+        "nqr-13568",
+        "nqr-13488",
+        "nqr-13434",
+        "nqr-13531",
+        "nqr-14250",
+        "nqr-13255",
+        "nqr-10922",
+        "nqr-11391"
+      ],
+      "qualificationId": "QG-04-IT-03652-2025-V2-NASSCOM",
+      "qpNosReferences": [
+        "SSC/N4801",
+        "DGT/VSQ/N0102",
+        "SSC/N4802",
+        "SSC/N4803"
+      ],
+      "nsqfLevel": "Level 4",
+      "curriculum": [
+        {
+          "moduleCode": "SSC/N4801",
+          "title": "Develop Test Plans for Software Products/ Applications/Modules",
+          "estimatedHours": 90
+        },
+        {
+          "moduleCode": "DGT/VSQ/N0102",
+          "title": "Employability Skills (60 Hours)",
+          "estimatedHours": 60
+        },
+        {
+          "moduleCode": "SSC/N4802",
+          "title": "Perform Automated Testing on Software Products/Applications/Modules",
+          "estimatedHours": 150
+        },
+        {
+          "moduleCode": "SSC/N4803",
+          "title": "Perform Manual Testing on Software Products/Applications/Modules",
+          "estimatedHours": 150
+        }
+      ],
+      "learningOutcomes": [
+        "A Software Test Engineer is responsible for designing, developing, and coordinating test plans to ensure software quality and compatibility across diverse environments, including programs, hardware, operating systems, and networks. This role involves performing both scheduled and ad-hoc testing, conducting detailed software compatibility assessments, and identifying potential defects.",
+        "Develop Test Plans for Software Products/ Applications/Modules (SSC/N4801)",
+        "Employability Skills (60 Hours) (DGT/VSQ/N0102)",
+        "Perform Automated Testing on Software Products/Applications/Modules (SSC/N4802)",
+        "Perform Manual Testing on Software Products/Applications/Modules (SSC/N4803)"
+      ],
+      "skillsCovered": [
+        "Develop Test Plans for Software Products/ Applications/Modules",
+        "Employability Skills (60 Hours)",
+        "Perform Automated Testing on Software Products/Applications/Modules",
+        "Perform Manual Testing on Software Products/Applications/Modules"
+      ],
+      "awardingBody": "IT-ITeS Sector Skills Council NASSCOM (SSC NASSCOM)",
+      "officialCourseUrl": "https://www.nqr.gov.in/qualifications/13499",
+      "supportingSourceUrls": [
+        {
+          "title": "Official NQR Qualification Record (QG-04-IT-03652-2025-V2-NASSCOM)",
+          "url": "https://www.nqr.gov.in/qualifications/13499",
+          "authority": "National Qualifications Register (NCVET / MSDE, Government of India)",
+          "sourceDate": "2022-01-27"
+        }
+      ],
+      "sourceUrl": "https://www.nqr.gov.in/qualifications/13499",
+      "sourceAuthority": "National Qualifications Register (nqr.gov.in)",
+      "sourceLastUpdated": "2025-01-23",
+      "officialValidTill": "2028-02-18",
+      "nearDuplicateFlag": false,
+      "verificationStatus": "officially_verified",
+      "inCuratedPilot": true,
+      "importedAt": "2026-12-06T17:03:31.167Z",
+      "caveats": [
+        "Official qualification metadata and NOS curriculum verified on NQR (https://www.nqr.gov.in/qualifications/13499).",
+        "PMKVY 4.0 scheme association is unconfirmed; listed as an official NSQF/NQR qualification only.",
+        "Live batch availability must be checked on Skill India Digital Hub."
+      ]
+    },
+    {
+      "courseId": "pmkvy_row_1212",
+      "sourceRowIndex": 1212,
+      "sourceLineNumber": 1246,
+      "courseTitle": "Assistant Mason",
+      "normalizedTitle": "assistant mason",
+      "sectorId": "construction",
+      "sector": "Construction",
+      "durationRaw": "4.00",
+      "durationUnitAsProvided": "hours",
+      "officialNotionalHours": 360,
+      "durationVerificationStatus": "needs_review",
+      "eligibilityRaw": "N/A",
+      "normalizedEligibility": {
+        "summary": "10th · N.A. · No Experience · None · 8th · N.A. · No Experience · NAC",
+        "acceptedEducationTiers": [
+          "school_below_10th",
+          "10th_pass"
+        ]
+      },
+      "officialEligibilityText": "10th · N.A. · No Experience · None · 8th · N.A. · No Experience · NAC",
+      "schemeComponent": "STT",
+      "pmkvyAssociationStatus": "unverified",
+      "relatedOccupationIds": [],
+      "qualificationId": "QG-03-CO-00793-2023-V2-CSDCI",
+      "nsqfLevel": "Level 3",
+      "curriculum": [
+        {
+          "moduleCode": "CON/N0101",
+          "title": "Erect and dismantle temporary scaffold up to 3.6 meter height",
+          "estimatedHours": 60
+        },
+        {
+          "moduleCode": "CON/N0105",
+          "title": "Use hand and power tools relevant to masonry",
+          "estimatedHours": 60
+        },
+        {
+          "moduleCode": "CON/N0106",
+          "title": "Assist in tiling, stone laying and concrete masonry",
+          "estimatedHours": 90
+        },
+        {
+          "moduleCode": "CON/N0107",
+          "title": "Assist in brick/block work, plastering work, and fixing doors and windows",
+          "estimatedHours": 60
+        },
+        {
+          "moduleCode": "CON/N8001",
+          "title": "Work effectively in a team to deliver desired results at the workplace",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "CON/N9001",
+          "title": "Work according to personal health, safety and environment protocols at construction site",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "DGT/VSQ/N0101",
+          "title": "Employability Skills",
+          "estimatedHours": 30
+        }
+      ],
+      "learningOutcomes": [
+        "An Assistant Mason is responsible for assisting in brick/block work, plastering, fixing doors and windows, tiling, stone laying, concrete masonry work, brick soling and Plain Cement Concrete (PCC) flooring. The individual also assists in erecting and dismantling a temporary scaffold of 3.6m height.",
+        "Erect and dismantle temporary scaffold up to 3.6 meter height (CON/N0101)",
+        "Use hand and power tools relevant to masonry (CON/N0105)",
+        "Assist in tiling, stone laying and concrete masonry (CON/N0106)",
+        "Assist in brick/block work, plastering work, and fixing doors and windows (CON/N0107)",
+        "Work effectively in a team to deliver desired results at the workplace (CON/N8001)",
+        "Work according to personal health, safety and environment protocols at construction site (CON/N9001)",
+        "Employability Skills (DGT/VSQ/N0101)"
+      ],
+      "skillsCovered": [
+        "Erect and dismantle temporary scaffold up to 3.6 meter height",
+        "Use hand and power tools relevant to masonry",
+        "Assist in tiling, stone laying and concrete masonry",
+        "Assist in brick/block work, plastering work, and fixing doors and windows",
+        "Work effectively in a team to deliver desired results at the workplace",
+        "Work according to personal health, safety and environment protocols at construction site",
+        "Employability Skills"
+      ],
+      "awardingBody": "Construction Skill Development Council of India (CSDCI)",
+      "officialCourseUrl": "https://www.nqr.gov.in/qualifications/9796",
+      "sourceUrl": "data/source/raw/pmkvy-course-list.md",
+      "sourceAuthority": "National Qualifications Register (nqr.gov.in) + Supplied SIDH/PMKVY Course List",
+      "sourceLastUpdated": "2025-01-23",
+      "officialValidTill": "2026-08-31",
+      "nearDuplicateFlag": true,
+      "verificationStatus": "officially_verified",
+      "importedAt": "2026-12-05T21:35:53.521Z",
+      "caveats": [
+        "Imported from supplied PMKVY course list (footer: List Last Updated on 23 January 2025).",
+        "Flagged as near-duplicate/variant title; preserved without automatic merging.",
+        "Eligibility is N/A or missing in the supplied course table.",
+        "Secondary table lists durationRaw=4.00, whereas official NQR record (QG-03-CO-00793-2023-V2-CSDCI) specifies 360 notional hours.",
+        "Matched against official NQR qualification record QG-03-CO-00793-2023-V2-CSDCI (https://www.nqr.gov.in/qualifications/9796). NQR confirms official NSQF qualification status; current PMKVY 4.0 batch/scheme enrolment on Skill India Digital Hub is not independently confirmed by NQR alone."
+      ],
+      "qpNosReferences": [
+        "CON/N0101",
+        "CON/N0105",
+        "CON/N0106",
+        "CON/N0107",
+        "CON/N8001",
+        "CON/N9001",
+        "DGT/VSQ/N0101"
+      ],
+      "eligibilityAlternatives": [
+        "10th (no prior experience required)",
+        "8th (no prior experience required) [Training qualification: NAC]"
+      ],
+      "durationConflictFlag": true,
+      "durationSuspiciousFlag": false,
+      "durationDiscrepancyNote": "Official NQR notional duration is 360 hours, whereas the secondary course list (2025-01-23) states \"4.00 hours\". Authoritative NQR hours are used.",
+      "supportingSourceUrls": [
+        {
+          "title": "Official NQR Qualification Record (QG-03-CO-00793-2023-V2-CSDCI)",
+          "url": "https://www.nqr.gov.in/qualifications/9796",
+          "authority": "National Qualifications Register (NCVET / MSDE)",
+          "sourceDate": "2026-08-31"
+        }
+      ],
+      "qualificationVerificationStatus": "verified",
+      "curriculumVerificationStatus": "verified",
+      "eligibilityVerificationStatus": "verified",
+      "availabilityVerificationStatus": "unavailable",
+      "inCuratedPilot": true
+    },
+    {
+      "courseId": "pmkvy_row_1205",
+      "sourceRowIndex": 1205,
+      "sourceLineNumber": 1239,
+      "courseTitle": "Assistant Surveyor",
+      "normalizedTitle": "assistant surveyor",
+      "sectorId": "construction",
+      "sector": "Construction",
+      "durationRaw": "5.90",
+      "durationUnitAsProvided": "hours",
+      "officialNotionalHours": 300,
+      "durationVerificationStatus": "needs_review",
+      "eligibilityRaw": "N/A",
+      "normalizedEligibility": {
+        "summary": "Ability to read and write · None · No Experience · None · No formal Education · None · No Experience · None",
+        "acceptedEducationTiers": [
+          "no_formal_education"
+        ]
+      },
+      "officialEligibilityText": "Ability to read and write · None · No Experience · None · No formal Education · None · No Experience · None",
+      "schemeComponent": "STT",
+      "pmkvyAssociationStatus": "unverified",
+      "relatedOccupationIds": [],
+      "qualificationId": "QG-02-CO-03965-2025-V2-CSDCI",
+      "nsqfLevel": "Level 2",
+      "curriculum": [
+        {
+          "moduleCode": "CON/N0901",
+          "title": "Handle and store tools and instruments used in surveying work as per the instructions",
+          "estimatedHours": 90
+        },
+        {
+          "moduleCode": "CON/N0902",
+          "title": "Provide support in various surveying works",
+          "estimatedHours": 120
+        },
+        {
+          "moduleCode": "CON/N9001",
+          "title": "Work according to personal health, safety and environment protocols at construction site",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "CON/N8001",
+          "title": "Work effectively in a team to deliver desired results at the workplace",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "DGT/VSQ/N0101",
+          "title": "Employability Skills (30 Hours)",
+          "estimatedHours": 30
+        }
+      ],
+      "learningOutcomes": [
+        "An Assistant Surveyor is responsible for assisting the surveyor in various surveying activities undertaken on-site such as operating surveying equipment, recording measurements, and assisting in the preparation of maps and plans. This role requires a combination of technical skills, physical stamina, and the ability to work collaboratively in a team environment.",
+        "Handle and store tools and instruments used in surveying work as per the instructions (CON/N0901)",
+        "Provide support in various surveying works (CON/N0902)",
+        "Work according to personal health, safety and environment protocols at construction site (CON/N9001)",
+        "Work effectively in a team to deliver desired results at the workplace (CON/N8001)",
+        "Employability Skills (30 Hours) (DGT/VSQ/N0101)"
+      ],
+      "skillsCovered": [
+        "Handle and store tools and instruments used in surveying work as per the instructions",
+        "Provide support in various surveying works",
+        "Work according to personal health, safety and environment protocols at construction site",
+        "Work effectively in a team to deliver desired results at the workplace",
+        "Employability Skills (30 Hours)"
+      ],
+      "awardingBody": "Construction Skill Development Council of India (CSDCI)",
+      "officialCourseUrl": "https://www.nqr.gov.in/qualifications/13889",
+      "sourceUrl": "data/source/raw/pmkvy-course-list.md",
+      "sourceAuthority": "National Qualifications Register (nqr.gov.in) + Supplied SIDH/PMKVY Course List",
+      "sourceLastUpdated": "2025-01-23",
+      "officialValidTill": "2028-04-30",
+      "nearDuplicateFlag": true,
+      "verificationStatus": "officially_verified",
+      "importedAt": "2026-12-05T21:35:53.521Z",
+      "caveats": [
+        "Imported from supplied PMKVY course list (footer: List Last Updated on 23 January 2025).",
+        "Flagged as near-duplicate/variant title; preserved without automatic merging.",
+        "Eligibility is N/A or missing in the supplied course table.",
+        "Secondary table lists durationRaw=5.90, whereas official NQR record (QG-02-CO-03965-2025-V2-CSDCI) specifies 300 notional hours.",
+        "Matched against official NQR qualification record QG-02-CO-03965-2025-V2-CSDCI (https://www.nqr.gov.in/qualifications/13889). NQR confirms official NSQF qualification status; current PMKVY 4.0 batch/scheme enrolment on Skill India Digital Hub is not independently confirmed by NQR alone."
+      ],
+      "qpNosReferences": [
+        "CON/N0901",
+        "CON/N0902",
+        "CON/N9001",
+        "CON/N8001",
+        "DGT/VSQ/N0101"
+      ],
+      "eligibilityAlternatives": [
+        "Ability to read and write (no prior experience required)",
+        "No formal Education (no prior experience required)"
+      ],
+      "durationConflictFlag": true,
+      "durationSuspiciousFlag": false,
+      "durationDiscrepancyNote": "Official NQR notional duration is 300 hours, whereas the secondary course list (2025-01-23) states \"5.90 hours\". Authoritative NQR hours are used.",
+      "supportingSourceUrls": [
+        {
+          "title": "Official NQR Qualification Record (QG-02-CO-03965-2025-V2-CSDCI)",
+          "url": "https://www.nqr.gov.in/qualifications/13889",
+          "authority": "National Qualifications Register (NCVET / MSDE)",
+          "sourceDate": "2028-04-30"
+        }
+      ],
+      "qualificationVerificationStatus": "verified",
+      "curriculumVerificationStatus": "verified",
+      "eligibilityVerificationStatus": "verified",
+      "availabilityVerificationStatus": "unavailable",
+      "inCuratedPilot": true
+    },
+    {
+      "courseId": "pmkvy_row_0673",
+      "sourceRowIndex": 673,
+      "sourceLineNumber": 707,
+      "courseTitle": "Fiber to-the Home (FTTH/X) Installer",
+      "normalizedTitle": "fiber to the home ftth x installer",
+      "sectorId": "telecom",
+      "sector": "Telecom",
+      "durationRaw": "4.00",
+      "durationUnitAsProvided": "hours",
+      "officialNotionalHours": 450,
+      "durationVerificationStatus": "needs_review",
+      "eligibilityRaw": "10th grade pass",
+      "normalizedEligibility": {
+        "summary": "10th grade pass",
+        "acceptedEducationTiers": [
+          "10th_pass"
+        ]
+      },
+      "officialEligibilityText": "10th · Passed · No Experience · None · 8th · Passed · 3 years · None",
+      "schemeComponent": "STT",
+      "pmkvyAssociationStatus": "unverified",
+      "relatedOccupationIds": [],
+      "qualificationId": "QG-03-TL-04083-2025-V2-TSSC",
+      "nsqfLevel": "Level 3",
+      "curriculum": [
+        {
+          "moduleCode": "TEL/N4143, v1.0",
+          "title": "Install Fiber-to-the-Home (FTTH/X) and Fiber-to-Anywhere (FTTx) Cables",
+          "estimatedHours": 90
+        },
+        {
+          "moduleCode": "TEL/N6400, v7.0",
+          "title": "Splice Optical Fiber",
+          "estimatedHours": 150
+        },
+        {
+          "moduleCode": "TEL/N4200, v6.0",
+          "title": "Installation of Passive FTTH/X components",
+          "estimatedHours": 90
+        },
+        {
+          "moduleCode": "TEL/N4201, v5.0",
+          "title": "In-building FTTH/X cabling",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "TEL/N4131, v5.0",
+          "title": "Work Safety Practices with Fiber Optics",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "TEL/N9111, v1.0",
+          "title": "Follow sustainability practices in telecom cabling operations",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "DGT/VSQ/N0101, v1.0",
+          "title": "Employability Skills (30 Hours)",
+          "estimatedHours": 30
+        }
+      ],
+      "learningOutcomes": [
+        "A Fiber to-the Home (FTTH/X) Installer is responsible for implementing fiber optic cabling from the Optical Line Test Set (OLTS) drop point to the customer's termination point, ensuring seamless last-mile connectivity. The job includes fiber splicing, termination at distribution points, and adherence to structured cabling standards, telecommunication regulations, and network safety norms.",
+        "Install Fiber-to-the-Home (FTTH/X) and Fiber-to-Anywhere (FTTx) Cables (TEL/N4143, v1.0)",
+        "Splice Optical Fiber (TEL/N6400, v7.0)",
+        "Installation of Passive FTTH/X components (TEL/N4200, v6.0)",
+        "In-building FTTH/X cabling (TEL/N4201, v5.0)",
+        "Work Safety Practices with Fiber Optics (TEL/N4131, v5.0)",
+        "Follow sustainability practices in telecom cabling operations (TEL/N9111, v1.0)",
+        "Employability Skills (30 Hours) (DGT/VSQ/N0101, v1.0)"
+      ],
+      "skillsCovered": [
+        "Install Fiber-to-the-Home (FTTH/X) and Fiber-to-Anywhere (FTTx) Cables",
+        "Splice Optical Fiber",
+        "Installation of Passive FTTH/X components",
+        "In-building FTTH/X cabling",
+        "Work Safety Practices with Fiber Optics",
+        "Follow sustainability practices in telecom cabling operations",
+        "Employability Skills (30 Hours)"
+      ],
+      "awardingBody": "Telecom Sector Skill Council (TSSC)",
+      "officialCourseUrl": "https://www.nqr.gov.in/qualifications/13667",
+      "sourceUrl": "data/source/raw/pmkvy-course-list.md",
+      "sourceAuthority": "National Qualifications Register (nqr.gov.in) + Supplied SIDH/PMKVY Course List",
+      "sourceLastUpdated": "2025-01-23",
+      "officialValidTill": "2028-04-30",
+      "nearDuplicateFlag": false,
+      "verificationStatus": "officially_verified",
+      "importedAt": "2026-12-05T21:35:53.521Z",
+      "caveats": [
+        "Imported from supplied PMKVY course list (footer: List Last Updated on 23 January 2025).",
+        "Secondary table lists durationRaw=4.00, whereas official NQR record (QG-03-TL-04083-2025-V2-TSSC) specifies 450 notional hours.",
+        "Matched against official NQR qualification record QG-03-TL-04083-2025-V2-TSSC (https://www.nqr.gov.in/qualifications/13667). NQR confirms official NSQF qualification status; current PMKVY 4.0 batch/scheme enrolment on Skill India Digital Hub is not independently confirmed by NQR alone."
+      ],
+      "qpNosReferences": [
+        "TEL/N4143, v1.0",
+        "TEL/N6400, v7.0",
+        "TEL/N4200, v6.0",
+        "TEL/N4201, v5.0",
+        "TEL/N4131, v5.0",
+        "TEL/N9111, v1.0",
+        "DGT/VSQ/N0101, v1.0"
+      ],
+      "eligibilityAlternatives": [
+        "10th (Passed) (no prior experience required)",
+        "8th (Passed) with 3 years relevant experience"
+      ],
+      "durationConflictFlag": true,
+      "durationSuspiciousFlag": false,
+      "durationDiscrepancyNote": "Official NQR notional duration is 450 hours, whereas the secondary course list (2025-01-23) states \"4.00 hours\". Authoritative NQR hours are used.",
+      "supportingSourceUrls": [
+        {
+          "title": "Official NQR Qualification Record (QG-03-TL-04083-2025-V2-TSSC)",
+          "url": "https://www.nqr.gov.in/qualifications/13667",
+          "authority": "National Qualifications Register (NCVET / MSDE)",
+          "sourceDate": "2028-04-30"
+        }
+      ],
+      "qualificationVerificationStatus": "verified",
+      "curriculumVerificationStatus": "verified",
+      "eligibilityVerificationStatus": "verified",
+      "availabilityVerificationStatus": "unavailable",
+      "inCuratedPilot": true
+    },
+    {
+      "courseId": "pmkvy_row_0672",
+      "sourceRowIndex": 672,
+      "sourceLineNumber": 706,
+      "courseTitle": "Field Sales Executive",
+      "normalizedTitle": "field sales executive",
+      "sectorId": "telecom",
+      "sector": "Telecom",
+      "durationRaw": "4.00",
+      "durationUnitAsProvided": "hours",
+      "officialNotionalHours": 420,
+      "durationVerificationStatus": "needs_review",
+      "eligibilityRaw": "9th grade pass",
+      "normalizedEligibility": {
+        "summary": "9th grade pass",
+        "acceptedEducationTiers": [
+          "school_below_10th"
+        ]
+      },
+      "officialEligibilityText": "10th · Passed · No Experience · None · 8th · Passed · 3 years · None",
+      "schemeComponent": "STT",
+      "pmkvyAssociationStatus": "unverified",
+      "relatedOccupationIds": [],
+      "qualificationId": "QG-03-TL-04079-2025-V2-TSSC",
+      "nsqfLevel": "Level 3",
+      "curriculum": [
+        {
+          "moduleCode": "TEL/N0216, v4.0",
+          "title": "Plan and execute field sales activities",
+          "estimatedHours": 120
+        },
+        {
+          "moduleCode": "TEL/N0217, v4.0",
+          "title": "Enroll and onboard new retailers",
+          "estimatedHours": 120
+        },
+        {
+          "moduleCode": "TEL/N0218, v4.0",
+          "title": "Sell broadband subscriptions",
+          "estimatedHours": 120
+        },
+        {
+          "moduleCode": "TEL/N9106, v1.0",
+          "title": "Follow sustainability practices in telecom retail and customer service operations",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "DGT/VSQ/N0101, v1.0",
+          "title": "Employability Skills (30 Hours)",
+          "estimatedHours": 30
+        }
+      ],
+      "learningOutcomes": [
+        "A Field Sales Executive is responsible for visiting customers to deliver prepaid telecom products and services to retailers. The individual’s key responsibilities include achieving monthly revenue targets, expanding distribution networks, ensuring compliance in new customer enrollment, and growing the customer base. Additionally, the role may involve selling broadband subscriptions.",
+        "Plan and execute field sales activities (TEL/N0216, v4.0)",
+        "Enroll and onboard new retailers (TEL/N0217, v4.0)",
+        "Sell broadband subscriptions (TEL/N0218, v4.0)",
+        "Follow sustainability practices in telecom retail and customer service operations (TEL/N9106, v1.0)",
+        "Employability Skills (30 Hours) (DGT/VSQ/N0101, v1.0)"
+      ],
+      "skillsCovered": [
+        "Plan and execute field sales activities",
+        "Enroll and onboard new retailers",
+        "Sell broadband subscriptions",
+        "Follow sustainability practices in telecom retail and customer service operations",
+        "Employability Skills (30 Hours)"
+      ],
+      "awardingBody": "Telecom Sector Skill Council (TSSC)",
+      "officialCourseUrl": "https://www.nqr.gov.in/qualifications/13628",
+      "sourceUrl": "data/source/raw/pmkvy-course-list.md",
+      "sourceAuthority": "National Qualifications Register (nqr.gov.in) + Supplied SIDH/PMKVY Course List",
+      "sourceLastUpdated": "2025-01-23",
+      "officialValidTill": "2028-04-30",
+      "nearDuplicateFlag": false,
+      "verificationStatus": "officially_verified",
+      "importedAt": "2026-12-05T21:35:53.521Z",
+      "caveats": [
+        "Imported from supplied PMKVY course list (footer: List Last Updated on 23 January 2025).",
+        "Secondary table lists durationRaw=4.00, whereas official NQR record (QG-03-TL-04079-2025-V2-TSSC) specifies 420 notional hours.",
+        "Matched against official NQR qualification record QG-03-TL-04079-2025-V2-TSSC (https://www.nqr.gov.in/qualifications/13628). NQR confirms official NSQF qualification status; current PMKVY 4.0 batch/scheme enrolment on Skill India Digital Hub is not independently confirmed by NQR alone."
+      ],
+      "qpNosReferences": [
+        "TEL/N0216, v4.0",
+        "TEL/N0217, v4.0",
+        "TEL/N0218, v4.0",
+        "TEL/N9106, v1.0",
+        "DGT/VSQ/N0101, v1.0"
+      ],
+      "eligibilityAlternatives": [
+        "10th (Passed) (no prior experience required)",
+        "8th (Passed) with 3 years relevant experience"
+      ],
+      "durationConflictFlag": true,
+      "durationSuspiciousFlag": false,
+      "durationDiscrepancyNote": "Official NQR notional duration is 420 hours, whereas the secondary course list (2025-01-23) states \"4.00 hours\". Authoritative NQR hours are used.",
+      "supportingSourceUrls": [
+        {
+          "title": "Official NQR Qualification Record (QG-03-TL-04079-2025-V2-TSSC)",
+          "url": "https://www.nqr.gov.in/qualifications/13628",
+          "authority": "National Qualifications Register (NCVET / MSDE)",
+          "sourceDate": "2028-04-30"
+        }
+      ],
+      "qualificationVerificationStatus": "verified",
+      "curriculumVerificationStatus": "verified",
+      "eligibilityVerificationStatus": "verified",
+      "availabilityVerificationStatus": "unavailable",
+      "inCuratedPilot": true
+    },
+    {
+      "courseId": "pmkvy_row_1066",
+      "sourceRowIndex": 1066,
+      "sourceLineNumber": 1100,
+      "courseTitle": "Field Technician - Other Home Appliances",
+      "normalizedTitle": "field technician other home appliances",
+      "sectorId": "electronics-hw",
+      "sector": "Electronics & HW",
+      "durationRaw": "2.00",
+      "durationUnitAsProvided": "hours",
+      "officialNotionalHours": 600,
+      "durationVerificationStatus": "needs_review",
+      "eligibilityRaw": "10th Pass with 2 Years Experience or 12th Pass",
+      "normalizedEligibility": {
+        "summary": "10th Pass with 2 Years Experience or 12th Pass",
+        "acceptedEducationTiers": [
+          "10th_pass",
+          "12th_or_diploma_or_iti"
+        ]
+      },
+      "officialEligibilityText": "10th · Passed · No Experience · NTC/CITS · Previous NSQF qualification · of Level 3 · 2 years · Equivalent",
+      "schemeComponent": "STT",
+      "pmkvyAssociationStatus": "unverified",
+      "relatedOccupationIds": [],
+      "qualificationId": "2022/EHW/ESSC/05111",
+      "nsqfLevel": "Level 4",
+      "curriculum": [
+        {
+          "moduleCode": "N/A",
+          "title": "Bridge Module (Role and Responsibilities of a Field Technician – Other Home Appliances)",
+          "estimatedHours": 10
+        },
+        {
+          "moduleCode": "ELE/N3101",
+          "title": "Engage with customer for service (ELE/N3101)",
+          "estimatedHours": 90
+        },
+        {
+          "moduleCode": "ELE/N3118",
+          "title": "Perform Installation of Water Purifier (ELE/N3118)",
+          "estimatedHours": 90
+        },
+        {
+          "moduleCode": "ELE/N3119",
+          "title": "Perform Repairing of Dysfunctional Water Purifier (ELE/N3119)",
+          "estimatedHours": 90
+        },
+        {
+          "moduleCode": "ELE/N3120",
+          "title": "Perform Repairing of Dysfunctional Mixer/Juicer/Grinder (ELE/N3120)",
+          "estimatedHours": 110
+        },
+        {
+          "moduleCode": "(ELE/N3121)",
+          "title": "Perform Repairing of Dysfunctional Microwave Oven (ELE/N3121)",
+          "estimatedHours": 90
+        },
+        {
+          "moduleCode": "ELE/N9905",
+          "title": "Work effectively at the workplace (ELE/N9905)",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "ELE/N1002",
+          "title": "Apply health and safety practices at the workplace (ELE/N1002)",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "VSQ/DGT/N0102",
+          "title": "Employability Skills (60Hours) (VSQ/DGT/N0102)",
+          "estimatedHours": 60
+        }
+      ],
+      "learningOutcomes": [
+        "Field Technician – is responsible for interacting with the customer to install the appliance as well as diagnose the problem. The individual also needs to assess possible causes of fault reported and rectify problems/faults.",
+        "Bridge Module (Role and Responsibilities of a Field Technician – Other Home Appliances) (N/A)",
+        "Engage with customer for service (ELE/N3101) (ELE/N3101)",
+        "Perform Installation of Water Purifier (ELE/N3118) (ELE/N3118)",
+        "Perform Repairing of Dysfunctional Water Purifier (ELE/N3119) (ELE/N3119)",
+        "Perform Repairing of Dysfunctional Mixer/Juicer/Grinder (ELE/N3120) (ELE/N3120)",
+        "Perform Repairing of Dysfunctional Microwave Oven (ELE/N3121) ((ELE/N3121))",
+        "Work effectively at the workplace (ELE/N9905) (ELE/N9905)",
+        "Apply health and safety practices at the workplace (ELE/N1002) (ELE/N1002)",
+        "Employability Skills (60Hours) (VSQ/DGT/N0102) (VSQ/DGT/N0102)"
+      ],
+      "skillsCovered": [
+        "Bridge Module (Role and Responsibilities of a Field Technician – Other Home Appliances)",
+        "Engage with customer for service (ELE/N3101)",
+        "Perform Installation of Water Purifier (ELE/N3118)",
+        "Perform Repairing of Dysfunctional Water Purifier (ELE/N3119)",
+        "Perform Repairing of Dysfunctional Mixer/Juicer/Grinder (ELE/N3120)",
+        "Perform Repairing of Dysfunctional Microwave Oven (ELE/N3121)",
+        "Work effectively at the workplace (ELE/N9905)",
+        "Apply health and safety practices at the workplace (ELE/N1002)",
+        "Employability Skills (60Hours) (VSQ/DGT/N0102)"
+      ],
+      "awardingBody": "Electronics Sector Skills Council Of India (ESSCI)",
+      "officialCourseUrl": "https://www.nqr.gov.in/qualifications/2270",
+      "sourceUrl": "data/source/raw/pmkvy-course-list.md",
+      "sourceAuthority": "National Qualifications Register (nqr.gov.in) + Supplied SIDH/PMKVY Course List",
+      "sourceLastUpdated": "2025-01-23",
+      "officialValidTill": "2025-06-27",
+      "nearDuplicateFlag": false,
+      "verificationStatus": "officially_verified",
+      "importedAt": "2026-12-05T21:35:53.521Z",
+      "caveats": [
+        "Imported from supplied PMKVY course list (footer: List Last Updated on 23 January 2025).",
+        "Secondary table lists durationRaw=2.00, whereas official NQR record (2022/EHW/ESSC/05111) specifies 600 notional hours.",
+        "Matched against official NQR qualification record 2022/EHW/ESSC/05111 (https://www.nqr.gov.in/qualifications/2270). NQR confirms official NSQF qualification status; current PMKVY 4.0 batch/scheme enrolment on Skill India Digital Hub is not independently confirmed by NQR alone."
+      ],
+      "qpNosReferences": [
+        "N/A",
+        "ELE/N3101",
+        "ELE/N3118",
+        "ELE/N3119",
+        "ELE/N3120",
+        "(ELE/N3121)",
+        "ELE/N9905",
+        "ELE/N1002",
+        "VSQ/DGT/N0102"
+      ],
+      "eligibilityAlternatives": [
+        "10th (Passed) (no prior experience required) [Training qualification: NTC/CITS]",
+        "Previous NSQF qualification of Level 3 with 2 years relevant experience"
+      ],
+      "durationConflictFlag": true,
+      "durationSuspiciousFlag": false,
+      "durationDiscrepancyNote": "Official NQR notional duration is 600 hours, whereas the secondary course list (2025-01-23) states \"2.00 hours\". Authoritative NQR hours are used.",
+      "supportingSourceUrls": [
+        {
+          "title": "Official NQR Qualification Record (2022/EHW/ESSC/05111)",
+          "url": "https://www.nqr.gov.in/qualifications/2270",
+          "authority": "National Qualifications Register (NCVET / MSDE)",
+          "sourceDate": "2025-06-27"
+        }
+      ],
+      "qualificationVerificationStatus": "verified",
+      "curriculumVerificationStatus": "verified",
+      "eligibilityVerificationStatus": "verified",
+      "availabilityVerificationStatus": "unavailable",
+      "inCuratedPilot": true
+    },
+    {
+      "courseId": "pmkvy_row_0837",
+      "sourceRowIndex": 837,
+      "sourceLineNumber": 871,
+      "courseTitle": "Field Technician Computing & Peripherals",
+      "normalizedTitle": "field technician computing and peripherals",
+      "sectorId": "electronics-hw",
+      "sector": "Electronics & HW",
+      "durationRaw": "1.85",
+      "durationUnitAsProvided": "hours",
+      "officialNotionalHours": 510,
+      "durationVerificationStatus": "needs_review",
+      "eligibilityRaw": "10th pass with 2 years experience or 12th pass",
+      "normalizedEligibility": {
+        "summary": "10th pass with 2 years experience or 12th pass",
+        "acceptedEducationTiers": [
+          "10th_pass",
+          "12th_or_diploma_or_iti"
+        ]
+      },
+      "officialEligibilityText": "10th · Completed · 2 years · NTC/NAC · 8th · Completed · 2 years · 2 year NTC",
+      "schemeComponent": "STT",
+      "pmkvyAssociationStatus": "unverified",
+      "relatedOccupationIds": [
+        "nqr-2251"
+      ],
+      "qualificationId": "QG-04-EH-02776-2023-V1.1-ESSC",
+      "nsqfLevel": "Level 4",
+      "curriculum": [
+        {
+          "moduleCode": null,
+          "title": "Bridge Module",
+          "estimatedHours": 10
+        },
+        {
+          "moduleCode": "ELE/N4601",
+          "title": "Evaluate the customer requirements and computer issues",
+          "estimatedHours": 60
+        },
+        {
+          "moduleCode": "ELE/N3155",
+          "title": "Install the desktop computer and its peripherals",
+          "estimatedHours": 90
+        },
+        {
+          "moduleCode": "ELE/N4603",
+          "title": "Carry out repair and maintenance of a desktop computer and its peripherals",
+          "estimatedHours": 90
+        },
+        {
+          "moduleCode": "ELE/N9905",
+          "title": "Work effectively at the workplace",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "ELE/N1002",
+          "title": "Apply health and safety practices at the workplace",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "ELE/N3153",
+          "title": "Install laptop and its peripherals",
+          "estimatedHours": 70
+        },
+        {
+          "moduleCode": "ELE/N3154",
+          "title": "Carry out repair and maintenance of laptop and its peripherals",
+          "estimatedHours": 70
+        },
+        {
+          "moduleCode": "DGT/VSQ/N0102",
+          "title": "Employability Skills (60 Hours)",
+          "estimatedHours": 60
+        }
+      ],
+      "learningOutcomes": [
+        "A Field Technician -- Computing & Peripherals is responsible for visiting customer premises to install and carry out repair and maintenance of a desktop computer. The individual carries out installation and troubleshooting of computer peripherals also. The individual may also carry out installation, repair and maintenance of a laptop and relevant peripherals",
+        "Bridge Module",
+        "Evaluate the customer requirements and computer issues (ELE/N4601)",
+        "Install the desktop computer and its peripherals (ELE/N3155)",
+        "Carry out repair and maintenance of a desktop computer and its peripherals (ELE/N4603)",
+        "Work effectively at the workplace (ELE/N9905)",
+        "Apply health and safety practices at the workplace (ELE/N1002)",
+        "Install laptop and its peripherals (ELE/N3153)",
+        "Carry out repair and maintenance of laptop and its peripherals (ELE/N3154)",
+        "Employability Skills (60 Hours) (DGT/VSQ/N0102)"
+      ],
+      "skillsCovered": [
+        "Bridge Module",
+        "Evaluate the customer requirements and computer issues",
+        "Install the desktop computer and its peripherals",
+        "Carry out repair and maintenance of a desktop computer and its peripherals",
+        "Work effectively at the workplace",
+        "Apply health and safety practices at the workplace",
+        "Install laptop and its peripherals",
+        "Carry out repair and maintenance of laptop and its peripherals",
+        "Employability Skills (60 Hours)"
+      ],
+      "awardingBody": "Electronics Sector Skills Council Of India (ESSCI)",
+      "officialCourseUrl": "https://www.nqr.gov.in/qualifications/2251",
+      "sourceUrl": "data/source/raw/pmkvy-course-list.md",
+      "sourceAuthority": "National Qualifications Register (nqr.gov.in) + Supplied SIDH/PMKVY Course List",
+      "sourceLastUpdated": "2025-01-23",
+      "officialValidTill": "2026-12-30",
+      "nearDuplicateFlag": true,
+      "verificationStatus": "officially_verified",
+      "importedAt": "2026-12-05T21:35:53.521Z",
+      "caveats": [
+        "Imported from supplied PMKVY course list (footer: List Last Updated on 23 January 2025).",
+        "Flagged as near-duplicate/variant title; preserved without automatic merging.",
+        "Secondary table lists durationRaw=1.85, whereas official NQR record (QG-04-EH-02776-2023-V1.1-ESSC) specifies 510 notional hours.",
+        "Matched against official NQR qualification record QG-04-EH-02776-2023-V1.1-ESSC (https://www.nqr.gov.in/qualifications/2251). NQR confirms official NSQF qualification status; current PMKVY 4.0 batch/scheme enrolment on Skill India Digital Hub is not independently confirmed by NQR alone."
+      ],
+      "qpNosReferences": [
+        "ELE/N4601",
+        "ELE/N3155",
+        "ELE/N4603",
+        "ELE/N9905",
+        "ELE/N1002",
+        "ELE/N3153",
+        "ELE/N3154",
+        "DGT/VSQ/N0102"
+      ],
+      "eligibilityAlternatives": [
+        "10th (Completed) with 2 years relevant experience [Training qualification: NTC/NAC]",
+        "8th (Completed) with 2 years relevant experience [Training qualification: 2 year NTC]"
+      ],
+      "durationConflictFlag": true,
+      "durationSuspiciousFlag": false,
+      "durationDiscrepancyNote": "Official NQR notional duration is 510 hours, whereas the secondary course list (2025-01-23) states \"1.85 hours\". Authoritative NQR hours are used.",
+      "supportingSourceUrls": [
+        {
+          "title": "Official NQR Qualification Record (QG-04-EH-02776-2023-V1.1-ESSC)",
+          "url": "https://www.nqr.gov.in/qualifications/2251",
+          "authority": "National Qualifications Register (NCVET / MSDE)",
+          "sourceDate": "2026-12-30"
+        }
+      ],
+      "qualificationVerificationStatus": "verified",
+      "curriculumVerificationStatus": "verified",
+      "eligibilityVerificationStatus": "verified",
+      "availabilityVerificationStatus": "unavailable",
+      "inCuratedPilot": true
+    },
+    {
+      "courseId": "pmkvy_row_0670",
+      "sourceRowIndex": 670,
+      "sourceLineNumber": 704,
+      "courseTitle": "In-store Promoter",
+      "normalizedTitle": "in store promoter",
+      "sectorId": "telecom",
+      "sector": "Telecom",
+      "durationRaw": "2.00",
+      "durationUnitAsProvided": "hours",
+      "officialNotionalHours": 420,
+      "durationVerificationStatus": "needs_review",
+      "eligibilityRaw": "9th grade pass",
+      "normalizedEligibility": {
+        "summary": "9th grade pass",
+        "acceptedEducationTiers": [
+          "school_below_10th"
+        ]
+      },
+      "officialEligibilityText": "10th · Passed · No Experience · None · 8th · Passed · 3 years · None",
+      "schemeComponent": "STT",
+      "pmkvyAssociationStatus": "unverified",
+      "relatedOccupationIds": [],
+      "qualificationId": "QG-03-TL-04070-2025-V2-TSSC",
+      "nsqfLevel": "Level 3",
+      "curriculum": [
+        {
+          "moduleCode": "TEL/N2108, v4.0",
+          "title": "Handle telecom storefront and sales counter operations",
+          "estimatedHours": 180
+        },
+        {
+          "moduleCode": "TEL/N2109, v4.0",
+          "title": "Assist customers in selecting and purchasing telecom products",
+          "estimatedHours": 180
+        },
+        {
+          "moduleCode": "TEL/N9106, v1.0",
+          "title": "Follow sustainability practices in telecom retail and customer service operations",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": "DGT/VSQ/N0101, v1.0",
+          "title": "Employability Skills (30 Hours)",
+          "estimatedHours": 30
+        }
+      ],
+      "learningOutcomes": [
+        "An In-Store Promoter is responsible for effectively demonstrating and showcasing products using the Features, Advantages, and Benefits (FAB) approach. The individual engages customers by encouraging hands-on interaction with displayed products and addressing inquiries about product specifications and services.",
+        "Handle telecom storefront and sales counter operations (TEL/N2108, v4.0)",
+        "Assist customers in selecting and purchasing telecom products (TEL/N2109, v4.0)",
+        "Follow sustainability practices in telecom retail and customer service operations (TEL/N9106, v1.0)",
+        "Employability Skills (30 Hours) (DGT/VSQ/N0101, v1.0)"
+      ],
+      "skillsCovered": [
+        "Handle telecom storefront and sales counter operations",
+        "Assist customers in selecting and purchasing telecom products",
+        "Follow sustainability practices in telecom retail and customer service operations",
+        "Employability Skills (30 Hours)"
+      ],
+      "awardingBody": "Telecom Sector Skill Council (TSSC)",
+      "officialCourseUrl": "https://www.nqr.gov.in/qualifications/13620",
+      "sourceUrl": "data/source/raw/pmkvy-course-list.md",
+      "sourceAuthority": "National Qualifications Register (nqr.gov.in) + Supplied SIDH/PMKVY Course List",
+      "sourceLastUpdated": "2025-01-23",
+      "officialValidTill": "2028-04-30",
+      "nearDuplicateFlag": false,
+      "verificationStatus": "officially_verified",
+      "importedAt": "2026-12-05T21:35:53.521Z",
+      "caveats": [
+        "Imported from supplied PMKVY course list (footer: List Last Updated on 23 January 2025).",
+        "Secondary table lists durationRaw=2.00, whereas official NQR record (QG-03-TL-04070-2025-V2-TSSC) specifies 420 notional hours.",
+        "Matched against official NQR qualification record QG-03-TL-04070-2025-V2-TSSC (https://www.nqr.gov.in/qualifications/13620). NQR confirms official NSQF qualification status; current PMKVY 4.0 batch/scheme enrolment on Skill India Digital Hub is not independently confirmed by NQR alone."
+      ],
+      "qpNosReferences": [
+        "TEL/N2108, v4.0",
+        "TEL/N2109, v4.0",
+        "TEL/N9106, v1.0",
+        "DGT/VSQ/N0101, v1.0"
+      ],
+      "eligibilityAlternatives": [
+        "10th (Passed) (no prior experience required)",
+        "8th (Passed) with 3 years relevant experience"
+      ],
+      "durationConflictFlag": true,
+      "durationSuspiciousFlag": false,
+      "durationDiscrepancyNote": "Official NQR notional duration is 420 hours, whereas the secondary course list (2025-01-23) states \"2.00 hours\". Authoritative NQR hours are used.",
+      "supportingSourceUrls": [
+        {
+          "title": "Official NQR Qualification Record (QG-03-TL-04070-2025-V2-TSSC)",
+          "url": "https://www.nqr.gov.in/qualifications/13620",
+          "authority": "National Qualifications Register (NCVET / MSDE)",
+          "sourceDate": "2028-04-30"
+        }
+      ],
+      "qualificationVerificationStatus": "verified",
+      "curriculumVerificationStatus": "verified",
+      "eligibilityVerificationStatus": "verified",
+      "availabilityVerificationStatus": "unavailable",
+      "inCuratedPilot": true
+    },
+    {
+      "courseId": "pmkvy_row_1052",
+      "sourceRowIndex": 1052,
+      "sourceLineNumber": 1086,
+      "courseTitle": "Mobile Phone Hardware Repair Technician",
+      "normalizedTitle": "mobile phone hardware repair technician",
+      "sectorId": "electronics-hw",
+      "sector": "Electronics & HW",
+      "durationRaw": "2.52",
+      "durationUnitAsProvided": "hours",
+      "officialNotionalHours": 600,
+      "durationVerificationStatus": "needs_review",
+      "eligibilityRaw": "10th pass with 2 years experience or 12th pass",
+      "normalizedEligibility": {
+        "summary": "10th pass with 2 years experience or 12th pass",
+        "acceptedEducationTiers": [
+          "10th_pass",
+          "12th_or_diploma_or_iti"
+        ]
+      },
+      "officialEligibilityText": "8th · Completed · 2 years · 2 year NTC · 10th · Completed · 2 years · NTC/NAC",
+      "schemeComponent": "STT",
+      "pmkvyAssociationStatus": "unverified",
+      "relatedOccupationIds": [],
+      "qualificationId": "2022/EHW/ESSC/06674",
+      "nsqfLevel": "Level 4",
+      "curriculum": [
+        {
+          "moduleCode": "ELE/N8104",
+          "title": "ELE/N8104: Interact with customer and perform front end repair technician",
+          "estimatedHours": 180
+        },
+        {
+          "moduleCode": "ELE/N8107",
+          "title": "ELE/N8107: Repair and rectify the faults in mobile phone",
+          "estimatedHours": 270
+        },
+        {
+          "moduleCode": "DGT/VSQ/N0102",
+          "title": "DGT/VSQ/N0102: Employability Skills",
+          "estimatedHours": 60
+        },
+        {
+          "moduleCode": "ELE/N1002",
+          "title": "ELE/N1002: Apply health and safety practices at the workplace",
+          "estimatedHours": 30
+        },
+        {
+          "moduleCode": null,
+          "title": "Bridge Module (Introduction)",
+          "estimatedHours": 60
+        }
+      ],
+      "learningOutcomes": [
+        "The individual at work is responsible for rectifying faults in the mobile phone brought in by the customer. The individual receives the faulty mobile phone, diagnoses the problems, performs front end or hardware level repair as required, resolves software issues and ensures effective functioning before delivering back to customer.",
+        "ELE/N8104: Interact with customer and perform front end repair technician (ELE/N8104)",
+        "ELE/N8107: Repair and rectify the faults in mobile phone (ELE/N8107)",
+        "DGT/VSQ/N0102: Employability Skills (DGT/VSQ/N0102)",
+        "ELE/N1002: Apply health and safety practices at the workplace (ELE/N1002)",
+        "Bridge Module (Introduction)"
+      ],
+      "skillsCovered": [
+        "ELE/N8104: Interact with customer and perform front end repair technician",
+        "ELE/N8107: Repair and rectify the faults in mobile phone",
+        "DGT/VSQ/N0102: Employability Skills",
+        "ELE/N1002: Apply health and safety practices at the workplace",
+        "Bridge Module (Introduction)"
+      ],
+      "awardingBody": "Electronics Sector Skills Council Of India (ESSCI)",
+      "officialCourseUrl": "https://www.nqr.gov.in/qualifications/2760",
+      "sourceUrl": "data/source/raw/pmkvy-course-list.md",
+      "sourceAuthority": "National Qualifications Register (nqr.gov.in) + Supplied SIDH/PMKVY Course List",
+      "sourceLastUpdated": "2025-01-23",
+      "officialValidTill": "2025-08-31",
+      "nearDuplicateFlag": false,
+      "verificationStatus": "officially_verified",
+      "importedAt": "2026-12-05T21:35:53.521Z",
+      "caveats": [
+        "Imported from supplied PMKVY course list (footer: List Last Updated on 23 January 2025).",
+        "Secondary table lists durationRaw=2.52, whereas official NQR record (2022/EHW/ESSC/06674) specifies 600 notional hours.",
+        "Matched against official NQR qualification record 2022/EHW/ESSC/06674 (https://www.nqr.gov.in/qualifications/2760). NQR confirms official NSQF qualification status; current PMKVY 4.0 batch/scheme enrolment on Skill India Digital Hub is not independently confirmed by NQR alone."
+      ],
+      "qpNosReferences": [
+        "ELE/N8104",
+        "ELE/N8107",
+        "DGT/VSQ/N0102",
+        "ELE/N1002"
+      ],
+      "eligibilityAlternatives": [
+        "8th (Completed) with 2 years relevant experience [Training qualification: 2 year NTC]",
+        "10th (Completed) with 2 years relevant experience [Training qualification: NTC/NAC]"
+      ],
+      "durationConflictFlag": true,
+      "durationSuspiciousFlag": false,
+      "durationDiscrepancyNote": "Official NQR notional duration is 600 hours, whereas the secondary course list (2025-01-23) states \"2.52 hours\". Authoritative NQR hours are used.",
+      "supportingSourceUrls": [
+        {
+          "title": "Official NQR Qualification Record (2022/EHW/ESSC/06674)",
+          "url": "https://www.nqr.gov.in/qualifications/2760",
+          "authority": "National Qualifications Register (NCVET / MSDE)",
+          "sourceDate": "2025-08-31"
+        }
+      ],
+      "qualificationVerificationStatus": "verified",
+      "curriculumVerificationStatus": "verified",
+      "eligibilityVerificationStatus": "verified",
+      "availabilityVerificationStatus": "unavailable",
+      "inCuratedPilot": true
+    }
+  ]
+}

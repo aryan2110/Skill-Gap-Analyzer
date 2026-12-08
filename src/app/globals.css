@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --marg-bg: #F3F0E7;
+  --marg-surface: #FAF8F2;
+  --marg-surface-2: #EAE7DD;
+  --marg-text: #151713;
+  --marg-text-muted: #777970;
+  --marg-forest: #193D2E;
+  --marg-forest-deep: #102D22;
+  --marg-forest-fg: #FAF8F2;
+  --marg-lime: #C9ED83;
+  --marg-lime-fg: #151713;
+  --marg-soft-green: #E5EED6;
+  --marg-warm-neutral: #EDE8DF;
+  --marg-border: #D9D6CC;
+  --marg-accent: #193D2E;
+
+  /* Compatibility aliases */
+  --background: var(--marg-bg);
+  --foreground: var(--marg-text);
+  --card: var(--marg-surface);
+  --card-foreground: var(--marg-text);
+  --primary: var(--marg-forest);
+  --primary-foreground: var(--marg-forest-fg);
+  --secondary: var(--marg-surface-2);
+  --secondary-foreground: var(--marg-text);
+  --muted: var(--marg-surface-2);
+  --muted-foreground: var(--marg-text-muted);
+  --accent: var(--marg-lime);
+  --accent-foreground: var(--marg-lime-fg);
+  --border: var(--marg-border);
+  --ring: var(--marg-forest);
+}
+
+.dark {
+  --marg-bg: #171A17;
+  --marg-surface: #20251F;
+  --marg-surface-2: #282E27;
+  --marg-text: #F1F0E9;
+  --marg-text-muted: #AAAFA4;
+  --marg-forest: #A9CE7B;
+  --marg-forest-deep: #203C2C;
+  --marg-forest-fg: #151713;
+  --marg-lime: #C9ED83;
+  --marg-lime-fg: #151713;
+  --marg-soft-green: #203C2C;
+  --marg-warm-neutral: #262B25;
+  --marg-border: #373D35;
+  --marg-accent: #A9CE7B;
+
+  --background: var(--marg-bg);
+  --foreground: var(--marg-text);
+  --card: var(--marg-surface);
+  --card-foreground: var(--marg-text);
+  --primary: var(--marg-forest);
+  --primary-foreground: var(--marg-forest-fg);
+  --secondary: var(--marg-surface-2);
+  --secondary-foreground: var(--marg-text);
+  --muted: var(--marg-surface-2);
+  --muted-foreground: var(--marg-text-muted);
+  --accent: var(--marg-lime);
+  --accent-foreground: var(--marg-lime-fg);
+  --border: var(--marg-border);
+  --ring: var(--marg-accent);
+}
+
+@layer base {
+  * {
+    border-color: var(--marg-border);
+  }
+
+  html {
+    font-family: var(--font-sans), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--marg-bg);
+    color: var(--marg-text);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color 150ms ease, color 150ms ease;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--marg-forest);
+    outline-offset: 2px;
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-serif), Georgia, serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

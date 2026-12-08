@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: skill-gap-analyzer-pmkvy
+    runtime: node
+    plan: starter
+    buildCommand: npm ci && npm run build
+    startCommand: npm run start -- -H 0.0.0.0 -p $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash-lite
+      - key: MONGODB_DB_NAME
+        value: skill_gap_analyzer
+      - key: MAX_RESUME_BYTES
+        value: "8388608"
+      - key: AI_REQUEST_TIMEOUT_MS
+        value: "30000"
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: MONGODB_URI
+        sync: false
+      - key: SESSION_TOKEN_PEPPER
+        generateValue: true
+      - key: APP_BASE_URL
+        sync: false

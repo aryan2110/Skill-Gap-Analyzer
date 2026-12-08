@@ -1,0 +1,46 @@
+{
+  "reportVersion": "course_catalogue_quality_report.v2",
+  "generatedAt": "2026-12-05T21:35:53.521Z",
+  "sourceFile": "data/source/raw/pmkvy-course-list.md",
+  "sourceLastUpdated": "2025-01-23",
+  "totalParsedRows": 1243,
+  "retainedRecordCount": 1226,
+  "exactDuplicateCount": 17,
+  "potentialDuplicateCount": 182,
+  "invalidRowCount": 0,
+  "missingEligibilityCount": 177,
+  "missingDurationCount": 1,
+  "suspiciousDurationCount": 309,
+  "officiallyVerifiedCount": 19,
+  "unverifiedCount": 1207,
+  "notes": [
+    "Document heading mentions 2026, but the source footer states '*List Last Updated on 23 January 2025'; sourceLastUpdated is preserved as 2025-01-23.",
+    "Exact duplicates were removed only where Course Name, Duration (Hours), and Educational Qualification all matched identically.",
+    "Regional language variants and specialization/duration variants were preserved and flagged via nearDuplicateFlag.",
+    "Suspicious duration values (such as 2160.00, 2880.00, 4320.00, 6480.00, and sub-1-hour entries) were preserved verbatim in durationRaw without unit conversion.",
+    "Records remain imported_unverified unless matched against an accessible official NQR qualification page on nqr.gov.in."
+  ],
+  "durationConflictWithNqrCount": 16,
+  "pmkvyConfirmedInSuppliedTableCount": 5,
+  "curatedPilotSummary": {
+    "totalCuratedRecords": 29,
+    "pmkvyAssociationVerifiedCount": 10,
+    "nqrOnlyPmkvyUnconfirmedCount": 19,
+    "itItesCuratedCount": 18,
+    "itItesPmkvyVerifiedCount": 7,
+    "pmkvyVerificationSources": [
+      {
+        "title": "Rajya Sabha Unstarred Question No. 4266 (Annexure II — PMKVY 4.0 Job Roles)",
+        "url": "https://sansad.in/getFile/annex/270/AU4266_6T9t7F.pdf?source=pqars",
+        "authority": "Ministry of Skill Development and Entrepreneurship (MSDE) / Parliament of India",
+        "sourceDate": "2026-04-01"
+      },
+      {
+        "title": "Lok Sabha Unstarred Question No. 183 (Annexure I — Sector-wise PMKVY 4.0 Job Roles)",
+        "url": "https://www.msde.gov.in/static/uploads/2026/07/21ca1daabafa03418d852ce3205aedd2.pdf",
+        "authority": "Ministry of Skill Development and Entrepreneurship (MSDE) / Parliament of India",
+        "sourceDate": "2026-07-20"
+      }
+    ]
+  }
+}

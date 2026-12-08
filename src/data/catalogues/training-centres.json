@@ -1,0 +1,4247 @@
+{
+  "schemaVersion": "training_centre_directory.v2",
+  "importedAt": "2026-12-06T17:03:31.167Z",
+  "verificationStatus": "official_historical_listing",
+  "officialPortalLinks": {
+    "skillIndiaDigitalCentres": "https://www.skillindiadigital.gov.in/",
+    "msdeDistrictPdf2026": "https://www.msde.gov.in/static/uploads/2026/03/9fba05097225d567cf856cca0cbc8b84.pdf",
+    "rajyaSabhaPunjabPmkk2024": "https://sansad.in/getFile/annex/267/AU1560_7Ib8Ql.pdf?source=pqars",
+    "pibPunjabAggregate2026": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2289890&lang=1&reg=3"
+  },
+  "availabilityNote": "Directory includes 22 official historical Punjab PMKK records under PMKVY 4.0 (as of 31 December 2024, Rajya Sabha Unstarred Question No. 1560 Annexure II). Current active status, offered courses, addresses, map coordinates, and open batches are unconfirmed locally and must be verified on Skill India Digital Hub.",
+  "centres": [
+    {
+      "centreId": "pmkk_pb_01",
+      "serialNumber": 1,
+      "centreName": "PMKK SBS Nagar",
+      "trainingPartner": "Dreamweavers Edutrack Private Limited",
+      "district": "Shahid Bhagat Singh Nagar",
+      "state": "Punjab",
+      "scheme": "PMKVY 4.0",
+      "recordType": "PMKK",
+      "sourceDocument": "Rajya Sabha Unstarred Question No. 1560 (Answered 12 March 2025), Annexure II",
+      "sourceDate": "2024-12-31",
+      "verificationStatus": "official_historical_listing",
+      "currentActiveStatus": "unconfirmed",
+      "currentCourseAvailability": "unconfirmed",
+      "currentBatchAvailability": "unconfirmed",
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "associatedSector": null,
+      "associatedCourseOrQualification": null,
+      "schemeComponent": "PMKVY 4.0",
+      "activeStatus": "unknown",
+      "lastVerifiedDate": "2024-12-31",
+      "officialSourceUrl": "https://sansad.in/getFile/annex/267/AU1560_7Ib8Ql.pdf?source=pqars"
+    },
+    {
+      "centreId": "pmkk_pb_02",
+      "serialNumber": 2,
+      "centreName": "PMKK Jalandhar",
+      "trainingPartner": "Dreamweavers Edutrack Private Limited",
+      "district": "Jalandhar",
+      "state": "Punjab",
+      "scheme": "PMKVY 4.0",
+      "recordType": "PMKK",
+      "sourceDocument": "Rajya Sabha Unstarred Question No. 1560 (Answered 12 March 2025), Annexure II",
+      "sourceDate": "2024-12-31",
+      "verificationStatus": "official_historical_listing",
+      "currentActiveStatus": "unconfirmed",
+      "currentCourseAvailability": "unconfirmed",
+      "currentBatchAvailability": "unconfirmed",
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "associatedSector": null,
+      "associatedCourseOrQualification": null,
+      "schemeComponent": "PMKVY 4.0",
+      "activeStatus": "unknown",
+      "lastVerifiedDate": "2024-12-31",
+      "officialSourceUrl": "https://sansad.in/getFile/annex/267/AU1560_7Ib8Ql.pdf?source=pqars"
+    },
+    {
+      "centreId": "pmkk_pb_03",
+      "serialNumber": 3,
+      "centreName": "PMKK Tarn Taran",
+      "trainingPartner": "Dreamweavers Edutrack Private Limited",
+      "district": "Tarn Taran",
+      "state": "Punjab",
+      "scheme": "PMKVY 4.0",
+      "recordType": "PMKK",
+      "sourceDocument": "Rajya Sabha Unstarred Question No. 1560 (Answered 12 March 2025), Annexure II",
+      "sourceDate": "2024-12-31",
+      "verificationStatus": "official_historical_listing",
+      "currentActiveStatus": "unconfirmed",
+      "currentCourseAvailability": "unconfirmed",
+      "currentBatchAvailability": "unconfirmed",
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "associatedSector": null,
+      "associatedCourseOrQualification": null,
+      "schemeComponent": "PMKVY 4.0",
+      "activeStatus": "unknown",
+      "lastVerifiedDate": "2024-12-31",
+      "officialSourceUrl": "https://sansad.in/getFile/annex/267/AU1560_7Ib8Ql.pdf?source=pqars"
+    },
+    {
+      "centreId": "pmkk_pb_04",
+      "serialNumber": 4,
+      "centreName": "PMKK Ropar",
+      "trainingPartner": "Dreamweavers Edutrack Private Limited",
+      "district": "Rupnagar",
+      "state": "Punjab",
+      "scheme": "PMKVY 4.0",
+      "recordType": "PMKK",
+      "sourceDocument": "Rajya Sabha Unstarred Question No. 1560 (Answered 12 March 2025), Annexure II",
+      "sourceDate": "2024-12-31",
+      "verificationStatus": "official_historical_listing",
+      "currentActiveStatus": "unconfirmed",
+      "currentCourseAvailability": "unconfirmed",
+      "currentBatchAvailability": "unconfirmed",
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "associatedSector": null,
+      "associatedCourseOrQualification": null,
+      "schemeComponent": "PMKVY 4.0",
+      "activeStatus": "unknown",
+      "lastVerifiedDate": "2024-12-31",
+      "officialSourceUrl": "https://sansad.in/getFile/annex/267/AU1560_7Ib8Ql.pdf?source=pqars"
+    },
+    {
+      "centreId": "pmkk_pb_05",
+      "serialNumber": 5,
+      "centreName": "PMKK Fazilka",
+      "trainingPartner": "Dreamweavers Edutrack Private Limited",
+      "district": "Fazilka",
+      "state": "Punjab",
+      "scheme": "PMKVY 4.0",
+      "recordType": "PMKK",
+      "sourceDocument": "Rajya Sabha Unstarred Question No. 1560 (Answered 12 March 2025), Annexure II",
+      "sourceDate": "2024-12-31",
+      "verificationStatus": "official_historical_listing",
+      "currentActiveStatus": "unconfirmed",
+      "currentCourseAvailability": "unconfirmed",
+      "currentBatchAvailability": "unconfirmed",
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "associatedSector": null,
+      "associatedCourseOrQualification": null,
+      "schemeComponent": "PMKVY 4.0",
+      "activeStatus": "unknown",
+      "lastVerifiedDate": "2024-12-31",
+      "officialSourceUrl": "https://sansad.in/getFile/annex/267/AU1560_7Ib8Ql.pdf?source=pqars"
+    },
+    {
+      "centreId": "pmkk_pb_06",
+      "serialNumber": 6,
+      "centreName": "PMKK Ferozepur",
+      "trainingPartner": "Dreamweavers Edutrack Private Limited",
+      "district": "Firozepur",
+      "state": "Punjab",
+      "scheme": "PMKVY 4.0",
+      "recordType": "PMKK",
+      "sourceDocument": "Rajya Sabha Unstarred Question No. 1560 (Answered 12 March 2025), Annexure II",
+      "sourceDate": "2024-12-31",
+      "verificationStatus": "official_historical_listing",
+      "currentActiveStatus": "unconfirmed",
+      "currentCourseAvailability": "unconfirmed",
+      "currentBatchAvailability": "unconfirmed",
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "associatedSector": null,
+      "associatedCourseOrQualification": null,
+      "schemeComponent": "PMKVY 4.0",
+      "activeStatus": "unknown",
+      "lastVerifiedDate": "2024-12-31",
+      "officialSourceUrl": "https://sansad.in/getFile/annex/267/AU1560_7Ib8Ql.pdf?source=pqars"
+    },
+    {
+      "centreId": "pmkk_pb_07",
+      "serialNumber": 7,
+      "centreName": "PMKK Sangrur",
+      "trainingPartner": "Empower Pragati Vocational And Staffing Private Limited",
+      "district": "Sangrur",
+      "state": "Punjab",
+      "scheme": "PMKVY 4.0",
+      "recordType": "PMKK",
+      "sourceDocument": "Rajya Sabha Unstarred Question No. 1560 (Answered 12 March 2025), Annexure II",
+      "sourceDate": "2024-12-31",
+      "verificationStatus": "official_historical_listing",
+      "currentActiveStatus": "unconfirmed",
+      "currentCourseAvailability": "unconfirmed",
+      "currentBatchAvailability": "unconfirmed",
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "associatedSector": null,
+      "associatedCourseOrQualification": null,
+      "schemeComponent": "PMKVY 4.0",
+      "activeStatus": "unknown",
+      "lastVerifiedDate": "2024-12-31",
+      "officialSourceUrl": "https://sansad.in/getFile/annex/267/AU1560_7Ib8Ql.pdf?source=pqars"
+    },
+    {
+      "centreId": "pmkk_pb_08",
+      "serialNumber": 8,
+      "centreName": "PMKK Bhatinda",
+      "trainingPartner": "Empower Pragati Vocational And Staffing Private Limited",
+      "district": "Bathinda",
+      "state": "Punjab",
+      "scheme": "PMKVY 4.0",
+      "recordType": "PMKK",
+      "sourceDocument": "Rajya Sabha Unstarred Question No. 1560 (Answered 12 March 2025), Annexure II",
+      "sourceDate": "2024-12-31",
+      "verificationStatus": "official_historical_listing",
+      "currentActiveStatus": "unconfirmed",
+      "currentCourseAvailability": "unconfirmed",
+      "currentBatchAvailability": "unconfirmed",
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "associatedSector": null,
+      "associatedCourseOrQualification": null,
+      "schemeComponent": "PMKVY 4.0",
+      "activeStatus": "unknown",
+      "lastVerifiedDate": "2024-12-31",
+      "officialSourceUrl": "https://sansad.in/getFile/annex/267/AU1560_7Ib8Ql.pdf?source=pqars"
+    },
+    {
+      "centreId": "pmkk_pb_09",
+      "serialNumber": 9,
+      "centreName": "PMKK - Mansa",
+      "trainingPartner": "Empower Pragati Vocational And Staffing Private Limited",
+      "district": "Mansa",
+      "state": "Punjab",
+      "scheme": "PMKVY 4.0",
+      "recordType": "PMKK",
+      "sourceDocument": "Rajya Sabha Unstarred Question No. 1560 (Answered 12 March 2025), Annexure II",
+      "sourceDate": "2024-12-31",
+      "verificationStatus": "official_historical_listing",
+      "currentActiveStatus": "unconfirmed",
+      "currentCourseAvailability": "unconfirmed",
+      "currentBatchAvailability": "unconfirmed",
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "associatedSector": null,
+      "associatedCourseOrQualification": null,
+      "schemeComponent": "PMKVY 4.0",
+      "activeStatus": "unknown",
+      "lastVerifiedDate": "2024-12-31",
+      "officialSourceUrl": "https://sansad.in/getFile/annex/267/AU1560_7Ib8Ql.pdf?source=pqars"
+    },
+    {
+      "centreId": "pmkk_pb_10",
+      "serialNumber": 10,
+      "centreName": "PMKK Patiala",
+      "trainingPartner": "Empower Pragati Vocational And Staffing Private Limited",
+      "district": "Patiala",
+      "state": "Punjab",
+      "scheme": "PMKVY 4.0",
+      "recordType": "PMKK",
+      "sourceDocument": "Rajya Sabha Unstarred Question No. 1560 (Answered 12 March 2025), Annexure II",
+      "sourceDate": "2024-12-31",
+      "verificationStatus": "official_historical_listing",
+      "currentActiveStatus": "unconfirmed",
+      "currentCourseAvailability": "unconfirmed",
+      "currentBatchAvailability": "unconfirmed",
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "associatedSector": null,
+      "associatedCourseOrQualification": null,
+      "schemeComponent": "PMKVY 4.0",
+      "activeStatus": "unknown",
+      "lastVerifiedDate": "2024-12-31",
+      "officialSourceUrl": "https://sansad.in/getFile/annex/267/AU1560_7Ib8Ql.pdf?source=pqars"
+    },
+    {
+      "centreId": "pmkk_pb_11",
+      "serialNumber": 11,
+      "centreName": "ICA PMKK Muktsar",
+      "trainingPartner": "Ica Edu Skills Private Limited",
+      "district": "Sri Muktsar Sahib",
+      "state": "Punjab",
+      "scheme": "PMKVY 4.0",
+      "recordType": "PMKK",
+      "sourceDocument": "Rajya Sabha Unstarred Question No. 1560 (Answered 12 March 2025), Annexure II",
+      "sourceDate": "2024-12-31",
+      "verificationStatus": "official_historical_listing",
+      "currentActiveStatus": "unconfirmed",
+      "currentCourseAvailability": "unconfirmed",
+      "currentBatchAvailability": "unconfirmed",
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "associatedSector": null,
+      "associatedCourseOrQualification": null,
+      "schemeComponent": "PMKVY 4.0",
+      "activeStatus": "unknown",
+      "lastVerifiedDate": "2024-12-31",
+      "officialSourceUrl": "https://sansad.in/getFile/annex/267/AU1560_7Ib8Ql.pdf?source=pqars"
+    },
+    {
+      "centreId": "pmkk_pb_12",
+      "serialNumber": 12,
+      "centreName": "ICA PMKK Faridkot",
+      "trainingPartner": "Ica Edu Skills Private Limited",
+      "district": "Faridkot",
+      "state": "Punjab",
+      "scheme": "PMKVY 4.0",
+      "recordType": "PMKK",
+      "sourceDocument": "Rajya Sabha Unstarred Question No. 1560 (Answered 12 March 2025), Annexure II",
+      "sourceDate": "2024-12-31",
+      "verificationStatus": "official_historical_listing",
+      "currentActiveStatus": "unconfirmed",
+      "currentCourseAvailability": "unconfirmed",
+      "currentBatchAvailability": "unconfirmed",
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "associatedSector": null,
+      "associatedCourseOrQualification": null,
+      "schemeComponent": "PMKVY 4.0",
+      "activeStatus": "unknown",
+      "lastVerifiedDate": "2024-12-31",
+      "officialSourceUrl": "https://sansad.in/getFile/annex/267/AU1560_7Ib8Ql.pdf?source=pqars"
+    },
+    {
+      "centreId": "pmkk_pb_13",
+      "serialNumber": 13,
+      "centreName": "ICA PMKK Mohali",
+      "trainingPartner": "Ica Edu Skills Private Limited",
+      "district": "S.A.S Nagar",
+      "state": "Punjab",
+      "scheme": "PMKVY 4.0",
+      "recordType": "PMKK",
+      "sourceDocument": "Rajya Sabha Unstarred Question No. 1560 (Answered 12 March 2025), Annexure II",
+      "sourceDate": "2024-12-31",
+      "verificationStatus": "official_historical_listing",
+      "currentActiveStatus": "unconfirmed",
+      "currentCourseAvailability": "unconfirmed",
+      "currentBatchAvailability": "unconfirmed",
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "associatedSector": null,
+      "associatedCourseOrQualification": null,
+      "schemeComponent": "PMKVY 4.0",
+      "activeStatus": "unknown",
+      "lastVerifiedDate": "2024-12-31",
+      "officialSourceUrl": "https://sansad.in/getFile/annex/267/AU1560_7Ib8Ql.pdf?source=pqars"
+    },
+    {
+      "centreId": "pmkk_pb_14",
+      "serialNumber": 14,
+      "centreName": "PMKK Ludhiana",
+      "trainingPartner": "Ica Edu Skills Private Limited",
+      "district": "Ludhiana",
+      "state": "Punjab",
+      "scheme": "PMKVY 4.0",
+      "recordType": "PMKK",
+      "sourceDocument": "Rajya Sabha Unstarred Question No. 1560 (Answered 12 March 2025), Annexure II",
+      "sourceDate": "2024-12-31",
+      "verificationStatus": "official_historical_listing",
+      "currentActiveStatus": "unconfirmed",
+      "currentCourseAvailability": "unconfirmed",
+      "currentBatchAvailability": "unconfirmed",
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "associatedSector": null,
+      "associatedCourseOrQualification": null,
+      "schemeComponent": "PMKVY 4.0",
+      "activeStatus": "unknown",
+      "lastVerifiedDate": "2024-12-31",
+      "officialSourceUrl": "https://sansad.in/getFile/annex/267/AU1560_7Ib8Ql.pdf?source=pqars"
+    },
+    {
+      "centreId": "pmkk_pb_15",
+      "serialNumber": 15,
+      "centreName": "PMKK JITM KAPURTHALA",
+      "trainingPartner": "Jitm Skills Private Limited",
+      "district": "Kapurthala",
+      "state": "Punjab",
+      "scheme": "PMKVY 4.0",
+      "recordType": "PMKK",
+      "sourceDocument": "Rajya Sabha Unstarred Question No. 1560 (Answered 12 March 2025), Annexure II",
+      "sourceDate": "2024-12-31",
+      "verificationStatus": "official_historical_listing",
+      "currentActiveStatus": "unconfirmed",
+      "currentCourseAvailability": "unconfirmed",
+      "currentBatchAvailability": "unconfirmed",
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "associatedSector": null,
+      "associatedCourseOrQualification": null,
+      "schemeComponent": "PMKVY 4.0",
+      "activeStatus": "unknown",
+      "lastVerifiedDate": "2024-12-31",
+      "officialSourceUrl": "https://sansad.in/getFile/annex/267/AU1560_7Ib8Ql.pdf?source=pqars"
+    },
+    {
+      "centreId": "pmkk_pb_16",
+      "serialNumber": 16,
+      "centreName": "PMKK JITM HOSHIARPUR",
+      "trainingPartner": "Jitm Skills Private Limited",
+      "district": "Hoshiarpur",
+      "state": "Punjab",
+      "scheme": "PMKVY 4.0",
+      "recordType": "PMKK",
+      "sourceDocument": "Rajya Sabha Unstarred Question No. 1560 (Answered 12 March 2025), Annexure II",
+      "sourceDate": "2024-12-31",
+      "verificationStatus": "official_historical_listing",
+      "currentActiveStatus": "unconfirmed",
+      "currentCourseAvailability": "unconfirmed",
+      "currentBatchAvailability": "unconfirmed",
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "associatedSector": null,
+      "associatedCourseOrQualification": null,
+      "schemeComponent": "PMKVY 4.0",
+      "activeStatus": "unknown",
+      "lastVerifiedDate": "2024-12-31",
+      "officialSourceUrl": "https://sansad.in/getFile/annex/267/AU1560_7Ib8Ql.pdf?source=pqars"
+    },
+    {
+      "centreId": "pmkk_pb_17",
+      "serialNumber": 17,
+      "centreName": "PMKK JITM PATHANKOT",
+      "trainingPartner": "Jitm Skills Private Limited",
+      "district": "Pathankot",
+      "state": "Punjab",
+      "scheme": "PMKVY 4.0",
+      "recordType": "PMKK",
+      "sourceDocument": "Rajya Sabha Unstarred Question No. 1560 (Answered 12 March 2025), Annexure II",
+      "sourceDate": "2024-12-31",
+      "verificationStatus": "official_historical_listing",
+      "currentActiveStatus": "unconfirmed",
+      "currentCourseAvailability": "unconfirmed",
+      "currentBatchAvailability": "unconfirmed",
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "associatedSector": null,
+      "associatedCourseOrQualification": null,
+      "schemeComponent": "PMKVY 4.0",
+      "activeStatus": "unknown",
+      "lastVerifiedDate": "2024-12-31",
+      "officialSourceUrl": "https://sansad.in/getFile/annex/267/AU1560_7Ib8Ql.pdf?source=pqars"
+    },
+    {
+      "centreId": "pmkk_pb_18",
+      "serialNumber": 18,
+      "centreName": "MNS Kaushal Kendra - Mohali",
+      "trainingPartner": "Mns Skills India Llp",
+      "district": "S.A.S Nagar",
+      "state": "Punjab",
+      "scheme": "PMKVY 4.0",
+      "recordType": "PMKK",
+      "sourceDocument": "Rajya Sabha Unstarred Question No. 1560 (Answered 12 March 2025), Annexure II",
+      "sourceDate": "2024-12-31",
+      "verificationStatus": "official_historical_listing",
+      "currentActiveStatus": "unconfirmed",
+      "currentCourseAvailability": "unconfirmed",
+      "currentBatchAvailability": "unconfirmed",
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "associatedSector": null,
+      "associatedCourseOrQualification": null,
+      "schemeComponent": "PMKVY 4.0",
+      "activeStatus": "unknown",
+      "lastVerifiedDate": "2024-12-31",
+      "officialSourceUrl": "https://sansad.in/getFile/annex/267/AU1560_7Ib8Ql.pdf?source=pqars"
+    },
+    {
+      "centreId": "pmkk_pb_19",
+      "serialNumber": 19,
+      "centreName": "DE UNIQUE EDUCATIONAL SOCIETY",
+      "trainingPartner": "De Unique Educational Society",
+      "district": "Gurdaspur",
+      "state": "Punjab",
+      "scheme": "PMKVY 4.0",
+      "recordType": "PMKK",
+      "sourceDocument": "Rajya Sabha Unstarred Question No. 1560 (Answered 12 March 2025), Annexure II",
+      "sourceDate": "2024-12-31",
+      "verificationStatus": "official_historical_listing",
+      "currentActiveStatus": "unconfirmed",
+      "currentCourseAvailability": "unconfirmed",
+      "currentBatchAvailability": "unconfirmed",
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "associatedSector": null,
+      "associatedCourseOrQualification": null,
+      "schemeComponent": "PMKVY 4.0",
+      "activeStatus": "unknown",
+      "lastVerifiedDate": "2024-12-31",
+      "officialSourceUrl": "https://sansad.in/getFile/annex/267/AU1560_7Ib8Ql.pdf?source=pqars"
+    },
+    {
+      "centreId": "pmkk_pb_20",
+      "serialNumber": 20,
+      "centreName": "PMKK MOGA",
+      "trainingPartner": "ICA Edu Skills Private Limited",
+      "district": "Moga",
+      "state": "Punjab",
+      "scheme": "PMKVY 4.0",
+      "recordType": "PMKK",
+      "sourceDocument": "Rajya Sabha Unstarred Question No. 1560 (Answered 12 March 2025), Annexure II",
+      "sourceDate": "2024-12-31",
+      "verificationStatus": "official_historical_listing",
+      "currentActiveStatus": "unconfirmed",
+      "currentCourseAvailability": "unconfirmed",
+      "currentBatchAvailability": "unconfirmed",
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "associatedSector": null,
+      "associatedCourseOrQualification": null,
+      "schemeComponent": "PMKVY 4.0",
+      "activeStatus": "unknown",
+      "lastVerifiedDate": "2024-12-31",
+      "officialSourceUrl": "https://sansad.in/getFile/annex/267/AU1560_7Ib8Ql.pdf?source=pqars"
+    },
+    {
+      "centreId": "pmkk_pb_21",
+      "serialNumber": 21,
+      "centreName": "ICA PMKK Fatehgarh",
+      "trainingPartner": "ICA Edu Skills Private Limited",
+      "district": "Fatehgarh Sahib",
+      "state": "Punjab",
+      "scheme": "PMKVY 4.0",
+      "recordType": "PMKK",
+      "sourceDocument": "Rajya Sabha Unstarred Question No. 1560 (Answered 12 March 2025), Annexure II",
+      "sourceDate": "2024-12-31",
+      "verificationStatus": "official_historical_listing",
+      "currentActiveStatus": "unconfirmed",
+      "currentCourseAvailability": "unconfirmed",
+      "currentBatchAvailability": "unconfirmed",
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "associatedSector": null,
+      "associatedCourseOrQualification": null,
+      "schemeComponent": "PMKVY 4.0",
+      "activeStatus": "unknown",
+      "lastVerifiedDate": "2024-12-31",
+      "officialSourceUrl": "https://sansad.in/getFile/annex/267/AU1560_7Ib8Ql.pdf?source=pqars"
+    },
+    {
+      "centreId": "pmkk_pb_22",
+      "serialNumber": 22,
+      "centreName": "Youth Welfare Council of India",
+      "trainingPartner": "Youth Welfare Conucil Of India",
+      "district": "Amritsar",
+      "state": "Punjab",
+      "scheme": "PMKVY 4.0",
+      "recordType": "PMKK",
+      "sourceDocument": "Rajya Sabha Unstarred Question No. 1560 (Answered 12 March 2025), Annexure II",
+      "sourceDate": "2024-12-31",
+      "verificationStatus": "official_historical_listing",
+      "currentActiveStatus": "unconfirmed",
+      "currentCourseAvailability": "unconfirmed",
+      "currentBatchAvailability": "unconfirmed",
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "associatedSector": null,
+      "associatedCourseOrQualification": null,
+      "schemeComponent": "PMKVY 4.0",
+      "activeStatus": "unknown",
+      "lastVerifiedDate": "2024-12-31",
+      "officialSourceUrl": "https://sansad.in/getFile/annex/267/AU1560_7Ib8Ql.pdf?source=pqars"
+    }
+  ],
+  "punjabStatewideAggregate2026": {
+    "state": "Punjab",
+    "reportedPmkvyCentreCount": 619,
+    "referenceDate": "2026-06-30",
+    "displayLabel": "619 reported PMKVY training centres across Punjab — 30 June 2026",
+    "sourceTitle": "PIB Press Release (PRID 2289890, Annexure-II: State/UT-wise training centres under PMKVY as on 30.06.2026)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2289890&lang=1&reg=3",
+    "sourceAuthority": "Press Information Bureau / MSDE, Government of India",
+    "recordScope": "statewide_aggregate",
+    "verificationStatus": "officially_verified",
+    "caveat": "Statewide aggregate for all of Punjab as on 30 June 2026. This is NOT a Kapurthala or Phagwara count, NOT an individual centre directory, NOT proof that all 619 centres are currently active, and is never plotted as map pins."
+  },
+  "officialDistrictAggregateCounts2026": {
+    "sourceTitle": "Lok Sabha Unstarred Question No. 3766 (Answered 16.03.2026) — Table 3: PMKVY 4.0 District-wise Training Centres",
+    "sourceUrl": "https://www.msde.gov.in/static/uploads/2026/03/9fba05097225d567cf856cca0cbc8b84.pdf",
+    "sourceAuthority": "Ministry of Skill Development and Entrepreneurship (MSDE)",
+    "sourceDate": "2026-03-16",
+    "verificationStatus": "officially_verified",
+    "caveat": "Official district-level aggregate counts of PMKVY 4.0 training centres as of 16 March 2026. Never infer individual centre names, course offerings, open batches, or map pins from aggregate district counts.",
+    "districtRowCount": 732,
+    "rows": [
+      {
+        "state": "Andaman And Nicobar Islands",
+        "district": "North And Middle Andaman",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Andaman And Nicobar Islands",
+        "district": "South Andamans",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Andhra Pradesh",
+        "district": "Alluri Sitharama Raju",
+        "pmkvy4CentreCount": 1
+      },
+      {
+        "state": "Andhra Pradesh",
+        "district": "Anakapalli",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Andhra Pradesh",
+        "district": "Ananthapuramu",
+        "pmkvy4CentreCount": 29
+      },
+      {
+        "state": "Andhra Pradesh",
+        "district": "Annamayya",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Andhra Pradesh",
+        "district": "Bapatla",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Andhra Pradesh",
+        "district": "Chittoor",
+        "pmkvy4CentreCount": 23
+      },
+      {
+        "state": "Andhra Pradesh",
+        "district": "East Godavari",
+        "pmkvy4CentreCount": 16
+      },
+      {
+        "state": "Andhra Pradesh",
+        "district": "Eluru",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Andhra Pradesh",
+        "district": "Guntur",
+        "pmkvy4CentreCount": 30
+      },
+      {
+        "state": "Andhra Pradesh",
+        "district": "Kakinada",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Andhra Pradesh",
+        "district": "Krishna",
+        "pmkvy4CentreCount": 21
+      },
+      {
+        "state": "Andhra Pradesh",
+        "district": "Kurnool",
+        "pmkvy4CentreCount": 26
+      },
+      {
+        "state": "Andhra Pradesh",
+        "district": "Nandyal",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Andhra Pradesh",
+        "district": "Ntr",
+        "pmkvy4CentreCount": 1
+      },
+      {
+        "state": "Andhra Pradesh",
+        "district": "Palnadu",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Andhra Pradesh",
+        "district": "Parvathipuram Manyam",
+        "pmkvy4CentreCount": 1
+      },
+      {
+        "state": "Andhra Pradesh",
+        "district": "Prakasam",
+        "pmkvy4CentreCount": 22
+      },
+      {
+        "state": "Andhra Pradesh",
+        "district": "Sri Potti Sriramulu Nellore",
+        "pmkvy4CentreCount": 31
+      },
+      {
+        "state": "Andhra Pradesh",
+        "district": "Sri Sathya Sai",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Andhra Pradesh",
+        "district": "Srikakulam",
+        "pmkvy4CentreCount": 19
+      },
+      {
+        "state": "Andhra Pradesh",
+        "district": "Tirupati",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Andhra Pradesh",
+        "district": "Visakhapatnam",
+        "pmkvy4CentreCount": 43
+      },
+      {
+        "state": "Andhra Pradesh",
+        "district": "Vizianagaram",
+        "pmkvy4CentreCount": 28
+      },
+      {
+        "state": "Andhra Pradesh",
+        "district": "West Godavari",
+        "pmkvy4CentreCount": 20
+      },
+      {
+        "state": "Andhra Pradesh",
+        "district": "Y.S.R. Kadapa",
+        "pmkvy4CentreCount": 24
+      },
+      {
+        "state": "Arunachal Pradesh",
+        "district": "Changlang",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Arunachal Pradesh",
+        "district": "East Kameng",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Arunachal Pradesh",
+        "district": "East Siang",
+        "pmkvy4CentreCount": 9
+      },
+      {
+        "state": "Arunachal Pradesh",
+        "district": "Leparada",
+        "pmkvy4CentreCount": 1
+      },
+      {
+        "state": "Arunachal Pradesh",
+        "district": "Lohit",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Arunachal Pradesh",
+        "district": "Longding",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Arunachal Pradesh",
+        "district": "Lower Dibang Valley",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Arunachal Pradesh",
+        "district": "Lower Siang",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Arunachal Pradesh",
+        "district": "Lower Subansiri",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Arunachal Pradesh",
+        "district": "Namsai",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "Arunachal Pradesh",
+        "district": "Papum Pare",
+        "pmkvy4CentreCount": 17
+      },
+      {
+        "state": "Arunachal Pradesh",
+        "district": "Siang",
+        "pmkvy4CentreCount": 1
+      },
+      {
+        "state": "Arunachal Pradesh",
+        "district": "Tawang",
+        "pmkvy4CentreCount": 1
+      },
+      {
+        "state": "Arunachal Pradesh",
+        "district": "Tirap",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Arunachal Pradesh",
+        "district": "Upper Siang",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Arunachal Pradesh",
+        "district": "West Kameng",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Arunachal Pradesh",
+        "district": "West Siang",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Assam",
+        "district": "Baksa",
+        "pmkvy4CentreCount": 49
+      },
+      {
+        "state": "Assam",
+        "district": "Barpeta",
+        "pmkvy4CentreCount": 59
+      },
+      {
+        "state": "Assam",
+        "district": "Biswanath",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Assam",
+        "district": "Bongaigaon",
+        "pmkvy4CentreCount": 10
+      },
+      {
+        "state": "Assam",
+        "district": "Cachar",
+        "pmkvy4CentreCount": 15
+      },
+      {
+        "state": "Assam",
+        "district": "Charaideo",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Assam",
+        "district": "Chirang",
+        "pmkvy4CentreCount": 20
+      },
+      {
+        "state": "Assam",
+        "district": "Darrang",
+        "pmkvy4CentreCount": 48
+      },
+      {
+        "state": "Assam",
+        "district": "Dhemaji",
+        "pmkvy4CentreCount": 24
+      },
+      {
+        "state": "Assam",
+        "district": "Dhubri",
+        "pmkvy4CentreCount": 31
+      },
+      {
+        "state": "Assam",
+        "district": "Dibrugarh",
+        "pmkvy4CentreCount": 24
+      },
+      {
+        "state": "Assam",
+        "district": "Dima Hasao",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Assam",
+        "district": "Goalpara",
+        "pmkvy4CentreCount": 30
+      },
+      {
+        "state": "Assam",
+        "district": "Golaghat",
+        "pmkvy4CentreCount": 13
+      },
+      {
+        "state": "Assam",
+        "district": "Hailakandi",
+        "pmkvy4CentreCount": 14
+      },
+      {
+        "state": "Assam",
+        "district": "Hojai",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Assam",
+        "district": "Jorhat",
+        "pmkvy4CentreCount": 18
+      },
+      {
+        "state": "Assam",
+        "district": "Kamrup",
+        "pmkvy4CentreCount": 103
+      },
+      {
+        "state": "Assam",
+        "district": "Kamrup Metro",
+        "pmkvy4CentreCount": 48
+      },
+      {
+        "state": "Assam",
+        "district": "Karbi Anglong",
+        "pmkvy4CentreCount": 21
+      },
+      {
+        "state": "Assam",
+        "district": "Kokrajhar",
+        "pmkvy4CentreCount": 30
+      },
+      {
+        "state": "Assam",
+        "district": "Lakhimpur",
+        "pmkvy4CentreCount": 17
+      },
+      {
+        "state": "Assam",
+        "district": "Majuli",
+        "pmkvy4CentreCount": 9
+      },
+      {
+        "state": "Assam",
+        "district": "Marigaon",
+        "pmkvy4CentreCount": 14
+      },
+      {
+        "state": "Assam",
+        "district": "Nagaon",
+        "pmkvy4CentreCount": 43
+      },
+      {
+        "state": "Assam",
+        "district": "Nalbari",
+        "pmkvy4CentreCount": 34
+      },
+      {
+        "state": "Assam",
+        "district": "Sivasagar",
+        "pmkvy4CentreCount": 8
+      },
+      {
+        "state": "Assam",
+        "district": "Sonitpur",
+        "pmkvy4CentreCount": 20
+      },
+      {
+        "state": "Assam",
+        "district": "South Salmara Mancachar",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Assam",
+        "district": "Sribhumi",
+        "pmkvy4CentreCount": 9
+      },
+      {
+        "state": "Assam",
+        "district": "Tinsukia",
+        "pmkvy4CentreCount": 15
+      },
+      {
+        "state": "Assam",
+        "district": "Udalguri",
+        "pmkvy4CentreCount": 47
+      },
+      {
+        "state": "Assam",
+        "district": "West Karbi Anglong",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Bihar",
+        "district": "Araria",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Bihar",
+        "district": "Arwal",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Bihar",
+        "district": "Aurangabad",
+        "pmkvy4CentreCount": 11
+      },
+      {
+        "state": "Bihar",
+        "district": "Banka",
+        "pmkvy4CentreCount": 11
+      },
+      {
+        "state": "Bihar",
+        "district": "Begusarai",
+        "pmkvy4CentreCount": 19
+      },
+      {
+        "state": "Bihar",
+        "district": "Bhagalpur",
+        "pmkvy4CentreCount": 23
+      },
+      {
+        "state": "Bihar",
+        "district": "Bhojpur",
+        "pmkvy4CentreCount": 16
+      },
+      {
+        "state": "Bihar",
+        "district": "Buxar",
+        "pmkvy4CentreCount": 9
+      },
+      {
+        "state": "Bihar",
+        "district": "Darbhanga",
+        "pmkvy4CentreCount": 11
+      },
+      {
+        "state": "Bihar",
+        "district": "Gaya",
+        "pmkvy4CentreCount": 37
+      },
+      {
+        "state": "Bihar",
+        "district": "Gopalganj",
+        "pmkvy4CentreCount": 31
+      },
+      {
+        "state": "Bihar",
+        "district": "Jamui",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Bihar",
+        "district": "Jehanabad",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Bihar",
+        "district": "Kaimur (Bhabua)",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Bihar",
+        "district": "Katihar",
+        "pmkvy4CentreCount": 10
+      },
+      {
+        "state": "Bihar",
+        "district": "Khagaria",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Bihar",
+        "district": "Kishanganj",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Bihar",
+        "district": "Lakhisarai",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Bihar",
+        "district": "Madhepura",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Bihar",
+        "district": "Madhubani",
+        "pmkvy4CentreCount": 10
+      },
+      {
+        "state": "Bihar",
+        "district": "Munger",
+        "pmkvy4CentreCount": 10
+      },
+      {
+        "state": "Bihar",
+        "district": "Muzaffarpur",
+        "pmkvy4CentreCount": 24
+      },
+      {
+        "state": "Bihar",
+        "district": "Nalanda",
+        "pmkvy4CentreCount": 41
+      },
+      {
+        "state": "Bihar",
+        "district": "Nawada",
+        "pmkvy4CentreCount": 10
+      },
+      {
+        "state": "Bihar",
+        "district": "Pashchim Champaran",
+        "pmkvy4CentreCount": 11
+      },
+      {
+        "state": "Bihar",
+        "district": "Patna",
+        "pmkvy4CentreCount": 45
+      },
+      {
+        "state": "Bihar",
+        "district": "Purbi Champaran",
+        "pmkvy4CentreCount": 15
+      },
+      {
+        "state": "Bihar",
+        "district": "Purnia",
+        "pmkvy4CentreCount": 12
+      },
+      {
+        "state": "Bihar",
+        "district": "Rohtas",
+        "pmkvy4CentreCount": 9
+      },
+      {
+        "state": "Bihar",
+        "district": "Saharsa",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Bihar",
+        "district": "Samastipur",
+        "pmkvy4CentreCount": 16
+      },
+      {
+        "state": "Bihar",
+        "district": "Saran",
+        "pmkvy4CentreCount": 34
+      },
+      {
+        "state": "Bihar",
+        "district": "Sheikhpura",
+        "pmkvy4CentreCount": 8
+      },
+      {
+        "state": "Bihar",
+        "district": "Sheohar",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Bihar",
+        "district": "Sitamarhi",
+        "pmkvy4CentreCount": 8
+      },
+      {
+        "state": "Bihar",
+        "district": "Siwan",
+        "pmkvy4CentreCount": 23
+      },
+      {
+        "state": "Bihar",
+        "district": "Supaul",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Bihar",
+        "district": "Vaishali",
+        "pmkvy4CentreCount": 25
+      },
+      {
+        "state": "Chandigarh",
+        "district": "Chandigarh",
+        "pmkvy4CentreCount": 10
+      },
+      {
+        "state": "Chhattisgarh",
+        "district": "Balod",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Chhattisgarh",
+        "district": "Balodabazar - Bhatapara",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Chhattisgarh",
+        "district": "Balrampur - Ramanujganj",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Chhattisgarh",
+        "district": "Bastar",
+        "pmkvy4CentreCount": 11
+      },
+      {
+        "state": "Chhattisgarh",
+        "district": "Bemetara",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Chhattisgarh",
+        "district": "Bijapur",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Chhattisgarh",
+        "district": "Bilaspur",
+        "pmkvy4CentreCount": 12
+      },
+      {
+        "state": "Chhattisgarh",
+        "district": "Dakshin Bastar Dantewada",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "Chhattisgarh",
+        "district": "Dhamtari",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Chhattisgarh",
+        "district": "Durg",
+        "pmkvy4CentreCount": 16
+      },
+      {
+        "state": "Chhattisgarh",
+        "district": "Gariyaband",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Chhattisgarh",
+        "district": "Gaurela - Pendra - Marwahi",
+        "pmkvy4CentreCount": 1
+      },
+      {
+        "state": "Chhattisgarh",
+        "district": "Janjgir - Champa",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "Chhattisgarh",
+        "district": "Jashpur",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Chhattisgarh",
+        "district": "Kabeerdham",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Chhattisgarh",
+        "district": "Kondagaon",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Chhattisgarh",
+        "district": "Korba",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Chhattisgarh",
+        "district": "Korea",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "Chhattisgarh",
+        "district": "Mahasamund",
+        "pmkvy4CentreCount": 11
+      },
+      {
+        "state": "Chhattisgarh",
+        "district": "Mungeli",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Chhattisgarh",
+        "district": "Narayanpur",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Chhattisgarh",
+        "district": "Raigarh",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Chhattisgarh",
+        "district": "Raipur",
+        "pmkvy4CentreCount": 18
+      },
+      {
+        "state": "Chhattisgarh",
+        "district": "Rajnandgaon",
+        "pmkvy4CentreCount": 14
+      },
+      {
+        "state": "Chhattisgarh",
+        "district": "Sukma",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Chhattisgarh",
+        "district": "Surajpur",
+        "pmkvy4CentreCount": 11
+      },
+      {
+        "state": "Chhattisgarh",
+        "district": "Surguja",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Chhattisgarh",
+        "district": "Uttar Bastar Kanker",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Delhi",
+        "district": "Central",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Delhi",
+        "district": "East",
+        "pmkvy4CentreCount": 12
+      },
+      {
+        "state": "Delhi",
+        "district": "New Delhi",
+        "pmkvy4CentreCount": 22
+      },
+      {
+        "state": "Delhi",
+        "district": "North",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "Delhi",
+        "district": "North East",
+        "pmkvy4CentreCount": 8
+      },
+      {
+        "state": "Delhi",
+        "district": "North West",
+        "pmkvy4CentreCount": 25
+      },
+      {
+        "state": "Delhi",
+        "district": "South",
+        "pmkvy4CentreCount": 12
+      },
+      {
+        "state": "Delhi",
+        "district": "South East",
+        "pmkvy4CentreCount": 9
+      },
+      {
+        "state": "Delhi",
+        "district": "South West",
+        "pmkvy4CentreCount": 24
+      },
+      {
+        "state": "Delhi",
+        "district": "West",
+        "pmkvy4CentreCount": 22
+      },
+      {
+        "state": "Goa",
+        "district": "North Goa",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Goa",
+        "district": "South Goa",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Gujarat",
+        "district": "Ahmedabad",
+        "pmkvy4CentreCount": 24
+      },
+      {
+        "state": "Gujarat",
+        "district": "Amreli",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Gujarat",
+        "district": "Anand",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Gujarat",
+        "district": "Arvalli",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Gujarat",
+        "district": "Banas Kantha",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "Gujarat",
+        "district": "Bharuch",
+        "pmkvy4CentreCount": 9
+      },
+      {
+        "state": "Gujarat",
+        "district": "Bhavnagar",
+        "pmkvy4CentreCount": 8
+      },
+      {
+        "state": "Gujarat",
+        "district": "Botad",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Gujarat",
+        "district": "Chhotaudepur",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Gujarat",
+        "district": "Dahod",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "Gujarat",
+        "district": "Dangs",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "Gujarat",
+        "district": "Devbhumi Dwarka",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Gujarat",
+        "district": "Gandhinagar",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Gujarat",
+        "district": "Gir Somnath",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Gujarat",
+        "district": "Jamnagar",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Gujarat",
+        "district": "Junagadh",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Gujarat",
+        "district": "Kachchh",
+        "pmkvy4CentreCount": 10
+      },
+      {
+        "state": "Gujarat",
+        "district": "Kheda",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Gujarat",
+        "district": "Mahesana",
+        "pmkvy4CentreCount": 23
+      },
+      {
+        "state": "Gujarat",
+        "district": "Mahisagar",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Gujarat",
+        "district": "Morbi",
+        "pmkvy4CentreCount": 1
+      },
+      {
+        "state": "Gujarat",
+        "district": "Narmada",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Gujarat",
+        "district": "Navsari",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Gujarat",
+        "district": "Panch Mahals",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Gujarat",
+        "district": "Patan",
+        "pmkvy4CentreCount": 14
+      },
+      {
+        "state": "Gujarat",
+        "district": "Porbandar",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Gujarat",
+        "district": "Rajkot",
+        "pmkvy4CentreCount": 11
+      },
+      {
+        "state": "Gujarat",
+        "district": "Sabar Kantha",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Gujarat",
+        "district": "Surat",
+        "pmkvy4CentreCount": 35
+      },
+      {
+        "state": "Gujarat",
+        "district": "Surendranagar",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Gujarat",
+        "district": "Tapi",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "Gujarat",
+        "district": "Vadodara",
+        "pmkvy4CentreCount": 13
+      },
+      {
+        "state": "Gujarat",
+        "district": "Valsad",
+        "pmkvy4CentreCount": 13
+      },
+      {
+        "state": "Haryana",
+        "district": "Ambala",
+        "pmkvy4CentreCount": 10
+      },
+      {
+        "state": "Haryana",
+        "district": "Bhiwani",
+        "pmkvy4CentreCount": 48
+      },
+      {
+        "state": "Haryana",
+        "district": "Charkhi Dadri",
+        "pmkvy4CentreCount": 15
+      },
+      {
+        "state": "Haryana",
+        "district": "Faridabad",
+        "pmkvy4CentreCount": 26
+      },
+      {
+        "state": "Haryana",
+        "district": "Fatehabad",
+        "pmkvy4CentreCount": 28
+      },
+      {
+        "state": "Haryana",
+        "district": "Gurugram",
+        "pmkvy4CentreCount": 41
+      },
+      {
+        "state": "Haryana",
+        "district": "Hisar",
+        "pmkvy4CentreCount": 56
+      },
+      {
+        "state": "Haryana",
+        "district": "Jhajjar",
+        "pmkvy4CentreCount": 20
+      },
+      {
+        "state": "Haryana",
+        "district": "Jind",
+        "pmkvy4CentreCount": 34
+      },
+      {
+        "state": "Haryana",
+        "district": "Kaithal",
+        "pmkvy4CentreCount": 13
+      },
+      {
+        "state": "Haryana",
+        "district": "Karnal",
+        "pmkvy4CentreCount": 12
+      },
+      {
+        "state": "Haryana",
+        "district": "Kurukshetra",
+        "pmkvy4CentreCount": 15
+      },
+      {
+        "state": "Haryana",
+        "district": "Mahendragarh",
+        "pmkvy4CentreCount": 37
+      },
+      {
+        "state": "Haryana",
+        "district": "Nuh",
+        "pmkvy4CentreCount": 17
+      },
+      {
+        "state": "Haryana",
+        "district": "Palwal",
+        "pmkvy4CentreCount": 17
+      },
+      {
+        "state": "Haryana",
+        "district": "Panchkula",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Haryana",
+        "district": "Panipat",
+        "pmkvy4CentreCount": 15
+      },
+      {
+        "state": "Haryana",
+        "district": "Rewari",
+        "pmkvy4CentreCount": 24
+      },
+      {
+        "state": "Haryana",
+        "district": "Rohtak",
+        "pmkvy4CentreCount": 27
+      },
+      {
+        "state": "Haryana",
+        "district": "Sirsa",
+        "pmkvy4CentreCount": 40
+      },
+      {
+        "state": "Haryana",
+        "district": "Sonipat",
+        "pmkvy4CentreCount": 18
+      },
+      {
+        "state": "Haryana",
+        "district": "Yamunanagar",
+        "pmkvy4CentreCount": 12
+      },
+      {
+        "state": "Himachal Pradesh",
+        "district": "Bilaspur",
+        "pmkvy4CentreCount": 12
+      },
+      {
+        "state": "Himachal Pradesh",
+        "district": "Chamba",
+        "pmkvy4CentreCount": 16
+      },
+      {
+        "state": "Himachal Pradesh",
+        "district": "Hamirpur",
+        "pmkvy4CentreCount": 24
+      },
+      {
+        "state": "Himachal Pradesh",
+        "district": "Kangra",
+        "pmkvy4CentreCount": 35
+      },
+      {
+        "state": "Himachal Pradesh",
+        "district": "Kinnaur",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Himachal Pradesh",
+        "district": "Kullu",
+        "pmkvy4CentreCount": 12
+      },
+      {
+        "state": "Himachal Pradesh",
+        "district": "Lahaul And Spiti",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Himachal Pradesh",
+        "district": "Mandi",
+        "pmkvy4CentreCount": 16
+      },
+      {
+        "state": "Himachal Pradesh",
+        "district": "Shimla",
+        "pmkvy4CentreCount": 17
+      },
+      {
+        "state": "Himachal Pradesh",
+        "district": "Sirmaur",
+        "pmkvy4CentreCount": 14
+      },
+      {
+        "state": "Himachal Pradesh",
+        "district": "Solan",
+        "pmkvy4CentreCount": 19
+      },
+      {
+        "state": "Himachal Pradesh",
+        "district": "Una",
+        "pmkvy4CentreCount": 10
+      },
+      {
+        "state": "Jammu And Kashmir",
+        "district": "Anantnag",
+        "pmkvy4CentreCount": 56
+      },
+      {
+        "state": "Jammu And Kashmir",
+        "district": "Bandipora",
+        "pmkvy4CentreCount": 40
+      },
+      {
+        "state": "Jammu And Kashmir",
+        "district": "Baramulla",
+        "pmkvy4CentreCount": 55
+      },
+      {
+        "state": "Jammu And Kashmir",
+        "district": "Budgam",
+        "pmkvy4CentreCount": 36
+      },
+      {
+        "state": "Jammu And Kashmir",
+        "district": "Doda",
+        "pmkvy4CentreCount": 16
+      },
+      {
+        "state": "Jammu And Kashmir",
+        "district": "Ganderbal",
+        "pmkvy4CentreCount": 35
+      },
+      {
+        "state": "Jammu And Kashmir",
+        "district": "Jammu",
+        "pmkvy4CentreCount": 55
+      },
+      {
+        "state": "Jammu And Kashmir",
+        "district": "Kathua",
+        "pmkvy4CentreCount": 21
+      },
+      {
+        "state": "Jammu And Kashmir",
+        "district": "Kishtwar",
+        "pmkvy4CentreCount": 15
+      },
+      {
+        "state": "Jammu And Kashmir",
+        "district": "Kulgam",
+        "pmkvy4CentreCount": 32
+      },
+      {
+        "state": "Jammu And Kashmir",
+        "district": "Kupwara",
+        "pmkvy4CentreCount": 30
+      },
+      {
+        "state": "Jammu And Kashmir",
+        "district": "Poonch",
+        "pmkvy4CentreCount": 15
+      },
+      {
+        "state": "Jammu And Kashmir",
+        "district": "Pulwama",
+        "pmkvy4CentreCount": 34
+      },
+      {
+        "state": "Jammu And Kashmir",
+        "district": "Rajouri",
+        "pmkvy4CentreCount": 12
+      },
+      {
+        "state": "Jammu And Kashmir",
+        "district": "Ramban",
+        "pmkvy4CentreCount": 10
+      },
+      {
+        "state": "Jammu And Kashmir",
+        "district": "Reasi",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "Jammu And Kashmir",
+        "district": "Samba",
+        "pmkvy4CentreCount": 10
+      },
+      {
+        "state": "Jammu And Kashmir",
+        "district": "Shopian",
+        "pmkvy4CentreCount": 18
+      },
+      {
+        "state": "Jammu And Kashmir",
+        "district": "Srinagar",
+        "pmkvy4CentreCount": 37
+      },
+      {
+        "state": "Jammu And Kashmir",
+        "district": "Udhampur",
+        "pmkvy4CentreCount": 10
+      },
+      {
+        "state": "Jharkhand",
+        "district": "Bokaro",
+        "pmkvy4CentreCount": 22
+      },
+      {
+        "state": "Jharkhand",
+        "district": "Chatra",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Jharkhand",
+        "district": "Deoghar",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Jharkhand",
+        "district": "Dhanbad",
+        "pmkvy4CentreCount": 17
+      },
+      {
+        "state": "Jharkhand",
+        "district": "Dumka",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "Jharkhand",
+        "district": "East Singhbum",
+        "pmkvy4CentreCount": 10
+      },
+      {
+        "state": "Jharkhand",
+        "district": "Garhwa",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Jharkhand",
+        "district": "Giridih",
+        "pmkvy4CentreCount": 14
+      },
+      {
+        "state": "Jharkhand",
+        "district": "Godda",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Jharkhand",
+        "district": "Gumla",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Jharkhand",
+        "district": "Hazaribagh",
+        "pmkvy4CentreCount": 17
+      },
+      {
+        "state": "Jharkhand",
+        "district": "Jamtara",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Jharkhand",
+        "district": "Khunti",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Jharkhand",
+        "district": "Koderma",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Jharkhand",
+        "district": "Latehar",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "Jharkhand",
+        "district": "Lohardaga",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Jharkhand",
+        "district": "Pakur",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Jharkhand",
+        "district": "Palamu",
+        "pmkvy4CentreCount": 10
+      },
+      {
+        "state": "Jharkhand",
+        "district": "Ramgarh",
+        "pmkvy4CentreCount": 13
+      },
+      {
+        "state": "Jharkhand",
+        "district": "Ranchi",
+        "pmkvy4CentreCount": 21
+      },
+      {
+        "state": "Jharkhand",
+        "district": "Sahebganj",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Jharkhand",
+        "district": "Saraikela Kharsawan",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Jharkhand",
+        "district": "Simdega",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "Jharkhand",
+        "district": "West Singhbhum",
+        "pmkvy4CentreCount": 9
+      },
+      {
+        "state": "Karnataka",
+        "district": "Bagalkote",
+        "pmkvy4CentreCount": 9
+      },
+      {
+        "state": "Karnataka",
+        "district": "Ballari",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Karnataka",
+        "district": "Belagavi",
+        "pmkvy4CentreCount": 23
+      },
+      {
+        "state": "Karnataka",
+        "district": "Bengaluru Rural",
+        "pmkvy4CentreCount": 20
+      },
+      {
+        "state": "Karnataka",
+        "district": "Bengaluru South",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Karnataka",
+        "district": "Bengaluru Urban",
+        "pmkvy4CentreCount": 65
+      },
+      {
+        "state": "Karnataka",
+        "district": "Bidar",
+        "pmkvy4CentreCount": 38
+      },
+      {
+        "state": "Karnataka",
+        "district": "Chamarajanagar",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Karnataka",
+        "district": "Chikkaballapura",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "Karnataka",
+        "district": "Chikkamagaluru",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Karnataka",
+        "district": "Chitradurga",
+        "pmkvy4CentreCount": 12
+      },
+      {
+        "state": "Karnataka",
+        "district": "Dakshina Kannada",
+        "pmkvy4CentreCount": 14
+      },
+      {
+        "state": "Karnataka",
+        "district": "Davanagere",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Karnataka",
+        "district": "Dharwad",
+        "pmkvy4CentreCount": 22
+      },
+      {
+        "state": "Karnataka",
+        "district": "Gadag",
+        "pmkvy4CentreCount": 10
+      },
+      {
+        "state": "Karnataka",
+        "district": "Hassan",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "Karnataka",
+        "district": "Haveri",
+        "pmkvy4CentreCount": 11
+      },
+      {
+        "state": "Karnataka",
+        "district": "Kalaburagi",
+        "pmkvy4CentreCount": 16
+      },
+      {
+        "state": "Karnataka",
+        "district": "Kodagu",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Karnataka",
+        "district": "Kolar",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "Karnataka",
+        "district": "Koppal",
+        "pmkvy4CentreCount": 9
+      },
+      {
+        "state": "Karnataka",
+        "district": "Mandya",
+        "pmkvy4CentreCount": 11
+      },
+      {
+        "state": "Karnataka",
+        "district": "Mysuru",
+        "pmkvy4CentreCount": 16
+      },
+      {
+        "state": "Karnataka",
+        "district": "Raichur",
+        "pmkvy4CentreCount": 9
+      },
+      {
+        "state": "Karnataka",
+        "district": "Shivamogga",
+        "pmkvy4CentreCount": 11
+      },
+      {
+        "state": "Karnataka",
+        "district": "Tumakuru",
+        "pmkvy4CentreCount": 14
+      },
+      {
+        "state": "Karnataka",
+        "district": "Udupi",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Karnataka",
+        "district": "Uttara Kannada",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "Karnataka",
+        "district": "Vijayanagara",
+        "pmkvy4CentreCount": 1
+      },
+      {
+        "state": "Karnataka",
+        "district": "Vijayapura",
+        "pmkvy4CentreCount": 23
+      },
+      {
+        "state": "Karnataka",
+        "district": "Yadgir",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Kerala",
+        "district": "Alappuzha",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Kerala",
+        "district": "Ernakulam",
+        "pmkvy4CentreCount": 16
+      },
+      {
+        "state": "Kerala",
+        "district": "Idukki",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Kerala",
+        "district": "Kannur",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Kerala",
+        "district": "Kasaragod",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Kerala",
+        "district": "Kollam",
+        "pmkvy4CentreCount": 11
+      },
+      {
+        "state": "Kerala",
+        "district": "Kottayam",
+        "pmkvy4CentreCount": 8
+      },
+      {
+        "state": "Kerala",
+        "district": "Kozhikode",
+        "pmkvy4CentreCount": 12
+      },
+      {
+        "state": "Kerala",
+        "district": "Malappuram",
+        "pmkvy4CentreCount": 13
+      },
+      {
+        "state": "Kerala",
+        "district": "Palakkad",
+        "pmkvy4CentreCount": 15
+      },
+      {
+        "state": "Kerala",
+        "district": "Pathanamthitta",
+        "pmkvy4CentreCount": 8
+      },
+      {
+        "state": "Kerala",
+        "district": "Thiruvananthapuram",
+        "pmkvy4CentreCount": 16
+      },
+      {
+        "state": "Kerala",
+        "district": "Thrissur",
+        "pmkvy4CentreCount": 8
+      },
+      {
+        "state": "Kerala",
+        "district": "Wayanad",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Ladakh",
+        "district": "Kargil",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Ladakh",
+        "district": "Leh Ladakh",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "Lakshadweep",
+        "district": "Lakshadweep District",
+        "pmkvy4CentreCount": 1
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Agar - Malwa",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Alirajpur",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Anuppur",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Ashoknagar",
+        "pmkvy4CentreCount": 10
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Balaghat",
+        "pmkvy4CentreCount": 37
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Barwani",
+        "pmkvy4CentreCount": 19
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Betul",
+        "pmkvy4CentreCount": 32
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Bhind",
+        "pmkvy4CentreCount": 12
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Bhopal",
+        "pmkvy4CentreCount": 137
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Burhanpur",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Chhatarpur",
+        "pmkvy4CentreCount": 50
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Chhindwara",
+        "pmkvy4CentreCount": 54
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Damoh",
+        "pmkvy4CentreCount": 29
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Datia",
+        "pmkvy4CentreCount": 17
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Dewas",
+        "pmkvy4CentreCount": 17
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Dhar",
+        "pmkvy4CentreCount": 24
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Dindori",
+        "pmkvy4CentreCount": 9
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Guna",
+        "pmkvy4CentreCount": 20
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Gwalior",
+        "pmkvy4CentreCount": 41
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Harda",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Indore",
+        "pmkvy4CentreCount": 83
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Jabalpur",
+        "pmkvy4CentreCount": 81
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Jhabua",
+        "pmkvy4CentreCount": 9
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Katni",
+        "pmkvy4CentreCount": 23
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Khandwa (East Nimar)",
+        "pmkvy4CentreCount": 13
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Khargone (West Nimar)",
+        "pmkvy4CentreCount": 8
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Mandla",
+        "pmkvy4CentreCount": 16
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Mandsaur",
+        "pmkvy4CentreCount": 26
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Morena",
+        "pmkvy4CentreCount": 30
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Narmadapuram",
+        "pmkvy4CentreCount": 17
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Narsimhapur",
+        "pmkvy4CentreCount": 28
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Neemuch",
+        "pmkvy4CentreCount": 13
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Panna",
+        "pmkvy4CentreCount": 16
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Raisen",
+        "pmkvy4CentreCount": 23
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Rajgarh",
+        "pmkvy4CentreCount": 31
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Ratlam",
+        "pmkvy4CentreCount": 10
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Rewa",
+        "pmkvy4CentreCount": 35
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Sagar",
+        "pmkvy4CentreCount": 66
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Satna",
+        "pmkvy4CentreCount": 29
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Sehore",
+        "pmkvy4CentreCount": 47
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Seoni",
+        "pmkvy4CentreCount": 18
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Shahdol",
+        "pmkvy4CentreCount": 12
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Shajapur",
+        "pmkvy4CentreCount": 23
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Sheopur",
+        "pmkvy4CentreCount": 10
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Shivpuri",
+        "pmkvy4CentreCount": 29
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Sidhi",
+        "pmkvy4CentreCount": 9
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Singrauli",
+        "pmkvy4CentreCount": 12
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Tikamgarh",
+        "pmkvy4CentreCount": 24
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Ujjain",
+        "pmkvy4CentreCount": 34
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Umaria",
+        "pmkvy4CentreCount": 1
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Vidisha",
+        "pmkvy4CentreCount": 45
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Ahilyanagar",
+        "pmkvy4CentreCount": 18
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Akola",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Amravati",
+        "pmkvy4CentreCount": 29
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Beed",
+        "pmkvy4CentreCount": 9
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Bhandara",
+        "pmkvy4CentreCount": 14
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Buldhana",
+        "pmkvy4CentreCount": 14
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Chandrapur",
+        "pmkvy4CentreCount": 16
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Chhatrapati Sambhajinagar",
+        "pmkvy4CentreCount": 13
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Dharashiv",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Dhule",
+        "pmkvy4CentreCount": 10
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Gadchiroli",
+        "pmkvy4CentreCount": 10
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Gondia",
+        "pmkvy4CentreCount": 19
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Hingoli",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Jalgaon",
+        "pmkvy4CentreCount": 13
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Jalna",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Kolhapur",
+        "pmkvy4CentreCount": 32
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Latur",
+        "pmkvy4CentreCount": 17
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Mumbai",
+        "pmkvy4CentreCount": 11
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Mumbai Suburban",
+        "pmkvy4CentreCount": 9
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Nagpur",
+        "pmkvy4CentreCount": 46
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Nanded",
+        "pmkvy4CentreCount": 17
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Nandurbar",
+        "pmkvy4CentreCount": 12
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Nashik",
+        "pmkvy4CentreCount": 39
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Palghar",
+        "pmkvy4CentreCount": 8
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Parbhani",
+        "pmkvy4CentreCount": 13
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Pune",
+        "pmkvy4CentreCount": 70
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Raigad",
+        "pmkvy4CentreCount": 12
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Ratnagiri",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Sangli",
+        "pmkvy4CentreCount": 14
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Satara",
+        "pmkvy4CentreCount": 11
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Sindhudurg",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Solapur",
+        "pmkvy4CentreCount": 16
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Thane",
+        "pmkvy4CentreCount": 13
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Wardha",
+        "pmkvy4CentreCount": 12
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Washim",
+        "pmkvy4CentreCount": 8
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Yavatmal",
+        "pmkvy4CentreCount": 15
+      },
+      {
+        "state": "Manipur",
+        "district": "Bishnupur",
+        "pmkvy4CentreCount": 17
+      },
+      {
+        "state": "Manipur",
+        "district": "Chandel",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Manipur",
+        "district": "Churachandpur",
+        "pmkvy4CentreCount": 8
+      },
+      {
+        "state": "Manipur",
+        "district": "Imphal East",
+        "pmkvy4CentreCount": 41
+      },
+      {
+        "state": "Manipur",
+        "district": "Imphal West",
+        "pmkvy4CentreCount": 45
+      },
+      {
+        "state": "Manipur",
+        "district": "Jiribam",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Manipur",
+        "district": "Kakching",
+        "pmkvy4CentreCount": 9
+      },
+      {
+        "state": "Manipur",
+        "district": "Kamjong",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Manipur",
+        "district": "Kangpokpi",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Manipur",
+        "district": "Noney",
+        "pmkvy4CentreCount": 1
+      },
+      {
+        "state": "Manipur",
+        "district": "Pherzawl",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Manipur",
+        "district": "Senapati",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "Manipur",
+        "district": "Tengnoupal",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Manipur",
+        "district": "Thoubal",
+        "pmkvy4CentreCount": 15
+      },
+      {
+        "state": "Manipur",
+        "district": "Ukhrul",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Meghalaya",
+        "district": "East Garo Hills",
+        "pmkvy4CentreCount": 1
+      },
+      {
+        "state": "Meghalaya",
+        "district": "East Jaintia Hills",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Meghalaya",
+        "district": "East Khasi Hills",
+        "pmkvy4CentreCount": 29
+      },
+      {
+        "state": "Meghalaya",
+        "district": "Eastern West Khasi Hills",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Meghalaya",
+        "district": "North Garo Hills",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Meghalaya",
+        "district": "Ri Bhoi",
+        "pmkvy4CentreCount": 16
+      },
+      {
+        "state": "Meghalaya",
+        "district": "South Garo Hills",
+        "pmkvy4CentreCount": 1
+      },
+      {
+        "state": "Meghalaya",
+        "district": "South West Garo Hills",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Meghalaya",
+        "district": "South West Khasi Hills",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Meghalaya",
+        "district": "West Garo Hills",
+        "pmkvy4CentreCount": 17
+      },
+      {
+        "state": "Meghalaya",
+        "district": "West Jaintia Hills",
+        "pmkvy4CentreCount": 11
+      },
+      {
+        "state": "Meghalaya",
+        "district": "West Khasi Hills",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Mizoram",
+        "district": "Aizawl",
+        "pmkvy4CentreCount": 46
+      },
+      {
+        "state": "Mizoram",
+        "district": "Champhai",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Mizoram",
+        "district": "Hnahthial",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Mizoram",
+        "district": "Khawzawl",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Mizoram",
+        "district": "Kolasib",
+        "pmkvy4CentreCount": 11
+      },
+      {
+        "state": "Mizoram",
+        "district": "Lawngtlai",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Mizoram",
+        "district": "Lunglei",
+        "pmkvy4CentreCount": 14
+      },
+      {
+        "state": "Mizoram",
+        "district": "Mamit",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Mizoram",
+        "district": "Saitual",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Mizoram",
+        "district": "Serchhip",
+        "pmkvy4CentreCount": 10
+      },
+      {
+        "state": "Mizoram",
+        "district": "Siaha",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "Nagaland",
+        "district": "Dimapur",
+        "pmkvy4CentreCount": 34
+      },
+      {
+        "state": "Nagaland",
+        "district": "Kiphire",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Nagaland",
+        "district": "Kohima",
+        "pmkvy4CentreCount": 14
+      },
+      {
+        "state": "Nagaland",
+        "district": "Longleng",
+        "pmkvy4CentreCount": 1
+      },
+      {
+        "state": "Nagaland",
+        "district": "Mokokchung",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "Nagaland",
+        "district": "Mon",
+        "pmkvy4CentreCount": 12
+      },
+      {
+        "state": "Nagaland",
+        "district": "Peren",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "Nagaland",
+        "district": "Tuensang",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Nagaland",
+        "district": "Wokha",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Nagaland",
+        "district": "Zunheboto",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Odisha",
+        "district": "Angul",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Odisha",
+        "district": "Balangir",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Odisha",
+        "district": "Balasore",
+        "pmkvy4CentreCount": 10
+      },
+      {
+        "state": "Odisha",
+        "district": "Bargarh",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Odisha",
+        "district": "Bhadrak",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Odisha",
+        "district": "Boudh",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Odisha",
+        "district": "Cuttack",
+        "pmkvy4CentreCount": 13
+      },
+      {
+        "state": "Odisha",
+        "district": "Deogarh",
+        "pmkvy4CentreCount": 1
+      },
+      {
+        "state": "Odisha",
+        "district": "Dhenkanal",
+        "pmkvy4CentreCount": 11
+      },
+      {
+        "state": "Odisha",
+        "district": "Gajapati",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Odisha",
+        "district": "Ganjam",
+        "pmkvy4CentreCount": 11
+      },
+      {
+        "state": "Odisha",
+        "district": "Jagatsinghapur",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "Odisha",
+        "district": "Jajpur",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Odisha",
+        "district": "Jharsuguda",
+        "pmkvy4CentreCount": 1
+      },
+      {
+        "state": "Odisha",
+        "district": "Kalahandi",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Odisha",
+        "district": "Kandhamal",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "Odisha",
+        "district": "Kendrapara",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "Odisha",
+        "district": "Keonjhar",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Odisha",
+        "district": "Khordha",
+        "pmkvy4CentreCount": 43
+      },
+      {
+        "state": "Odisha",
+        "district": "Koraput",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Odisha",
+        "district": "Malkangiri",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Odisha",
+        "district": "Mayurbhanj",
+        "pmkvy4CentreCount": 25
+      },
+      {
+        "state": "Odisha",
+        "district": "Nabarangpur",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Odisha",
+        "district": "Nayagarh",
+        "pmkvy4CentreCount": 8
+      },
+      {
+        "state": "Odisha",
+        "district": "Nuapada",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Odisha",
+        "district": "Puri",
+        "pmkvy4CentreCount": 10
+      },
+      {
+        "state": "Odisha",
+        "district": "Rayagada",
+        "pmkvy4CentreCount": 11
+      },
+      {
+        "state": "Odisha",
+        "district": "Sambalpur",
+        "pmkvy4CentreCount": 8
+      },
+      {
+        "state": "Odisha",
+        "district": "Sonepur",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Odisha",
+        "district": "Sundargarh",
+        "pmkvy4CentreCount": 11
+      },
+      {
+        "state": "Puducherry",
+        "district": "Karaikal",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Puducherry",
+        "district": "Mahe",
+        "pmkvy4CentreCount": 1
+      },
+      {
+        "state": "Puducherry",
+        "district": "Puducherry",
+        "pmkvy4CentreCount": 15
+      },
+      {
+        "state": "Puducherry",
+        "district": "Yanam",
+        "pmkvy4CentreCount": 1
+      },
+      {
+        "state": "Punjab",
+        "district": "Amritsar",
+        "pmkvy4CentreCount": 24
+      },
+      {
+        "state": "Punjab",
+        "district": "Barnala",
+        "pmkvy4CentreCount": 13
+      },
+      {
+        "state": "Punjab",
+        "district": "Bathinda",
+        "pmkvy4CentreCount": 49
+      },
+      {
+        "state": "Punjab",
+        "district": "Faridkot",
+        "pmkvy4CentreCount": 14
+      },
+      {
+        "state": "Punjab",
+        "district": "Fatehgarh Sahib",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Punjab",
+        "district": "Fazilka",
+        "pmkvy4CentreCount": 64
+      },
+      {
+        "state": "Punjab",
+        "district": "Ferozepur",
+        "pmkvy4CentreCount": 38
+      },
+      {
+        "state": "Punjab",
+        "district": "Gurdaspur",
+        "pmkvy4CentreCount": 19
+      },
+      {
+        "state": "Punjab",
+        "district": "Hoshiarpur",
+        "pmkvy4CentreCount": 11
+      },
+      {
+        "state": "Punjab",
+        "district": "Jalandhar",
+        "pmkvy4CentreCount": 37
+      },
+      {
+        "state": "Punjab",
+        "district": "Kapurthala",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Punjab",
+        "district": "Ludhiana",
+        "pmkvy4CentreCount": 57
+      },
+      {
+        "state": "Punjab",
+        "district": "Mansa",
+        "pmkvy4CentreCount": 35
+      },
+      {
+        "state": "Punjab",
+        "district": "Moga",
+        "pmkvy4CentreCount": 38
+      },
+      {
+        "state": "Punjab",
+        "district": "Pathankot",
+        "pmkvy4CentreCount": 15
+      },
+      {
+        "state": "Punjab",
+        "district": "Patiala",
+        "pmkvy4CentreCount": 36
+      },
+      {
+        "state": "Punjab",
+        "district": "Rupnagar",
+        "pmkvy4CentreCount": 11
+      },
+      {
+        "state": "Punjab",
+        "district": "S.A.S Nagar",
+        "pmkvy4CentreCount": 22
+      },
+      {
+        "state": "Punjab",
+        "district": "Sangrur",
+        "pmkvy4CentreCount": 35
+      },
+      {
+        "state": "Punjab",
+        "district": "Shahid Bhagat Singh Nagar",
+        "pmkvy4CentreCount": 10
+      },
+      {
+        "state": "Punjab",
+        "district": "Sri Muktsar Sahib",
+        "pmkvy4CentreCount": 25
+      },
+      {
+        "state": "Punjab",
+        "district": "Tarn Taran",
+        "pmkvy4CentreCount": 8
+      },
+      {
+        "state": "Rajasthan",
+        "district": "Ajmer",
+        "pmkvy4CentreCount": 35
+      },
+      {
+        "state": "Rajasthan",
+        "district": "Alwar",
+        "pmkvy4CentreCount": 99
+      },
+      {
+        "state": "Rajasthan",
+        "district": "Banswara",
+        "pmkvy4CentreCount": 14
+      },
+      {
+        "state": "Rajasthan",
+        "district": "Baran",
+        "pmkvy4CentreCount": 21
+      },
+      {
+        "state": "Rajasthan",
+        "district": "Barmer",
+        "pmkvy4CentreCount": 49
+      },
+      {
+        "state": "Rajasthan",
+        "district": "Bharatpur",
+        "pmkvy4CentreCount": 87
+      },
+      {
+        "state": "Rajasthan",
+        "district": "Bhilwara",
+        "pmkvy4CentreCount": 25
+      },
+      {
+        "state": "Rajasthan",
+        "district": "Bikaner",
+        "pmkvy4CentreCount": 36
+      },
+      {
+        "state": "Rajasthan",
+        "district": "Bundi",
+        "pmkvy4CentreCount": 21
+      },
+      {
+        "state": "Rajasthan",
+        "district": "Chittorgarh",
+        "pmkvy4CentreCount": 22
+      },
+      {
+        "state": "Rajasthan",
+        "district": "Churu",
+        "pmkvy4CentreCount": 51
+      },
+      {
+        "state": "Rajasthan",
+        "district": "Dausa",
+        "pmkvy4CentreCount": 51
+      },
+      {
+        "state": "Rajasthan",
+        "district": "Dholpur",
+        "pmkvy4CentreCount": 37
+      },
+      {
+        "state": "Rajasthan",
+        "district": "Dungarpur",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Rajasthan",
+        "district": "Ganganagar",
+        "pmkvy4CentreCount": 45
+      },
+      {
+        "state": "Rajasthan",
+        "district": "Hanumangarh",
+        "pmkvy4CentreCount": 67
+      },
+      {
+        "state": "Rajasthan",
+        "district": "Jaipur",
+        "pmkvy4CentreCount": 254
+      },
+      {
+        "state": "Rajasthan",
+        "district": "Jaisalmer",
+        "pmkvy4CentreCount": 8
+      },
+      {
+        "state": "Rajasthan",
+        "district": "Jalore",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Rajasthan",
+        "district": "Jhalawar",
+        "pmkvy4CentreCount": 20
+      },
+      {
+        "state": "Rajasthan",
+        "district": "Jhunjhunu",
+        "pmkvy4CentreCount": 102
+      },
+      {
+        "state": "Rajasthan",
+        "district": "Jodhpur",
+        "pmkvy4CentreCount": 42
+      },
+      {
+        "state": "Rajasthan",
+        "district": "Karauli",
+        "pmkvy4CentreCount": 29
+      },
+      {
+        "state": "Rajasthan",
+        "district": "Kota",
+        "pmkvy4CentreCount": 35
+      },
+      {
+        "state": "Rajasthan",
+        "district": "Nagaur",
+        "pmkvy4CentreCount": 57
+      },
+      {
+        "state": "Rajasthan",
+        "district": "Pali",
+        "pmkvy4CentreCount": 9
+      },
+      {
+        "state": "Rajasthan",
+        "district": "Pratapgarh",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Rajasthan",
+        "district": "Rajsamand",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "Rajasthan",
+        "district": "Sawai Madhopur",
+        "pmkvy4CentreCount": 15
+      },
+      {
+        "state": "Rajasthan",
+        "district": "Sikar",
+        "pmkvy4CentreCount": 129
+      },
+      {
+        "state": "Rajasthan",
+        "district": "Sirohi",
+        "pmkvy4CentreCount": 11
+      },
+      {
+        "state": "Rajasthan",
+        "district": "Tonk",
+        "pmkvy4CentreCount": 37
+      },
+      {
+        "state": "Rajasthan",
+        "district": "Udaipur",
+        "pmkvy4CentreCount": 29
+      },
+      {
+        "state": "Sikkim",
+        "district": "Gangtok",
+        "pmkvy4CentreCount": 19
+      },
+      {
+        "state": "Sikkim",
+        "district": "Gyalshing",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Sikkim",
+        "district": "Mangan",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Sikkim",
+        "district": "Namchi",
+        "pmkvy4CentreCount": 13
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Ariyalur",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Chengalpattu",
+        "pmkvy4CentreCount": 8
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Chennai",
+        "pmkvy4CentreCount": 32
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Coimbatore",
+        "pmkvy4CentreCount": 41
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Cuddalore",
+        "pmkvy4CentreCount": 20
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Dharmapuri",
+        "pmkvy4CentreCount": 14
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Dindigul",
+        "pmkvy4CentreCount": 25
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Erode",
+        "pmkvy4CentreCount": 20
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Kallakurichi",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Kancheepuram",
+        "pmkvy4CentreCount": 15
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Kanniyakumari",
+        "pmkvy4CentreCount": 16
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Karur",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Krishnagiri",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "pmkvy4CentreCount": 22
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Nagapattinam",
+        "pmkvy4CentreCount": 15
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Namakkal",
+        "pmkvy4CentreCount": 19
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Perambalur",
+        "pmkvy4CentreCount": 9
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Pudukkottai",
+        "pmkvy4CentreCount": 8
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Ramanathapuram",
+        "pmkvy4CentreCount": 11
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Ranipet",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Salem",
+        "pmkvy4CentreCount": 20
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Sivaganga",
+        "pmkvy4CentreCount": 12
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Tenkasi",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "pmkvy4CentreCount": 14
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "The Nilgiris",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Theni",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Thiruvallur",
+        "pmkvy4CentreCount": 20
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Thiruvarur",
+        "pmkvy4CentreCount": 8
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Thoothukkudi",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Tiruchirappalli",
+        "pmkvy4CentreCount": 25
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "pmkvy4CentreCount": 14
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Tirupathur",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Tiruppur",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Tiruvannamalai",
+        "pmkvy4CentreCount": 11
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Vellore",
+        "pmkvy4CentreCount": 15
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Viluppuram",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Virudhunagar",
+        "pmkvy4CentreCount": 15
+      },
+      {
+        "state": "Telangana",
+        "district": "Adilabad",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Telangana",
+        "district": "Bhadradri Kothagudem",
+        "pmkvy4CentreCount": 1
+      },
+      {
+        "state": "Telangana",
+        "district": "Hanumakonda",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Telangana",
+        "district": "Hyderabad",
+        "pmkvy4CentreCount": 19
+      },
+      {
+        "state": "Telangana",
+        "district": "Jagitial",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Telangana",
+        "district": "Jangoan",
+        "pmkvy4CentreCount": 1
+      },
+      {
+        "state": "Telangana",
+        "district": "Jogulamba Gadwal",
+        "pmkvy4CentreCount": 1
+      },
+      {
+        "state": "Telangana",
+        "district": "Kamareddy",
+        "pmkvy4CentreCount": 1
+      },
+      {
+        "state": "Telangana",
+        "district": "Karimnagar",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Telangana",
+        "district": "Khammam",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Telangana",
+        "district": "Kumuram Bheem Asifabad",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Telangana",
+        "district": "Mahabubabad",
+        "pmkvy4CentreCount": 1
+      },
+      {
+        "state": "Telangana",
+        "district": "Mahabubnagar",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Telangana",
+        "district": "Mancherial",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Telangana",
+        "district": "Medak",
+        "pmkvy4CentreCount": 1
+      },
+      {
+        "state": "Telangana",
+        "district": "Medchal Malkajgiri",
+        "pmkvy4CentreCount": 13
+      },
+      {
+        "state": "Telangana",
+        "district": "Nagarkurnool",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Telangana",
+        "district": "Nalgonda",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "Telangana",
+        "district": "Nirmal",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Telangana",
+        "district": "Nizamabad",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Telangana",
+        "district": "Peddapalli",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Telangana",
+        "district": "Rajanna Sircilla",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Telangana",
+        "district": "Ranga Reddy",
+        "pmkvy4CentreCount": 15
+      },
+      {
+        "state": "Telangana",
+        "district": "Sangareddy",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Telangana",
+        "district": "Siddipet",
+        "pmkvy4CentreCount": 1
+      },
+      {
+        "state": "Telangana",
+        "district": "Suryapet",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Telangana",
+        "district": "Vikarabad",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Telangana",
+        "district": "Wanaparthy",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Telangana",
+        "district": "Warangal",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Telangana",
+        "district": "Yadadri Bhuvanagiri",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "The Dadra And Nagar Haveli And Daman And Diu",
+        "district": "Dadra And Nagar Haveli",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "The Dadra And Nagar Haveli And Daman And Diu",
+        "district": "Daman",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "The Dadra And Nagar Haveli And Daman And Diu",
+        "district": "Diu",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "Tripura",
+        "district": "Dhalai",
+        "pmkvy4CentreCount": 10
+      },
+      {
+        "state": "Tripura",
+        "district": "Gomati",
+        "pmkvy4CentreCount": 18
+      },
+      {
+        "state": "Tripura",
+        "district": "Khowai",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "Tripura",
+        "district": "North Tripura",
+        "pmkvy4CentreCount": 21
+      },
+      {
+        "state": "Tripura",
+        "district": "Sepahijala",
+        "pmkvy4CentreCount": 14
+      },
+      {
+        "state": "Tripura",
+        "district": "South Tripura",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Tripura",
+        "district": "Unakoti",
+        "pmkvy4CentreCount": 17
+      },
+      {
+        "state": "Tripura",
+        "district": "West Tripura",
+        "pmkvy4CentreCount": 26
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Agra",
+        "pmkvy4CentreCount": 161
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Aligarh",
+        "pmkvy4CentreCount": 65
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Ambedkar Nagar",
+        "pmkvy4CentreCount": 25
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Amethi",
+        "pmkvy4CentreCount": 12
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Amroha",
+        "pmkvy4CentreCount": 24
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Auraiya",
+        "pmkvy4CentreCount": 17
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Ayodhya",
+        "pmkvy4CentreCount": 24
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Azamgarh",
+        "pmkvy4CentreCount": 86
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Baghpat",
+        "pmkvy4CentreCount": 16
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Bahraich",
+        "pmkvy4CentreCount": 17
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Ballia",
+        "pmkvy4CentreCount": 38
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Balrampur",
+        "pmkvy4CentreCount": 18
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Banda",
+        "pmkvy4CentreCount": 11
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Bara Banki",
+        "pmkvy4CentreCount": 16
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Bareilly",
+        "pmkvy4CentreCount": 70
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Basti",
+        "pmkvy4CentreCount": 14
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Bhadohi",
+        "pmkvy4CentreCount": 12
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Bijnor",
+        "pmkvy4CentreCount": 61
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Budaun",
+        "pmkvy4CentreCount": 15
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Bulandshahr",
+        "pmkvy4CentreCount": 33
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Chandauli",
+        "pmkvy4CentreCount": 31
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Chitrakoot",
+        "pmkvy4CentreCount": 19
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Deoria",
+        "pmkvy4CentreCount": 29
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Etah",
+        "pmkvy4CentreCount": 23
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Etawah",
+        "pmkvy4CentreCount": 20
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Farrukhabad",
+        "pmkvy4CentreCount": 18
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Fatehpur",
+        "pmkvy4CentreCount": 20
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Firozabad",
+        "pmkvy4CentreCount": 41
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Gautam Buddha Nagar",
+        "pmkvy4CentreCount": 50
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Ghaziabad",
+        "pmkvy4CentreCount": 50
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Ghazipur",
+        "pmkvy4CentreCount": 61
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Gonda",
+        "pmkvy4CentreCount": 19
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Gorakhpur",
+        "pmkvy4CentreCount": 89
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Hamirpur",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Hapur",
+        "pmkvy4CentreCount": 25
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Hardoi",
+        "pmkvy4CentreCount": 15
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Hathras",
+        "pmkvy4CentreCount": 28
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Jalaun",
+        "pmkvy4CentreCount": 13
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Jaunpur",
+        "pmkvy4CentreCount": 40
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Jhansi",
+        "pmkvy4CentreCount": 37
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Kannauj",
+        "pmkvy4CentreCount": 14
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Kanpur Dehat",
+        "pmkvy4CentreCount": 19
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Kanpur Nagar",
+        "pmkvy4CentreCount": 59
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Kasganj",
+        "pmkvy4CentreCount": 29
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Kaushambi",
+        "pmkvy4CentreCount": 14
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Kheri",
+        "pmkvy4CentreCount": 15
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Kushinagar",
+        "pmkvy4CentreCount": 16
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Lalitpur",
+        "pmkvy4CentreCount": 15
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Lucknow",
+        "pmkvy4CentreCount": 90
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Mahoba",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Mahrajganj",
+        "pmkvy4CentreCount": 29
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Mainpuri",
+        "pmkvy4CentreCount": 28
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Mathura",
+        "pmkvy4CentreCount": 128
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Mau",
+        "pmkvy4CentreCount": 39
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Meerut",
+        "pmkvy4CentreCount": 65
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Mirzapur",
+        "pmkvy4CentreCount": 48
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Moradabad",
+        "pmkvy4CentreCount": 56
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Muzaffarnagar",
+        "pmkvy4CentreCount": 36
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Pilibhit",
+        "pmkvy4CentreCount": 30
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Pratapgarh",
+        "pmkvy4CentreCount": 21
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Prayagraj",
+        "pmkvy4CentreCount": 82
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Rae Bareli",
+        "pmkvy4CentreCount": 13
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Rampur",
+        "pmkvy4CentreCount": 13
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Saharanpur",
+        "pmkvy4CentreCount": 71
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Sambhal",
+        "pmkvy4CentreCount": 9
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Sant Kabir Nagar",
+        "pmkvy4CentreCount": 19
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Shahjahanpur",
+        "pmkvy4CentreCount": 26
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Shamli",
+        "pmkvy4CentreCount": 13
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Shrawasti",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Siddharthnagar",
+        "pmkvy4CentreCount": 8
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Sitapur",
+        "pmkvy4CentreCount": 18
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Sonbhadra",
+        "pmkvy4CentreCount": 53
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Sultanpur",
+        "pmkvy4CentreCount": 19
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Unnao",
+        "pmkvy4CentreCount": 18
+      },
+      {
+        "state": "Uttar Pradesh",
+        "district": "Varanasi",
+        "pmkvy4CentreCount": 87
+      },
+      {
+        "state": "Uttarakhand",
+        "district": "Almora",
+        "pmkvy4CentreCount": 9
+      },
+      {
+        "state": "Uttarakhand",
+        "district": "Bageshwar",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Uttarakhand",
+        "district": "Chamoli",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "Uttarakhand",
+        "district": "Champawat",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "Uttarakhand",
+        "district": "Dehradun",
+        "pmkvy4CentreCount": 31
+      },
+      {
+        "state": "Uttarakhand",
+        "district": "Haridwar",
+        "pmkvy4CentreCount": 41
+      },
+      {
+        "state": "Uttarakhand",
+        "district": "Nainital",
+        "pmkvy4CentreCount": 22
+      },
+      {
+        "state": "Uttarakhand",
+        "district": "Pauri Garhwal",
+        "pmkvy4CentreCount": 8
+      },
+      {
+        "state": "Uttarakhand",
+        "district": "Pithoragarh",
+        "pmkvy4CentreCount": 9
+      },
+      {
+        "state": "Uttarakhand",
+        "district": "Rudraprayag",
+        "pmkvy4CentreCount": 3
+      },
+      {
+        "state": "Uttarakhand",
+        "district": "Tehri Garhwal",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "Uttarakhand",
+        "district": "Udham Singh Nagar",
+        "pmkvy4CentreCount": 40
+      },
+      {
+        "state": "Uttarakhand",
+        "district": "Uttarkashi",
+        "pmkvy4CentreCount": 8
+      },
+      {
+        "state": "West Bengal",
+        "district": "Alipurduar",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "West Bengal",
+        "district": "Bankura",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "West Bengal",
+        "district": "Birbhum",
+        "pmkvy4CentreCount": 7
+      },
+      {
+        "state": "West Bengal",
+        "district": "Cooch Behar",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "West Bengal",
+        "district": "Dakshin Dinajpur",
+        "pmkvy4CentreCount": 6
+      },
+      {
+        "state": "West Bengal",
+        "district": "Darjeeling",
+        "pmkvy4CentreCount": 9
+      },
+      {
+        "state": "West Bengal",
+        "district": "Hooghly",
+        "pmkvy4CentreCount": 14
+      },
+      {
+        "state": "West Bengal",
+        "district": "Howrah",
+        "pmkvy4CentreCount": 10
+      },
+      {
+        "state": "West Bengal",
+        "district": "Jalpaiguri",
+        "pmkvy4CentreCount": 9
+      },
+      {
+        "state": "West Bengal",
+        "district": "Jhargram",
+        "pmkvy4CentreCount": 4
+      },
+      {
+        "state": "West Bengal",
+        "district": "Kalimpong",
+        "pmkvy4CentreCount": 2
+      },
+      {
+        "state": "West Bengal",
+        "district": "Kolkata",
+        "pmkvy4CentreCount": 12
+      },
+      {
+        "state": "West Bengal",
+        "district": "Malda",
+        "pmkvy4CentreCount": 5
+      },
+      {
+        "state": "West Bengal",
+        "district": "Murshidabad",
+        "pmkvy4CentreCount": 17
+      },
+      {
+        "state": "West Bengal",
+        "district": "Nadia",
+        "pmkvy4CentreCount": 15
+      },
+      {
+        "state": "West Bengal",
+        "district": "North 24 Parganas",
+        "pmkvy4CentreCount": 29
+      },
+      {
+        "state": "West Bengal",
+        "district": "Paschim Bardhaman",
+        "pmkvy4CentreCount": 9
+      },
+      {
+        "state": "West Bengal",
+        "district": "Paschim Medinipur",
+        "pmkvy4CentreCount": 10
+      },
+      {
+        "state": "West Bengal",
+        "district": "Purba Bardhaman",
+        "pmkvy4CentreCount": 19
+      },
+      {
+        "state": "West Bengal",
+        "district": "Purba Medinipur",
+        "pmkvy4CentreCount": 15
+      },
+      {
+        "state": "West Bengal",
+        "district": "Purulia",
+        "pmkvy4CentreCount": 8
+      },
+      {
+        "state": "West Bengal",
+        "district": "South 24 Parganas",
+        "pmkvy4CentreCount": 33
+      },
+      {
+        "state": "West Bengal",
+        "district": "Uttar Dinajpur",
+        "pmkvy4CentreCount": 5
+      }
+    ]
+  }
+}
