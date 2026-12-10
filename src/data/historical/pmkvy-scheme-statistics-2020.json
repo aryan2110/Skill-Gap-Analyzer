@@ -1,0 +1,185 @@
+{
+  "schemaVersion": "pmkvy_scheme_statistics_2020.v1",
+  "snapshotDate": "2020-10-20",
+  "importedAt": "2026-12-05T21:35:53.521Z",
+  "recordStatus": "historical_reference_only",
+  "verificationStatus": "historical_reference_only",
+  "sourceFiles": [
+    "data/source/raw/dashboard-snapshots/rpl-2020.png.png",
+    "data/source/raw/dashboard-snapshots/stt-2020.png.png",
+    "data/source/raw/dashboard-snapshots/special-projects-2020.png.png"
+  ],
+  "qualificationsAndCaveats": [
+    "* Starred partner, SPIA, and training-centre figures state the total count registered on SDMS since the inception of PMKVY 2.0 and may include organisations that are not currently active.",
+    "* Total Placed figures are as reported by Training Partners (TPs).",
+    "# Statistics last updated on 20 October 2020.",
+    "** Placement percentage is calculated for PMKVY 2016–2020 as Total Reported Placed as on date divided by Total Certified as on date.",
+    "Disclaimer: Dashboard data was updated periodically (up to 15 days to sync), so reporting variations may exist. Never combine these 2020 figures with 2025 or 2026 statistics."
+  ],
+  "components": {
+    "rpl": {
+      "componentId": "rpl",
+      "label": "Recognition of Prior Learning (RPL)",
+      "snapshotDate": "2020-10-20",
+      "metrics": {
+        "trainingCentresRegistered": {
+          "value": 22550,
+          "starred": true,
+          "rawDisplay": "22,550*"
+        },
+        "trainingPartnersRegistered": {
+          "value": 141,
+          "starred": true,
+          "rawDisplay": "141*"
+        },
+        "jobRoles": {
+          "value": 586,
+          "starred": false,
+          "rawDisplay": "586"
+        },
+        "enrolledCandidates": {
+          "value": 3320403,
+          "starred": false,
+          "rawDisplay": "3,320,403"
+        },
+        "ongoingTraining": {
+          "value": 0,
+          "starred": false,
+          "rawDisplay": "0"
+        },
+        "trainedCandidates": {
+          "value": 3320403,
+          "starred": false,
+          "rawDisplay": "3,320,403"
+        },
+        "assessedCandidates": {
+          "value": 2912467,
+          "starred": false,
+          "rawDisplay": "2,912,467"
+        },
+        "passedCandidates": {
+          "value": 2736212,
+          "starred": false,
+          "rawDisplay": "2,736,212"
+        },
+        "totalPlaced": null,
+        "placementPercentage": null
+      }
+    },
+    "stt": {
+      "componentId": "stt",
+      "label": "Short Term Training (STT)",
+      "snapshotDate": "2020-10-20",
+      "filterShown": "All (PMKK + Non PMKK)",
+      "metrics": {
+        "trainingCentresRegistered": {
+          "value": 8804,
+          "starred": true,
+          "rawDisplay": "8,804*"
+        },
+        "trainingPartnersRegistered": {
+          "value": 2509,
+          "starred": true,
+          "rawDisplay": "2,509*"
+        },
+        "jobRoles": {
+          "value": 261,
+          "starred": false,
+          "rawDisplay": "261"
+        },
+        "enrolledCandidates": {
+          "value": 3417641,
+          "starred": false,
+          "rawDisplay": "3,417,641"
+        },
+        "ongoingTraining": {
+          "value": 3843,
+          "starred": false,
+          "rawDisplay": "3,843"
+        },
+        "trainedCandidates": {
+          "value": 3413798,
+          "starred": false,
+          "rawDisplay": "3,413,798"
+        },
+        "assessedCandidates": {
+          "value": 3153252,
+          "starred": false,
+          "rawDisplay": "3,153,252"
+        },
+        "passedCandidates": {
+          "value": 2836509,
+          "starred": false,
+          "rawDisplay": "2,836,509"
+        },
+        "totalPlaced": {
+          "value": 1632334,
+          "starred": true,
+          "rawDisplay": "1,632,334*"
+        },
+        "placementPercentage": {
+          "value": 57.55,
+          "doubleStarred": true,
+          "rawDisplay": "57.55%**"
+        }
+      }
+    },
+    "specialProjects": {
+      "componentId": "special_projects",
+      "label": "Special Projects",
+      "snapshotDate": "2020-10-20",
+      "metrics": {
+        "trainingCentresRegistered": {
+          "value": 899,
+          "starred": true,
+          "rawDisplay": "899*"
+        },
+        "implementingAgenciesSPIAs": {
+          "value": 72,
+          "starred": true,
+          "rawDisplay": "72*"
+        },
+        "jobRoles": {
+          "value": 153,
+          "starred": false,
+          "rawDisplay": "153"
+        },
+        "enrolledCandidates": {
+          "value": 154120,
+          "starred": false,
+          "rawDisplay": "154,120"
+        },
+        "ongoingTraining": {
+          "value": 0,
+          "starred": false,
+          "rawDisplay": "0"
+        },
+        "trainedCandidates": {
+          "value": 154120,
+          "starred": false,
+          "rawDisplay": "154,120"
+        },
+        "assessedCandidates": {
+          "value": 125709,
+          "starred": false,
+          "rawDisplay": "125,709"
+        },
+        "passedCandidates": {
+          "value": 106977,
+          "starred": false,
+          "rawDisplay": "106,977"
+        },
+        "totalPlaced": {
+          "value": 53235,
+          "starred": true,
+          "rawDisplay": "53,235*"
+        },
+        "placementPercentage": {
+          "value": 49.84,
+          "doubleStarred": true,
+          "rawDisplay": "49.84%**"
+        }
+      }
+    }
+  }
+}

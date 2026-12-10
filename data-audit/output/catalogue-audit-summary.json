@@ -1,0 +1,1069 @@
+{
+  "phase": "Phase 0 — Complete Data Audit, Cleaning and Catalogue Preparation",
+  "auditExecutedAtUtc": "2026-12-07T14:57:25Z",
+  "auditReferenceDate": "2026-12-07",
+  "productionReady": false,
+  "inputChecksums": [
+    {
+      "fileName": "Courses.js",
+      "path": "data-audit/input/Courses.js",
+      "sizeBytes": 345071,
+      "sha256": "ed93ac4d6e3316aa525113ca6d3b2e19791ce658134d1f9e70e4274a3779b18f"
+    },
+    {
+      "fileName": "Qualifications 07-12-2026 08_50_50.xlsx",
+      "path": "data-audit/input/Qualifications 07-12-2026 08_50_50.xlsx",
+      "sizeBytes": 670682,
+      "sha256": "790c6035210d3b4f5e116aaeb06e149aa525585445bceef685ee8020d8b3ab62"
+    },
+    {
+      "fileName": "pmkvy_4029_training_centers.csv",
+      "path": "data-audit/input/pmkvy_4029_training_centers.csv",
+      "sizeBytes": 397443,
+      "sha256": "5dce5cec791a64a4d064ca6dfe285d9eea3b8f50a22475cd530bdafda1a17b19"
+    }
+  ],
+  "datasets": {
+    "courses_js": {
+      "fileName": "Courses.js",
+      "datasetDescription": "Sector Skill Council / Qualification Pack (QP) reference catalogue",
+      "sourceRecordCount": 1598,
+      "parsedRecordCount": 1598,
+      "uniquePrimaryIdentifiers": 1587,
+      "missingPrimaryIdentifiers": 0,
+      "duplicatePrimaryIdentifierGroups": 11,
+      "duplicatePrimaryIdentifierRows": 22,
+      "exactDuplicateQpGroups": 8,
+      "conflictingQpGroups": 3,
+      "sameRoleDifferentQpGroups": 64,
+      "similarRoleDifferentQpPairs": 19,
+      "uniqueSscRaw": 44,
+      "uniqueSscNormalized": 43,
+      "sscAliasCandidateGroups": 6,
+      "missingFields": {
+        "nsqfLevel": 1
+      },
+      "invalidNsqfLevels": 0,
+      "nsqfLevelDistribution": {
+        "None": 1,
+        "1": 10,
+        "2": 62,
+        "3": 268,
+        "4": 839,
+        "5": 235,
+        "6": 99,
+        "7": 76,
+        "8": 6,
+        "9": 2
+      },
+      "normalizationChanges": {
+        "sscName:collapsed_repeated_whitespace": 108,
+        "nsqfLevel:parsed_from_text": 19,
+        "sscName:typographic_quotes_normalized": 19,
+        "jobRoleName:collapsed_repeated_whitespace": 18
+      },
+      "transformationExamples": {
+        "sscName:collapsed_repeated_whitespace": [
+          {
+            "before": "IT-ITeS  Sector Skill Council",
+            "after": "IT-ITeS Sector Skill Council"
+          },
+          {
+            "before": "IT-ITeS  Sector Skill Council",
+            "after": "IT-ITeS Sector Skill Council"
+          },
+          {
+            "before": "IT-ITeS  Sector Skill Council",
+            "after": "IT-ITeS Sector Skill Council"
+          }
+        ],
+        "nsqfLevel:parsed_from_text": [
+          {
+            "before": "Level 4",
+            "after": "4"
+          },
+          {
+            "before": "Level 4",
+            "after": "4"
+          },
+          {
+            "before": "level 6",
+            "after": "6"
+          },
+          {
+            "before": "Level 3",
+            "after": "3"
+          },
+          {
+            "before": "LEVEL 3",
+            "after": "3"
+          }
+        ],
+        "sscName:typographic_quotes_normalized": [
+          {
+            "before": "Retailers Association’s Skill Council of India",
+            "after": "Retailers Association's Skill Council of India"
+          },
+          {
+            "before": "Retailers Association’s Skill Council of India",
+            "after": "Retailers Association's Skill Council of India"
+          },
+          {
+            "before": "Retailers Association’s Skill Council of India",
+            "after": "Retailers Association's Skill Council of India"
+          }
+        ],
+        "jobRoleName:collapsed_repeated_whitespace": [
+          {
+            "before": "Laboratory  Technician Physical",
+            "after": "Laboratory Technician Physical"
+          },
+          {
+            "before": "Horse  Trainer",
+            "after": "Horse Trainer"
+          },
+          {
+            "before": "Caregiver  Persons with Disabilities (Non Clinical)",
+            "after": "Caregiver Persons with Disabilities (Non Clinical)"
+          }
+        ]
+      },
+      "recordsRetained": 1598,
+      "recordsRequiringHumanReview": 23,
+      "reviewCsvRowCount": 101,
+      "outputs": {
+        "cleanJson": "data-audit/output/qp-catalogue-clean.json",
+        "reviewCsv": "data-audit/output/qp-duplicates-review.csv"
+      }
+    },
+    "nqr_qualifications_xlsx": {
+      "fileName": "Qualifications 07-12-2026 08_50_50.xlsx",
+      "datasetDescription": "National Qualifications Register (NQR) Qualifications Summary Workbook",
+      "auditReferenceDate": "2026-12-07",
+      "workbookCoreProperties": {
+        "creator": "Unknown Creator",
+        "lastModifiedBy": "Unknown Creator",
+        "created": "2026-12-07T08:50:50+00:00",
+        "modified": "2026-12-07T08:50:50+00:00",
+        "title": "Untitled Spreadsheet"
+      },
+      "bannerMetadata": {
+        "Worksheet": [
+          {
+            "row": 1,
+            "values": {
+              "0": "NQR QUALIFICATIONS SUMMARY SHEET",
+              "4": "Downloaded on: 07-12-2026 08:50:52"
+            }
+          }
+        ]
+      },
+      "sheets": [
+        {
+          "name": "Worksheet",
+          "state": "visible",
+          "totalXmlRows": 2816,
+          "headerRow": 3,
+          "columnCount": 18,
+          "columns": [
+            "S No.",
+            "Title",
+            "Code",
+            "Description",
+            "Sector Name",
+            "Level",
+            "Maximum Notational Hours",
+            "Minimum Notational Hours",
+            "Version",
+            "Originally Approved",
+            "Valid Till",
+            "Awarding Body",
+            "Certifying Bodies",
+            "Proposed Occupation",
+            "Progression Pathway",
+            "Qualifcation Type",
+            "Adopted Qualifcation",
+            "Training Delivery Hours"
+          ],
+          "dataRowsParsed": 2814,
+          "emptyRowCount": 0,
+          "hiddenColsCount": 0,
+          "hiddenRowsCount": 0,
+          "formulaCellCount": 0,
+          "cellTypeCounts": {
+            "s": 47853,
+            "n_or_empty": 2821
+          }
+        }
+      ],
+      "sourceRecordCount": 2814,
+      "parsedRecordCount": 2814,
+      "uniquePrimaryIdentifiers": 2813,
+      "missingPrimaryIdentifiers": 0,
+      "duplicatePrimaryIdentifierGroups": 1,
+      "conflictingPrimaryIdentifierGroups": 1,
+      "sameTitleAndAwardingBodyMultiCodeGroups": 56,
+      "sameTitleDifferentAwardingBodyGroups": 6,
+      "missingFields": {
+        "trainingDeliveryHours": 2,
+        "sector": 4
+      },
+      "invalidValues": {},
+      "validityStatusDistribution": {
+        "past_listed_validity": 1053,
+        "within_listed_validity": 1758,
+        "needs_review": 3
+      },
+      "hoursConsistencyDistribution": {
+        "consistent": 2747,
+        "components_exceed_declared_range": 22,
+        "components_below_declared_range": 32,
+        "components_incomplete": 6,
+        "invalid_numeric_value": 7
+      },
+      "nsqfLevelDistribution": {
+        "1": 14,
+        "2": 180,
+        "2.5": 117,
+        "3": 557,
+        "3.5": 126,
+        "4": 844,
+        "4.5": 264,
+        "5": 432,
+        "5.5": 118,
+        "6": 149,
+        "6.5": 8,
+        "7": 5
+      },
+      "normalizationChanges": {
+        "title:collapsed_repeated_whitespace": 36,
+        "nsqfLevel:parsed_from_text": 2814,
+        "originalApprovalDate:iso8601": 2814,
+        "validTill:iso8601": 2814,
+        "minimumNotationalHours:numeric_parsed": 2814,
+        "maximumNotationalHours:numeric_parsed": 2814,
+        "title:typographic_quotes_normalized": 6,
+        "nqrCode:collapsed_repeated_whitespace": 14,
+        "nqrCode:typographic_whitespace_replaced": 1
+      },
+      "transformationExamples": {
+        "title:collapsed_repeated_whitespace": [
+          {
+            "before": "Line Patrolling Man (Oil  Gas)",
+            "after": "Line Patrolling Man (Oil Gas)"
+          },
+          {
+            "before": "Computer Applications Associate  (CAA)",
+            "after": "Computer Applications Associate (CAA)"
+          },
+          {
+            "before": "Repair and Maintenance  Assistant (X-Ray & Ultrasound Machine)",
+            "after": "Repair and Maintenance Assistant (X-Ray & Ultrasound Machine)"
+          }
+        ],
+        "nsqfLevel:parsed_from_text": [
+          {
+            "before": "Level 3",
+            "after": "3"
+          },
+          {
+            "before": "Level 4",
+            "after": "4"
+          },
+          {
+            "before": "Level 2",
+            "after": "2"
+          },
+          {
+            "before": "Level 4",
+            "after": "4"
+          },
+          {
+            "before": "Level 4",
+            "after": "4"
+          }
+        ],
+        "originalApprovalDate:iso8601": [
+          {
+            "before": "17 Nov 2022",
+            "after": "2022-11-17"
+          },
+          {
+            "before": "29 Sep 2023",
+            "after": "2023-09-29"
+          },
+          {
+            "before": "17 Nov 2022",
+            "after": "2022-11-17"
+          }
+        ],
+        "validTill:iso8601": [
+          {
+            "before": "16 Nov 2025",
+            "after": "2025-11-16"
+          },
+          {
+            "before": "28 Sep 2026",
+            "after": "2026-09-28"
+          },
+          {
+            "before": "16 Nov 2025",
+            "after": "2025-11-16"
+          }
+        ],
+        "title:typographic_quotes_normalized": [
+          {
+            "before": "O Level ‘IT’",
+            "after": "O Level 'IT'"
+          },
+          {
+            "before": "Repair and Maintenance Assistant “Smart Phones”",
+            "after": "Repair and Maintenance Assistant \"Smart Phones\""
+          },
+          {
+            "before": "Solar Panel Installation and Maintenance Technician (O-Level ‘Solar Power Electronics’)",
+            "after": "Solar Panel Installation and Maintenance Technician (O-Level 'Solar Power Electronics')"
+          }
+        ]
+      },
+      "recordsRetained": 2814,
+      "recordsRequiringHumanReview": 72,
+      "conflictsCsvRowCount": 133,
+      "outputs": {
+        "cleanJson": "data-audit/output/nqr-qualifications-clean.json",
+        "conflictsCsv": "data-audit/output/qualification-conflicts-review.csv"
+      }
+    },
+    "pmkvy_4029_training_centres": {
+      "fileName": "pmkvy_4029_training_centers.csv",
+      "datasetDescription": "PMKVY 4.0 (STT-CSCM) published training-centre directory (updated 2025-06-16)",
+      "csvHeaders": [
+        "S.No.",
+        "TC ID",
+        "Training Centre Name",
+        "Training Partner",
+        "State / UT",
+        "District"
+      ],
+      "sourceRecordCount": 4029,
+      "parsedRecordCount": 4029,
+      "uniquePrimaryIdentifiers": 4027,
+      "missingPrimaryIdentifiers": 0,
+      "duplicatePrimaryIdentifierGroups": 2,
+      "conflictingPrimaryIdentifierGroups": 2,
+      "duplicateTcIds": [
+        "TC109584",
+        "TC159275"
+      ],
+      "repeatedCentreNameDifferentTcGroups": 130,
+      "repeatedCentreNameDifferentTpGroups": 6,
+      "uniqueStatesRaw": 36,
+      "uniqueStatesCanonical": 36,
+      "uniqueStateDistrictPairs": 704,
+      "crossStateHomonymousDistricts": {
+        "bilaspur": [
+          "Chhattisgarh",
+          "Himachal Pradesh"
+        ],
+        "pratapgarh": [
+          "Rajasthan",
+          "Uttar Pradesh"
+        ],
+        "aurangabad": [
+          "Bihar",
+          "Maharashtra"
+        ],
+        "balrampur": [
+          "Chhattisgarh",
+          "Uttar Pradesh"
+        ],
+        "hamirpur": [
+          "Himachal Pradesh",
+          "Uttar Pradesh"
+        ]
+      },
+      "missingFields": {},
+      "unavailableSourceFields": [
+        "jobRoles",
+        "targets",
+        "streetAddress",
+        "coordinates",
+        "currentActiveStatus",
+        "currentBatchAvailability"
+      ],
+      "normalizationChanges": {
+        "state:canonicalized": 226,
+        "centreName:collapsed_repeated_whitespace": 532,
+        "trainingPartner:collapsed_repeated_whitespace": 455,
+        "district:canonicalized": 19,
+        "centreName:typographic_quotes_normalized": 1,
+        "trainingPartner:typographic_quotes_normalized": 1
+      },
+      "transformationExamples": {
+        "state:canonicalized": [
+          {
+            "before": "Jammu And Kashmir",
+            "after": "Jammu and Kashmir"
+          },
+          {
+            "before": "Jammu And Kashmir",
+            "after": "Jammu and Kashmir"
+          },
+          {
+            "before": "Jammu And Kashmir",
+            "after": "Jammu and Kashmir"
+          },
+          {
+            "before": "Jammu And Kashmir",
+            "after": "Jammu and Kashmir"
+          },
+          {
+            "before": "Jammu And Kashmir",
+            "after": "Jammu and Kashmir"
+          }
+        ],
+        "centreName:collapsed_repeated_whitespace": [
+          {
+            "before": "CADMAXX SOLUTIONS PVT LTD  ALAND",
+            "after": "CADMAXX SOLUTIONS PVT LTD ALAND"
+          },
+          {
+            "before": "Multi Skill Development Foundation & Training Academy  Nalbari",
+            "after": "Multi Skill Development Foundation & Training Academy Nalbari"
+          },
+          {
+            "before": "CADMAXX SOLUTIONS PVT LTD  RAICHUR",
+            "after": "CADMAXX SOLUTIONS PVT LTD RAICHUR"
+          }
+        ],
+        "trainingPartner:collapsed_repeated_whitespace": [
+          {
+            "before": "Rebirth Education & Research Foundation  Visnagar",
+            "after": "Rebirth Education & Research Foundation Visnagar"
+          },
+          {
+            "before": "Maharishi Dayanand Shikshan Sansthan  Rajgarh",
+            "after": "Maharishi Dayanand Shikshan Sansthan Rajgarh"
+          },
+          {
+            "before": "GOVERNMENT INDUSTRIAL TRAINING INSTITUTE (ITI)  ANISDS  DOLLYGUNJ",
+            "after": "GOVERNMENT INDUSTRIAL TRAINING INSTITUTE (ITI) ANISDS DOLLYGUNJ"
+          }
+        ],
+        "district:canonicalized": [
+          {
+            "before": "Punjab / S.A.S Nagar",
+            "after": "Punjab / S.A.S. Nagar"
+          },
+          {
+            "before": "Andhra Pradesh / Spsr Nellore",
+            "after": "Andhra Pradesh / SPSR Nellore"
+          },
+          {
+            "before": "Punjab / S.A.S Nagar",
+            "after": "Punjab / S.A.S. Nagar"
+          },
+          {
+            "before": "Andhra Pradesh / Spsr Nellore",
+            "after": "Andhra Pradesh / SPSR Nellore"
+          },
+          {
+            "before": "Punjab / S.A.S Nagar",
+            "after": "Punjab / S.A.S. Nagar"
+          }
+        ],
+        "centreName:typographic_quotes_normalized": [
+          {
+            "before": "Hamidia Girls’ Degree College",
+            "after": "Hamidia Girls' Degree College"
+          }
+        ],
+        "trainingPartner:typographic_quotes_normalized": [
+          {
+            "before": "Hamidia Girls’ Degree College",
+            "after": "Hamidia Girls' Degree College"
+          }
+        ]
+      },
+      "recordsRetained": 4029,
+      "recordsRequiringHumanReview": 103,
+      "tcConflictsCsvRowCount": 132,
+      "districtReviewCsvRowCount": 23,
+      "outputs": {
+        "cleanJson": "data-audit/output/pmkvy-centres-clean.json",
+        "conflictsCsv": "data-audit/output/centre-tc-id-conflicts.csv",
+        "districtReviewCsv": "data-audit/output/district-normalization-review.csv"
+      }
+    }
+  },
+  "crosswalk": {
+    "crosswalkCsv": "data-audit/output/qp-nqr-crosswalk-review.csv",
+    "totalCrosswalkRows": 1625,
+    "uniqueQpCodesEvaluated": 1587,
+    "directQpCodeColumnInNqr": false,
+    "uniqueQpCoverageByBestStatus": {
+      "exact_identifier_match": 0,
+      "strong_candidate_needs_review": 184,
+      "possible_title_match": 62,
+      "conflicting_match": 202,
+      "no_match": 1139
+    },
+    "candidateRowCountsByStatus": {
+      "no_match": 1140,
+      "conflicting_match": 216,
+      "strong_candidate_needs_review": 191,
+      "possible_title_match": 78
+    }
+  },
+  "unresolvedIssues": {
+    "qpIssues": [
+      {
+        "qp_code": "HSS/Q5501",
+        "source_rows": "1543; 1578",
+        "source_sl_nos": "1543; 1578",
+        "ssc_names": "Healthcare Sector Skill Council | Healthcare Sector Skill Council",
+        "job_role_names": "Medical Record Assistant | Medical Records Assistant",
+        "nsqf_levels": "4 (norm=4) | 4 (norm=4)",
+        "duplicate_classification": "duplicate_qp_conflicting_role",
+        "conflicting_fields": "jobRoleName",
+        "recommended_action": "Manual review required: verify authoritative NSDC/SSC QP registry for HSS/Q5501 to resolve conflicting jobRoleName.",
+        "human_review_required": "yes"
+      },
+      {
+        "qp_code": "MEP/Q0201",
+        "source_rows": "410; 1563",
+        "source_sl_nos": "410; 1563",
+        "ssc_names": "Management & Entrepreneurship and Professional Skills Council | Management SSC",
+        "job_role_names": "Secretary | Secretary",
+        "nsqf_levels": "4 (norm=4) | 4 (norm=4)",
+        "duplicate_classification": "duplicate_qp_conflicting_ssc",
+        "conflicting_fields": "sscName",
+        "recommended_action": "Manual review required: verify authoritative NSDC/SSC QP registry for MEP/Q0201 to resolve conflicting sscName.",
+        "human_review_required": "yes"
+      },
+      {
+        "qp_code": "MEP/Q0202",
+        "source_rows": "252; 1565",
+        "source_sl_nos": "252; 1565",
+        "ssc_names": "Management & Entrepreneurship and Professional Skills Council | Management SSC",
+        "job_role_names": "Office Assistant | Office Assistant",
+        "nsqf_levels": "3 (norm=3) | 3 (norm=3)",
+        "duplicate_classification": "duplicate_qp_conflicting_ssc",
+        "conflicting_fields": "sscName",
+        "recommended_action": "Manual review required: verify authoritative NSDC/SSC QP registry for MEP/Q0202 to resolve conflicting sscName.",
+        "human_review_required": "yes"
+      },
+      {
+        "qp_code": "RAS/Q0107",
+        "source_rows": "748; 1594",
+        "source_sl_nos": "748; 1594",
+        "ssc_names": "Retailers Association’s Skill Council of India | Retailers Association's Skill Council of India",
+        "job_role_names": "Retail Store Manager | Retail Store Manager",
+        "nsqf_levels": "7 (norm=7) | 7 (norm=7)",
+        "duplicate_classification": "duplicate_qp_exact",
+        "conflicting_fields": "none",
+        "recommended_action": "Confirm whether duplicate row can be deduplicated after verifying source Sl No.",
+        "human_review_required": "yes"
+      },
+      {
+        "qp_code": "RAS/Q0201",
+        "source_rows": "1074; 1592",
+        "source_sl_nos": "1074; 1592",
+        "ssc_names": "Retailers Association’s Skill Council of India | Retailers Association's Skill Council of India",
+        "job_role_names": "Individual Sales Professional | Individual Sales Professional",
+        "nsqf_levels": "4 (norm=4) | 4 (norm=4)",
+        "duplicate_classification": "duplicate_qp_exact",
+        "conflicting_fields": "none",
+        "recommended_action": "Confirm whether duplicate row can be deduplicated after verifying source Sl No.",
+        "human_review_required": "yes"
+      },
+      {
+        "qp_code": "RAS/Q0202",
+        "source_rows": "634; 1591",
+        "source_sl_nos": "634; 1591",
+        "ssc_names": "Retailers Association’s Skill Council of India | Retailers Association's Skill Council of India",
+        "job_role_names": "Business Builder/Retailer | Business Builder/Retailer",
+        "nsqf_levels": "5 (norm=5) | 5 (norm=5)",
+        "duplicate_classification": "duplicate_qp_exact",
+        "conflicting_fields": "none",
+        "recommended_action": "Confirm whether duplicate row can be deduplicated after verifying source Sl No.",
+        "human_review_required": "yes"
+      },
+      {
+        "qp_code": "RAS/Q0203",
+        "source_rows": "673; 1590",
+        "source_sl_nos": "673; 1590",
+        "ssc_names": "Retailers Association’s Skill Council of India | Retailers Association's Skill Council of India",
+        "job_role_names": "Business Leader/Multi-outlet Retailer | Business Leader/Multi-outlet Retailer",
+        "nsqf_levels": "6 (norm=6) | 6 (norm=6)",
+        "duplicate_classification": "duplicate_qp_exact",
+        "conflicting_fields": "none",
+        "recommended_action": "Confirm whether duplicate row can be deduplicated after verifying source Sl No.",
+        "human_review_required": "yes"
+      },
+      {
+        "qp_code": "RAS/Q0204",
+        "source_rows": "1110; 1589",
+        "source_sl_nos": "1110; 1589",
+        "ssc_names": "Retailers Association’s Skill Council of India | Retailers Association's Skill Council of India",
+        "job_role_names": "Business Enhancer/Multichannel Retailer | Business Enhancer/Multichannel Retailer",
+        "nsqf_levels": "7 (norm=7) | 7 (norm=7)",
+        "duplicate_classification": "duplicate_qp_exact",
+        "conflicting_fields": "none",
+        "recommended_action": "Confirm whether duplicate row can be deduplicated after verifying source Sl No.",
+        "human_review_required": "yes"
+      },
+      {
+        "qp_code": "RAS/Q0301",
+        "source_rows": "847; 1593",
+        "source_sl_nos": "847; 1593",
+        "ssc_names": "Retailers Association’s Skill Council of India | Retailers Association's Skill Council of India",
+        "job_role_names": "Seller Activation Executive | Seller Activation Executive",
+        "nsqf_levels": "4 (norm=4) | 4 (norm=4)",
+        "duplicate_classification": "duplicate_qp_exact",
+        "conflicting_fields": "none",
+        "recommended_action": "Confirm whether duplicate row can be deduplicated after verifying source Sl No.",
+        "human_review_required": "yes"
+      },
+      {
+        "qp_code": "RAS/Q0302",
+        "source_rows": "1303; 1588",
+        "source_sl_nos": "1303; 1588",
+        "ssc_names": "Retailers Association’s Skill Council of India | Retailers Association's Skill Council of India",
+        "job_role_names": "Digital Cataloguer | Digital Cataloguer",
+        "nsqf_levels": "4 (norm=4) | 4 (norm=4)",
+        "duplicate_classification": "duplicate_qp_exact",
+        "conflicting_fields": "none",
+        "recommended_action": "Confirm whether duplicate row can be deduplicated after verifying source Sl No.",
+        "human_review_required": "yes"
+      },
+      {
+        "qp_code": "RAS/Q0402",
+        "source_rows": "1172; 1587",
+        "source_sl_nos": "1172; 1587",
+        "ssc_names": "Retailers Association’s Skill Council of India | Retailers Association's Skill Council of India",
+        "job_role_names": "Visual Merchandiser | Visual Merchandiser",
+        "nsqf_levels": "5 (norm=5) | 5 (norm=5)",
+        "duplicate_classification": "duplicate_qp_exact",
+        "conflicting_fields": "none",
+        "recommended_action": "Confirm whether duplicate row can be deduplicated after verifying source Sl No.",
+        "human_review_required": "yes"
+      },
+      {
+        "qp_code": "HYC/Q3301",
+        "source_rows": "729",
+        "source_sl_nos": "729",
+        "ssc_names": "Hydrocarbon Sector Skill Council",
+        "job_role_names": "Tank Lorry Driver-Petroleum Products",
+        "nsqf_levels": "'' (norm=None)",
+        "duplicate_classification": "missing_nsqf_level",
+        "conflicting_fields": "missing_nsqf_level",
+        "recommended_action": "Verify missing/invalid field against official NSDC QP catalogue; do not assume value.",
+        "human_review_required": "yes"
+      },
+      {
+        "qp_code": "(89 records across 2 SSC names)",
+        "source_rows": "first_rows=39; 46; 47; 70; 102...",
+        "source_sl_nos": "multiple",
+        "ssc_names": "Automotive (n=2) | Automotive Skills Development Council (n=87)",
+        "job_role_names": "(multiple job roles)",
+        "nsqf_levels": "(various)",
+        "duplicate_classification": "ssc_alias_candidate",
+        "conflicting_fields": "sscName (Automotive SSC naming variant)",
+        "recommended_action": "Confirm whether these SSC names represent the same organisation before merging in a future phase.",
+        "human_review_required": "yes"
+      },
+      {
+        "qp_code": "(39 records across 2 SSC names)",
+        "source_rows": "first_rows=41; 51; 55; 84; 100...",
+        "source_sl_nos": "multiple",
+        "ssc_names": "Electronic Sector Skill Council of India (n=38) | Electronics Sector Skills Council of India (n=1)",
+        "job_role_names": "(multiple job roles)",
+        "nsqf_levels": "(various)",
+        "duplicate_classification": "ssc_alias_candidate",
+        "conflicting_fields": "sscName (Electronics SSC singular/plural naming variant)",
+        "recommended_action": "Confirm whether these SSC names represent the same organisation before merging in a future phase.",
+        "human_review_required": "yes"
+      },
+      {
+        "qp_code": "(64 records across 2 SSC names)",
+        "source_rows": "first_rows=23; 24; 28; 29; 33...",
+        "source_sl_nos": "multiple",
+        "ssc_names": "IT-ITeS Sector Skill Council (n=63) | IT-ITeS SSC NASSCOM (n=1)",
+        "job_role_names": "(multiple job roles)",
+        "nsqf_levels": "(various)",
+        "duplicate_classification": "ssc_alias_candidate",
+        "conflicting_fields": "sscName (IT-ITeS SSC naming variant)",
+        "recommended_action": "Confirm whether these SSC names represent the same organisation before merging in a future phase.",
+        "human_review_required": "yes"
+      },
+      {
+        "qp_code": "(32 records across 2 SSC names)",
+        "source_rows": "first_rows=252; 377; 410; 435; 463...",
+        "source_sl_nos": "multiple",
+        "ssc_names": "Management & Entrepreneurship and Professional Skills Council (n=17) | Management SSC (n=15)",
+        "job_role_names": "(multiple job roles)",
+        "nsqf_levels": "(various)",
+        "duplicate_classification": "ssc_alias_candidate",
+        "conflicting_fields": "sscName (Management SSC abbreviated vs full name)",
+        "recommended_action": "Confirm whether these SSC names represent the same organisation before merging in a future phase.",
+        "human_review_required": "yes"
+      },
+      {
+        "qp_code": "(46 records across 2 SSC names)",
+        "source_rows": "first_rows=25; 30; 36; 48; 49...",
+        "source_sl_nos": "multiple",
+        "ssc_names": "SCMS (Skill council of Mining Sector) (n=8) | Skill Council for Mining Sector (n=38)",
+        "job_role_names": "(multiple job roles)",
+        "nsqf_levels": "(various)",
+        "duplicate_classification": "ssc_alias_candidate",
+        "conflicting_fields": "sscName (Mining SSC acronym vs full name)",
+        "recommended_action": "Confirm whether these SSC names represent the same organisation before merging in a future phase.",
+        "human_review_required": "yes"
+      },
+      {
+        "qp_code": "(11 records across 2 SSC names)",
+        "source_rows": "first_rows=397; 450; 626; 1384; 1385...",
+        "source_sl_nos": "multiple",
+        "ssc_names": "Sports, Physical Education, Fitness & Leisure Skills Council (SPEFL-SC) (n=4) | Sports, Physical Education, Fitness and Leisure Sector Skill Council (n=7)",
+        "job_role_names": "(multiple job roles)",
+        "nsqf_levels": "(various)",
+        "duplicate_classification": "ssc_alias_candidate",
+        "conflicting_fields": "sscName (Sports/SPEFL SSC naming variant)",
+        "recommended_action": "Confirm whether these SSC names represent the same organisation before merging in a future phase.",
+        "human_review_required": "yes"
+      }
+    ],
+    "nqrDuplicateCodes": [
+      {
+        "conflict_type": "duplicate_code_conflicting_fields",
+        "nqr_codes": "QG-04-ES-00913-2023-V1-SCGJ",
+        "source_rows": "538; 546",
+        "titles": "Junior Technician- Mechanized Sewer Cleaning | Material Recovery Facility (MRF) Micro - Entrepreneur",
+        "awarding_bodies": "Skill Council for Green Jobs (SCGJ) | Skill Council for Green Jobs (SCGJ)",
+        "nsqf_levels": "Level 3 | Level 4",
+        "validity_dates": "2023-08-31..2026-08-30 | 2023-08-31..2026-08-30",
+        "hours_details": "min=330,max=330,sum=330 | min=420,max=420,sum=420",
+        "conflict_details": "Conflicting fields: title, nsqfLevel, notationalHours",
+        "recommended_action": "Manual review required: verify authoritative NQR portal record before retaining or deduplicating.",
+        "human_review_required": "yes"
+      }
+    ],
+    "nqrDateIssues": [
+      {
+        "conflict_type": "date_needs_review",
+        "nqr_codes": "2022/ME/MESC/05694",
+        "source_rows": "157",
+        "titles": "Content Strategist",
+        "awarding_bodies": "Media & Entertainment Skill Council (MESC)",
+        "nsqf_levels": "Level 5",
+        "validity_dates": "orig=31 Mar 2022 | validTill=30 Mar 2022",
+        "hours_details": "",
+        "conflict_details": "Validity status flagged as needs_review.",
+        "recommended_action": "Verify approval and validity dates on official NQR portal.",
+        "human_review_required": "yes"
+      },
+      {
+        "conflict_type": "date_needs_review",
+        "nqr_codes": "2022/ME/MESC/05701",
+        "source_rows": "167",
+        "titles": "Social Media Influencer",
+        "awarding_bodies": "Media & Entertainment Skill Council (MESC)",
+        "nsqf_levels": "Level 4",
+        "validity_dates": "orig=31 Mar 2022 | validTill=30 Mar 2022",
+        "hours_details": "",
+        "conflict_details": "Validity status flagged as needs_review.",
+        "recommended_action": "Verify approval and validity dates on official NQR portal.",
+        "human_review_required": "yes"
+      },
+      {
+        "conflict_type": "date_needs_review",
+        "nqr_codes": "QG-03-AG-00580-2023-V1-FICSI",
+        "source_rows": "557",
+        "titles": "Multi Skill Technician-Fruits and Vegetables",
+        "awarding_bodies": "Food Industry Capacity & Skill Initiative (FICSI)",
+        "nsqf_levels": "Level 3",
+        "validity_dates": "orig=23 Jun 2023 | validTill=22 Jun 2023",
+        "hours_details": "",
+        "conflict_details": "Validity status flagged as needs_review.",
+        "recommended_action": "Verify approval and validity dates on official NQR portal.",
+        "human_review_required": "yes"
+      }
+    ],
+    "nqrInvalidHours": [
+      {
+        "conflict_type": "hours_invalid_numeric_value",
+        "nqr_codes": "QG-04-TH-02007-2024-V1-THSC",
+        "source_rows": "1078",
+        "titles": "Guest Service Associate (Food & Beverage Service)",
+        "awarding_bodies": "Tourism and Hospitality Skill Council (THSC)",
+        "nsqf_levels": "Level 4",
+        "validity_dates": "2024-01-31..2027-01-31",
+        "hours_details": "min=870, max=510, sum=510, diffMin=-360, diffMax=0, rawTDH={\"Theory\":\"183\",\"Practical\":\"177\",\"EmployabilitySkills\":\"60\",\"OJT_Mandatory\":\"90\"}",
+        "conflict_details": "Hours consistency status: invalid_numeric_value.",
+        "recommended_action": "Do not auto-adjust hours; review source qualification file on NQR.",
+        "human_review_required": "yes"
+      },
+      {
+        "conflict_type": "hours_invalid_numeric_value",
+        "nqr_codes": "NM-02-SP-02536-2024-V1-SPEFLSC",
+        "source_rows": "1132",
+        "titles": "Fundamentals of Strength and Conditioning",
+        "awarding_bodies": "Sports, Physical Education, Fitness and Leisure Skills Council (SPEFL)",
+        "nsqf_levels": "Level 2",
+        "validity_dates": "2024-04-30..2027-04-30",
+        "hours_details": "min=10, max=5, sum=15, diffMin=5, diffMax=10, rawTDH={\"Theory\":\"5\",\"Practical\":\"10\",\"EmployabilitySkills\":\"0\",\"OJT_Mandatory\":\"0\"}",
+        "conflict_details": "Hours consistency status: invalid_numeric_value.",
+        "recommended_action": "Do not auto-adjust hours; review source qualification file on NQR.",
+        "human_review_required": "yes"
+      },
+      {
+        "conflict_type": "hours_invalid_numeric_value",
+        "nqr_codes": "QG-04-LS-03402-2024-V2-LSSSDC",
+        "source_rows": "1889",
+        "titles": "Production Equipment Operator- Active Pharmaceutical Ingredient (API)/ Bulk Drug  Electives: 1.Non Sterile Manufacturing , 2.Non Sterile Packaging , 3. Sterile Manufacturing and Packaging",
+        "awarding_bodies": "Life Sciences Sector Skill Development Council (LSSSDC)",
+        "nsqf_levels": "Level 4",
+        "validity_dates": "2024-12-17..2027-12-17",
+        "hours_details": "min=570, max=480, sum=480, diffMin=-90, diffMax=0, rawTDH={\"Theory\":\"150\",\"Practical\":\"270\",\"EmployabilitySkills\":\"60\",\"OJT_Mandatory\":\"0\"}",
+        "conflict_details": "Hours consistency status: invalid_numeric_value.",
+        "recommended_action": "Do not auto-adjust hours; review source qualification file on NQR.",
+        "human_review_required": "yes"
+      },
+      {
+        "conflict_type": "hours_invalid_numeric_value",
+        "nqr_codes": "QG-03-LS-03411-2024-V2-LSSSDC",
+        "source_rows": "1891",
+        "titles": "Assistant- Maintenance (Pharma, Biologics and Medical Device Facility) Electives: 1. Mechanical and Fitting , 2.Utility",
+        "awarding_bodies": "Life Sciences Sector Skill Development Council (LSSSDC)",
+        "nsqf_levels": "Level 3",
+        "validity_dates": "2024-12-17..2027-12-17",
+        "hours_details": "min=570, max=360, sum=360, diffMin=-210, diffMax=0, rawTDH={\"Theory\":\"115\",\"Practical\":\"215\",\"EmployabilitySkills\":\"30\",\"OJT_Mandatory\":\"00\"}",
+        "conflict_details": "Hours consistency status: invalid_numeric_value.",
+        "recommended_action": "Do not auto-adjust hours; review source qualification file on NQR.",
+        "human_review_required": "yes"
+      },
+      {
+        "conflict_type": "hours_invalid_numeric_value",
+        "nqr_codes": "QG-3.5-LS-03405-2024-V2-LSSSDC",
+        "source_rows": "1897",
+        "titles": "Lab Technician-Pharma, Biologics and Medical devices Electives: 1. Wet Lab ,2.Scale-up or Kilo Lab",
+        "awarding_bodies": "Life Sciences Sector Skill Development Council (LSSSDC)",
+        "nsqf_levels": "Level 3.5",
+        "validity_dates": "2024-12-17..2027-12-17",
+        "hours_details": "min=450, max=360, sum=360, diffMin=-90, diffMax=0, rawTDH={\"Theory\":\"110\",\"Practical\":\"220\",\"EmployabilitySkills\":\"30\",\"OJT_Mandatory\":\"0\"}",
+        "conflict_details": "Hours consistency status: invalid_numeric_value.",
+        "recommended_action": "Do not auto-adjust hours; review source qualification file on NQR.",
+        "human_review_required": "yes"
+      },
+      {
+        "conflict_type": "hours_invalid_numeric_value",
+        "nqr_codes": "QG-03-AG-03415-2024-V2-ASCI",
+        "source_rows": "1963",
+        "titles": "Greenhouse Operator",
+        "awarding_bodies": "Agriculture Skill Council of India (ASCI)",
+        "nsqf_levels": "Level 3",
+        "validity_dates": "2024-11-26..2027-11-26",
+        "hours_details": "min=300, max=270, sum=300, diffMin=0, diffMax=30, rawTDH={\"Theory\":\"90\",\"Practical\":\"150\",\"EmployabilitySkills\":\"60\",\"OJT_Mandatory\":\"0\"}",
+        "conflict_details": "Hours consistency status: invalid_numeric_value.",
+        "recommended_action": "Do not auto-adjust hours; review source qualification file on NQR.",
+        "human_review_required": "yes"
+      },
+      {
+        "conflict_type": "hours_invalid_numeric_value",
+        "nqr_codes": "QG-5.5-LS-00251-2025-V2-LSSSDC",
+        "source_rows": "2233",
+        "titles": "Associate-Clinical Research Management (Pharma, Biologics and Medical devices) Electives: 1. Site management, 2. Study Monitoring, 3. Data management, 4. Biostatistics",
+        "awarding_bodies": "Life Sciences Sector Skill Development Council (LSSSDC)",
+        "nsqf_levels": "Level 5.5",
+        "validity_dates": "2025-04-08..2028-04-08",
+        "hours_details": "min=1740, max=570, sum=570, diffMin=-1170, diffMax=0, rawTDH={\"Theory\":\"180\",\"Practical\":\"300\",\"EmployabilitySkills\":\"90\",\"OJT_Mandatory\":\"0\"}",
+        "conflict_details": "Hours consistency status: invalid_numeric_value.",
+        "recommended_action": "Do not auto-adjust hours; review source qualification file on NQR.",
+        "human_review_required": "yes"
+      }
+    ],
+    "tcIdConflicts": [
+      {
+        "tc_id": "TC109584",
+        "source_rows": "1324; 1352",
+        "centre_names": "Rajindra Academy | Rajindra Academy",
+        "training_partners": "VCO Eduskills Private Limited | Vidya Care",
+        "districts": "Hoshiarpur | Hoshiarpur",
+        "states": "Punjab | Punjab",
+        "conflict_type": "duplicate_tc_id_conflicting_training_partner",
+        "suggested_resolution": "Retain both rows flagged until verified on Skill India Digital / PMKVY 4.0 portal (possible TP transfer or duplicate accreditation under same TC ID).",
+        "required_human_decision": "Select authoritative Training Partner for TC109584 or confirm multi-TP listing."
+      },
+      {
+        "tc_id": "TC159275",
+        "source_rows": "2512; 2985",
+        "centre_names": "Shanti Kush Parisar Bhagat Singh Colony Dehradun | JAN SHIKSHAN SANSTHAN DEHRADUN",
+        "training_partners": "JSS Dehradun | JSS Dehradun",
+        "districts": "Dehradun | Dehradun",
+        "states": "Uttarakhand | Uttarakhand",
+        "conflict_type": "duplicate_tc_id_conflicting_centre_name",
+        "suggested_resolution": "Retain both rows flagged; likely same centre listed once by campus/address name and once by institution name under same Training Partner.",
+        "required_human_decision": "Select canonical Centre Name for TC159275 after portal verification."
+      }
+    ],
+    "geoReviewPending": [
+      {
+        "state_raw": "Andhra Pradesh",
+        "state_canonical": "Andhra Pradesh",
+        "district_raw": "Visakhapatanam",
+        "proposed_district_canonical": "Visakhapatnam",
+        "affected_record_count": "12",
+        "reason_for_normalization": "Official spelling variation ('Visakhapatanam' vs 'Visakhapatnam'); retained raw pending approval",
+        "mapping_type": "requires_review"
+      },
+      {
+        "state_raw": "Andhra Pradesh",
+        "state_canonical": "Andhra Pradesh",
+        "district_raw": "Y.S.R.",
+        "proposed_district_canonical": "Y.S.R. Kadapa",
+        "affected_record_count": "6",
+        "reason_for_normalization": "Abbreviated LGD district name ('Y.S.R.'); confirm whether to retain 'Y.S.R.' or expand to 'Y.S.R. Kadapa'",
+        "mapping_type": "requires_review"
+      },
+      {
+        "state_raw": "Jharkhand",
+        "state_canonical": "Jharkhand",
+        "district_raw": "East Singhbum",
+        "proposed_district_canonical": "East Singhbhum",
+        "affected_record_count": "8",
+        "reason_for_normalization": "Likely spelling typo ('Singhbum' vs 'West Singhbhum' in same state); retained raw pending approval",
+        "mapping_type": "requires_review"
+      },
+      {
+        "state_raw": "Maharashtra",
+        "state_canonical": "Maharashtra",
+        "district_raw": "Ahmednagar",
+        "proposed_district_canonical": "Ahilyanagar",
+        "affected_record_count": "18",
+        "reason_for_normalization": "Historical district name in source CSV (gazetted rename to Ahilyanagar); retained raw pending approval",
+        "mapping_type": "requires_review"
+      },
+      {
+        "state_raw": "Maharashtra",
+        "state_canonical": "Maharashtra",
+        "district_raw": "Aurangabad",
+        "proposed_district_canonical": "Chhatrapati Sambhajinagar",
+        "affected_record_count": "13",
+        "reason_for_normalization": "Historical district name in source CSV (gazetted rename to Chhatrapati Sambhajinagar); retained raw pending approval",
+        "mapping_type": "requires_review"
+      },
+      {
+        "state_raw": "Maharashtra",
+        "state_canonical": "Maharashtra",
+        "district_raw": "Osmanabad",
+        "proposed_district_canonical": "Dharashiv",
+        "affected_record_count": "5",
+        "reason_for_normalization": "Historical district name in source CSV (gazetted rename to Dharashiv); retained raw pending approval",
+        "mapping_type": "requires_review"
+      },
+      {
+        "state_raw": "The Dadra And Nagar Haveli And Daman And Diu",
+        "state_canonical": "Dadra and Nagar Haveli and Daman and Diu",
+        "district_raw": "(all districts in state/UT)",
+        "proposed_district_canonical": "(see district-level rows)",
+        "affected_record_count": "5",
+        "reason_for_normalization": "Remove leading article 'The' and standardize conjunction casing ('And' -> 'and') per official UT name",
+        "mapping_type": "requires_review"
+      },
+      {
+        "state_raw": "West Bengal",
+        "state_canonical": "West Bengal",
+        "district_raw": "24 Paraganas North",
+        "proposed_district_canonical": "North 24 Parganas",
+        "affected_record_count": "21",
+        "reason_for_normalization": "LGD word-order/spelling variant ('24 Paraganas North' vs 'North 24 Parganas'); retained raw pending approval",
+        "mapping_type": "requires_review"
+      },
+      {
+        "state_raw": "West Bengal",
+        "state_canonical": "West Bengal",
+        "district_raw": "24 Paraganas South",
+        "proposed_district_canonical": "South 24 Parganas",
+        "affected_record_count": "11",
+        "reason_for_normalization": "LGD word-order/spelling variant ('24 Paraganas South' vs 'South 24 Parganas'); retained raw pending approval",
+        "mapping_type": "requires_review"
+      }
+    ]
+  },
+  "externalNqrExportCheck": {
+    "officialSourcesChecked": [
+      "https://kaushalverse.ncvet.gov.in/homepage/repository",
+      "https://www.nqr.gov.in",
+      "https://ncvet.gov.in"
+    ],
+    "newerExportDownloaded": false,
+    "suppliedWorkbookExportTimestamp": "07-12-2026 08:50:52 (docProps created 2026-12-07T08:50:50+00:00)",
+    "findings": "NCVET has transitioned the public National Qualifications Register from legacy nqr.gov.in to KaushalVerse (https://kaushalverse.ncvet.gov.in/homepage/repository). No separate unauthenticated static bulk-export URL newer than the supplied workbook was accessible programmatically; moreover, the supplied workbook's internal banner ('Downloaded on: 07-12-2026 08:50:52') and XML core metadata indicate it was already exported on the same date as this audit (2026-12-07). No third-party dataset was used.",
+    "scopeAndNextVerification": "The supplied export contains 2,814 rows (1,758 within listed validity, 1,053 past listed validity, 3 date anomalies) and does not include a direct NSDC QP code column. Before Phase 1 integration, confirm directly in the KaushalVerse repository UI whether (a) additional archived/active qualifications exist beyond the 2,814 exported rows and (b) an official NCVET/NSDC QP-to-NQR identifier crosswalk export is available."
+  },
+  "validation": {
+    "allChecksPassed": true,
+    "checks": [
+      {
+        "file": "data-audit/output/qp-catalogue-clean.json",
+        "type": "json",
+        "recordCount": 1598,
+        "expectedCount": 1598,
+        "traceabilityComplete": true,
+        "passed": true
+      },
+      {
+        "file": "data-audit/output/nqr-qualifications-clean.json",
+        "type": "json",
+        "recordCount": 2814,
+        "expectedCount": 2814,
+        "traceabilityComplete": true,
+        "passed": true
+      },
+      {
+        "file": "data-audit/output/pmkvy-centres-clean.json",
+        "type": "json",
+        "recordCount": 4029,
+        "expectedCount": 4029,
+        "traceabilityComplete": true,
+        "passed": true
+      },
+      {
+        "file": "data-audit/output/qp-duplicates-review.csv",
+        "type": "csv",
+        "rowCount": 101,
+        "columnCount": 10,
+        "passed": true
+      },
+      {
+        "file": "data-audit/output/qualification-conflicts-review.csv",
+        "type": "csv",
+        "rowCount": 133,
+        "columnCount": 11,
+        "passed": true
+      },
+      {
+        "file": "data-audit/output/centre-tc-id-conflicts.csv",
+        "type": "csv",
+        "rowCount": 132,
+        "columnCount": 9,
+        "passed": true
+      },
+      {
+        "file": "data-audit/output/district-normalization-review.csv",
+        "type": "csv",
+        "rowCount": 23,
+        "columnCount": 7,
+        "passed": true
+      },
+      {
+        "file": "data-audit/output/qp-nqr-crosswalk-review.csv",
+        "type": "csv",
+        "rowCount": 1625,
+        "columnCount": 12,
+        "passed": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "schemaVersion": "state_wise_centre_statistics.v1",
+  "sourceFile": "data/source/raw/pmkvy-training-partners.md",
+  "importedAt": "2026-12-05T21:35:53.521Z",
+  "separatePmkvyCentreClaim": {
+    "reportedCount": 2339,
+    "claimDescription": "Reported count of PMKVY training centres across India as of 19 August 2025",
+    "sourceDate": "2025-08-19",
+    "verificationStatus": "secondary_source_unverified",
+    "caveat": "Kept strictly separate from the multi-scheme state-wise table below; not derived from or added to the combined counts."
+  },
+  "combinedMultiSchemeStateTable": {
+    "sourceDate": "2025-08-19",
+    "verificationStatus": "needs_reconciliation",
+    "includedInstitutionTypes": [
+      "Industrial Training Institutes (ITIs)",
+      "PMKVY Training Centres",
+      "Jan Shikshan Sansthans (JSS)",
+      "Skill India Centres",
+      "NIESBUD"
+    ],
+    "stateRowCount": 38,
+    "declaredGrandTotal": 18432,
+    "calculatedRowSum": 17656,
+    "discrepancy": 776,
+    "reconciliationFlag": true,
+    "caveats": [
+      "Sum of the 38 supplied state/UT rows is 17656, whereas the source declares a Grand Total of 18432 (discrepancy of 776).",
+      "Counts combine ITIs, PMKVY centres, JSS, Skill India Centres, and NIESBUD — they do NOT represent PMKVY-only centres or verified currently active centres.",
+      "Notice both separate entries for 'DADRA AND NAGAR HAVELI' (4), 'DAMAN AND DIU' (6), and merged UT 'DADRA AND NAGAR HAVELI AND DAMAN AND DIU' (1) appear in the source table."
+    ],
+    "rows": [
+      {
+        "stateOrUt": "UTTAR PRADESH",
+        "reportedCount": 3578
+      },
+      {
+        "stateOrUt": "RAJASTHAN",
+        "reportedCount": 1765
+      },
+      {
+        "stateOrUt": "KARNATAKA",
+        "reportedCount": 1629
+      },
+      {
+        "stateOrUt": "BIHAR",
+        "reportedCount": 1509
+      },
+      {
+        "stateOrUt": "MAHARASHTRA",
+        "reportedCount": 1259
+      },
+      {
+        "stateOrUt": "MADHYA PRADESH",
+        "reportedCount": 1236
+      },
+      {
+        "stateOrUt": "ODISHA",
+        "reportedCount": 651
+      },
+      {
+        "stateOrUt": "GUJARAT",
+        "reportedCount": 612
+      },
+      {
+        "stateOrUt": "TAMIL NADU",
+        "reportedCount": 601
+      },
+      {
+        "stateOrUt": "KERALA",
+        "reportedCount": 557
+      },
+      {
+        "stateOrUt": "ANDHRA PRADESH",
+        "reportedCount": 533
+      },
+      {
+        "stateOrUt": "HARYANA",
+        "reportedCount": 502
+      },
+      {
+        "stateOrUt": "PUNJAB",
+        "reportedCount": 436
+      },
+      {
+        "stateOrUt": "WEST BENGAL",
+        "reportedCount": 419
+      },
+      {
+        "stateOrUt": "JHARKHAND",
+        "reportedCount": 418
+      },
+      {
+        "stateOrUt": "TELANGANA",
+        "reportedCount": 388
+      },
+      {
+        "stateOrUt": "HIMACHAL PRADESH",
+        "reportedCount": 309
+      },
+      {
+        "stateOrUt": "CHHATTISGARH",
+        "reportedCount": 289
+      },
+      {
+        "stateOrUt": "UTTARAKHAND",
+        "reportedCount": 236
+      },
+      {
+        "stateOrUt": "JAMMU AND KASHMIR",
+        "reportedCount": 165
+      },
+      {
+        "stateOrUt": "ASSAM",
+        "reportedCount": 144
+      },
+      {
+        "stateOrUt": "DELHI",
+        "reportedCount": 142
+      },
+      {
+        "stateOrUt": "TRIPURA",
+        "reportedCount": 47
+      },
+      {
+        "stateOrUt": "MANIPUR",
+        "reportedCount": 43
+      },
+      {
+        "stateOrUt": "NAGALAND",
+        "reportedCount": 36
+      },
+      {
+        "stateOrUt": "ARUNACHAL PRADESH",
+        "reportedCount": 23
+      },
+      {
+        "stateOrUt": "MEGHALAYA",
+        "reportedCount": 21
+      },
+      {
+        "stateOrUt": "PUDUCHERRY",
+        "reportedCount": 21
+      },
+      {
+        "stateOrUt": "GOA",
+        "reportedCount": 18
+      },
+      {
+        "stateOrUt": "MIZORAM",
+        "reportedCount": 16
+      },
+      {
+        "stateOrUt": "SIKKIM",
+        "reportedCount": 16
+      },
+      {
+        "stateOrUt": "ANDAMAN AND NICOBAR ISLANDS",
+        "reportedCount": 8
+      },
+      {
+        "stateOrUt": "CHANDIGARH",
+        "reportedCount": 8
+      },
+      {
+        "stateOrUt": "DAMAN AND DIU",
+        "reportedCount": 6
+      },
+      {
+        "stateOrUt": "LADAKH",
+        "reportedCount": 6
+      },
+      {
+        "stateOrUt": "DADRA AND NAGAR HAVELI",
+        "reportedCount": 4
+      },
+      {
+        "stateOrUt": "LAKSHADWEEP",
+        "reportedCount": 4
+      },
+      {
+        "stateOrUt": "DADRA AND NAGAR HAVELI AND DAMAN AND DIU",
+        "reportedCount": 1
+      }
+    ]
+  }
+}

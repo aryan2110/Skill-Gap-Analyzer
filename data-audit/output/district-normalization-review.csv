@@ -1,0 +1,24 @@
+state_raw,state_canonical,district_raw,proposed_district_canonical,affected_record_count,reason_for_normalization,mapping_type
+Andaman And Nicobar Islands,Andaman and Nicobar Islands,(all districts in state/UT),(see district-level rows),7,Standardize conjunction casing ('And' -> 'and') per official UT name,deterministic
+Andhra Pradesh,Andhra Pradesh,Spsr Nellore,SPSR Nellore,12,Standardize acronym casing ('Spsr' -> 'SPSR' for Sri Potti Sriramulu Nellore),deterministic
+Andhra Pradesh,Andhra Pradesh,Visakhapatanam,Visakhapatnam,12,Official spelling variation ('Visakhapatanam' vs 'Visakhapatnam'); retained raw pending approval,requires_review
+Andhra Pradesh,Andhra Pradesh,Y.S.R.,Y.S.R. Kadapa,6,Abbreviated LGD district name ('Y.S.R.'); confirm whether to retain 'Y.S.R.' or expand to 'Y.S.R. Kadapa',requires_review
+Bihar,Bihar,Aurangabad,Aurangabad,10,Cross-state homonymous district (also exists in: Maharashtra); kept strictly state-scoped,deterministic
+Chhattisgarh,Chhattisgarh,Balrampur,Balrampur,1,Cross-state homonymous district (also exists in: Uttar Pradesh); kept strictly state-scoped,deterministic
+Chhattisgarh,Chhattisgarh,Bilaspur,Bilaspur,4,Cross-state homonymous district (also exists in: Himachal Pradesh); kept strictly state-scoped,deterministic
+Himachal Pradesh,Himachal Pradesh,Bilaspur,Bilaspur,3,Cross-state homonymous district (also exists in: Chhattisgarh); kept strictly state-scoped,deterministic
+Himachal Pradesh,Himachal Pradesh,Hamirpur,Hamirpur,7,Cross-state homonymous district (also exists in: Uttar Pradesh); kept strictly state-scoped,deterministic
+Jammu And Kashmir,Jammu and Kashmir,(all districts in state/UT),(see district-level rows),219,Standardize conjunction casing ('And' -> 'and') per official UT name,deterministic
+Jharkhand,Jharkhand,East Singhbum,East Singhbhum,8,Likely spelling typo ('Singhbum' vs 'West Singhbhum' in same state); retained raw pending approval,requires_review
+Maharashtra,Maharashtra,Ahmednagar,Ahilyanagar,18,Historical district name in source CSV (gazetted rename to Ahilyanagar); retained raw pending approval,requires_review
+Maharashtra,Maharashtra,Aurangabad,Aurangabad,13,Cross-state homonymous district (also exists in: Bihar); kept strictly state-scoped,deterministic
+Maharashtra,Maharashtra,Aurangabad,Chhatrapati Sambhajinagar,13,Historical district name in source CSV (gazetted rename to Chhatrapati Sambhajinagar); retained raw pending approval,requires_review
+Maharashtra,Maharashtra,Osmanabad,Dharashiv,5,Historical district name in source CSV (gazetted rename to Dharashiv); retained raw pending approval,requires_review
+Punjab,Punjab,S.A.S Nagar,S.A.S. Nagar,7,Standardize missing period in official abbreviation ('S.A.S Nagar' -> 'S.A.S. Nagar'),deterministic
+Rajasthan,Rajasthan,Pratapgarh,Pratapgarh,1,Cross-state homonymous district (also exists in: Uttar Pradesh); kept strictly state-scoped,deterministic
+The Dadra And Nagar Haveli And Daman And Diu,Dadra and Nagar Haveli and Daman and Diu,(all districts in state/UT),(see district-level rows),5,Remove leading article 'The' and standardize conjunction casing ('And' -> 'and') per official UT name,requires_review
+Uttar Pradesh,Uttar Pradesh,Balrampur,Balrampur,3,Cross-state homonymous district (also exists in: Chhattisgarh); kept strictly state-scoped,deterministic
+Uttar Pradesh,Uttar Pradesh,Hamirpur,Hamirpur,2,Cross-state homonymous district (also exists in: Himachal Pradesh); kept strictly state-scoped,deterministic
+Uttar Pradesh,Uttar Pradesh,Pratapgarh,Pratapgarh,1,Cross-state homonymous district (also exists in: Rajasthan); kept strictly state-scoped,deterministic
+West Bengal,West Bengal,24 Paraganas North,North 24 Parganas,21,LGD word-order/spelling variant ('24 Paraganas North' vs 'North 24 Parganas'); retained raw pending approval,requires_review
+West Bengal,West Bengal,24 Paraganas South,South 24 Parganas,11,LGD word-order/spelling variant ('24 Paraganas South' vs 'South 24 Parganas'); retained raw pending approval,requires_review
